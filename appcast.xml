@@ -3,144 +3,60 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.7.0</title>
-            <pubDate>Fri, 27 Nov 2026 04:11:48 +0100</pubDate>
+            <title>1.8.0</title>
+            <pubDate>Sat, 28 Nov 2026 17:04:54 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>20</sparkle:version>
-            <sparkle:shortVersionString>1.7.0</sparkle:shortVersionString>
+            <sparkle:version>21</sparkle:version>
+            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.7.0</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.8.0</h3>
 <ul>
-<li><b>Light mode</b>: Lina now comes in light as well as dark. By default it follows your Mac's appearance; in Settings, General, Appearance, you can keep it light or dark at all times.</li>
-<li><b>Your own shortcut</b>: the global shortcut that answers or hangs up from any app is no longer fixed. In Settings, General, click the Shortcut field and type the combination you prefer; “Default” brings back ⌃⌥Space.</li>
-<li><b>A site of its own</b>: Lina has moved to lina-softphone.com. The links to buy Lina Pro and to the licence agreement now lead there.</li>
+<li><b>Transcripts of recorded calls</b> (Lina Pro): Lina writes the text of each recorded call, with who said what, and the history's search finds what was said. It all happens on your Mac, with macOS's speech recognition: neither the audio nor the text leaves it. Turn it on in Settings, General (macOS 26 or later).</li>
+<li><b>Monitored extensions and call pickup</b> (Lina Pro): add your colleagues' extensions (Contacts, + button, “New extension…”) and see at a glance who is free, whose phone is ringing and who is on a call. An extension rings? “Pick up” takes the call. Your PBX must allow extension monitoring (BLF).</li>
+<li><b>Messages</b>: a new section to write to the SIP users of your provider or PBX, your colleagues for instance, by their extension number. These are not SMS.</li>
+<li><b>Up to 30 calls at once</b> (Lina Pro): put as many calls on hold as your work needs. The free version handles 4.</li>
+<li><b>CRM record at each call</b> (Lina Pro): Lina opens your caller's record in your CRM when the call rings or when you answer. Templates for HubSpot and Zoho CRM, or your own address, in Settings, General.</li>
+<li><b>Team setup</b>: a configuration link or file fills in an account's settings, only the password is left to type. “Share these settings”, in the account editor, creates yours. Fleets managed with an MDM can enforce accounts and settings.</li>
+<li><b>Security</b>: the other party can no longer have your call transferred to a number of their choosing, a call link to an unknown server waits for your confirmation in the keypad, and the telephony and encryption libraries are up to date.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.7.0</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.8.0</h3>
 <ul>
-<li><b>Heller Modus</b>: Lina gibt es jetzt hell und dunkel. Standardmäßig folgt Lina dem Erscheinungsbild Ihres Mac; unter Einstellungen > Allgemein > Erscheinungsbild können Sie dauerhaft Hell oder Dunkel wählen.</li>
-<li><b>Ihr eigener Kurzbefehl</b>: Der globale Kurzbefehl, der aus jeder App heraus annimmt oder auflegt, ist nicht mehr fest vorgegeben. Klicken Sie unter Einstellungen > Allgemein auf das Feld „Kurzbefehl“ und drücken Sie die gewünschte Kombination; „Standard“ stellt ⌃⌥Leertaste wieder her.</li>
-<li><b>Eine eigene Website</b>: Lina ist auf lina-softphone.com umgezogen. Die Links zum Kauf von Lina Pro und zum Lizenzvertrag führen nun dorthin.</li>
+<li><b>Transkription aufgenommener Anrufe</b> (Lina Pro): Lina schreibt den Text jedes aufgenommenen Anrufs mit, samt wer was gesagt hat, und die Suche im Verlauf findet das Gesagte. Alles geschieht auf Ihrem Mac, mit der Spracherkennung von macOS: Weder der Ton noch der Text verlassen ihn. Einzuschalten unter Einstellungen, Allgemein (macOS 26 oder neuer).</li>
+<li><b>Überwachte Nebenstellen und Anrufübernahme</b> (Lina Pro): Fügen Sie die Nebenstellen Ihrer Kollegen hinzu (Kontakte, Taste +, „Neue Nebenstelle …“) und sehen Sie auf einen Blick, wer frei ist, bei wem es klingelt und wer telefoniert. Eine Nebenstelle klingelt? „Übernehmen“ holt den Anruf zu Ihnen. Ihre Telefonanlage muss die Überwachung von Nebenstellen (BLF) erlauben.</li>
+<li><b>Nachrichten</b>: ein neuer Bereich, um den SIP-Nutzern Ihres Anbieters oder Ihrer Telefonanlage zu schreiben, zum Beispiel Ihren Kollegen, über deren Nebenstellennummer. Es sind keine SMS.</li>
+<li><b>Bis zu 30 Anrufe gleichzeitig</b> (Lina Pro): Halten Sie so viele Anrufe, wie Ihre Arbeit verlangt. Die kostenlose Version führt 4.</li>
+<li><b>CRM-Eintrag bei jedem Anruf</b> (Lina Pro): Lina öffnet den Eintrag Ihres Gesprächspartners in Ihrem CRM, wenn der Anruf klingelt oder wenn Sie annehmen. Vorlagen für HubSpot und Zoho CRM oder Ihre eigene Adresse unter Einstellungen, Allgemein.</li>
+<li><b>Einrichtung im Team</b>: Ein Konfigurationslink oder eine Konfigurationsdatei füllt die Einstellungen eines Accounts aus, nur das Passwort bleibt einzugeben. „Diese Einstellungen teilen“ im Account-Editor erstellt Ihre eigene. Per MDM verwaltete Macs können Accounts und Einstellungen vorgeben.</li>
+<li><b>Sicherheit</b>: Ihr Gesprächspartner kann Ihren Anruf nicht mehr an eine Nummer seiner Wahl weiterleiten lassen, ein Anruflink zu einem unbekannten Server wartet im Tastenfeld auf Ihre Bestätigung, und die Bibliotheken für Telefonie und Verschlüsselung sind auf dem neuesten Stand.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.7.0</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.8.0</h3>
 <ul>
-<li><b>Modo claro</b>: Lina ya existe en claro además de en oscuro. Por defecto sigue el aspecto de tu Mac; en Ajustes, General, Aspecto, puedes dejarla siempre clara u oscura.</li>
-<li><b>Tu propio atajo</b>: el atajo global que contesta o cuelga desde cualquier app ya no es fijo. En Ajustes, General, haz clic en el campo Atajo y pulsa la combinación que prefieras; «Por defecto» recupera ⌃⌥Espacio.</li>
-<li><b>Un sitio propio</b>: Lina se ha mudado a lina-softphone.com. Los enlaces para comprar Lina Pro y leer el contrato de licencia llevan ahora allí.</li>
+<li><b>Transcripción de las llamadas grabadas</b> (Lina Pro): Lina escribe el texto de cada llamada grabada, con quién dijo qué, y la búsqueda del historial encuentra lo que se dijo. Todo se hace en tu Mac, con el reconocimiento de voz de macOS: ni el sonido ni el texto salen de él. Se activa en Ajustes, General (macOS 26 o posterior).</li>
+<li><b>Extensiones supervisadas y captura de llamadas</b> (Lina Pro): añade las extensiones de tus compañeros (Contactos, botón +, «Nueva extensión…») y mira de un vistazo quién está libre, a quién le suena el teléfono y quién está en una llamada. ¿Suena una extensión? «Capturar» atiende la llamada. Tu centralita debe permitir la supervisión de extensiones (BLF).</li>
+<li><b>Mensajes</b>: una nueva sección para escribir a los usuarios SIP de tu operador o de tu centralita, por ejemplo tus compañeros, por su número de extensión. No son SMS.</li>
+<li><b>Hasta 30 llamadas simultáneas</b> (Lina Pro): pon en espera tantas llamadas como tu trabajo necesite. La versión gratuita gestiona 4.</li>
+<li><b>Ficha del CRM en cada llamada</b> (Lina Pro): Lina abre la ficha de tu interlocutor en tu CRM cuando suena la llamada o cuando contestas. Plantillas para HubSpot y Zoho CRM, o tu propia dirección, en Ajustes, General.</li>
+<li><b>Instalación en equipo</b>: un enlace o un archivo de configuración rellena los ajustes de una cuenta, solo queda escribir la contraseña. «Compartir estos ajustes», en el editor de cuenta, crea el tuyo. Los equipos gestionados con un MDM pueden imponer cuentas y ajustes.</li>
+<li><b>Seguridad</b>: tu interlocutor ya no puede hacer transferir tu llamada a un número de su elección, un enlace de llamada hacia un servidor desconocido espera tu confirmación en el teclado, y las bibliotecas de telefonía y de cifrado están al día.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.7.0</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.8.0</h3>
 <ul>
-<li><b>Mode clair</b> : Lina existe désormais en clair comme en sombre. Par défaut, elle suit l'apparence de votre Mac ; dans Préférences, Général, Apparence, vous pouvez la garder claire ou sombre en permanence.</li>
-<li><b>Votre propre raccourci</b> : le raccourci global qui décroche ou raccroche depuis n'importe quelle app n'est plus imposé. Dans Préférences, Général, cliquez sur le champ Raccourci et tapez la combinaison de votre choix ; « Par défaut » rétablit ⌃⌥Espace.</li>
-<li><b>Un site à elle</b> : Lina a déménagé sur lina-softphone.com. Les liens pour acheter Lina Pro et lire le contrat de licence y mènent désormais.</li>
+<li><b>Transcription des appels enregistrés</b> (Lina Pro) : Lina écrit le texte de chaque appel enregistré, avec qui a dit quoi, et la recherche de l'historique retrouve ce qui a été dit. Tout se fait sur votre Mac, avec la reconnaissance vocale de macOS : ni le son ni le texte ne le quittent. À activer dans Préférences, Général (macOS 26 ou plus récent).</li>
+<li><b>Postes supervisés et interception</b> (Lina Pro) : ajoutez les postes de vos collègues (Contacts, bouton +, « Nouveau poste… ») et voyez d'un coup d'œil qui est libre, qui sonne, qui est en communication. Un poste sonne ? « Intercepter » prend l'appel. Votre standard doit autoriser la supervision des postes (BLF).</li>
+<li><b>Messages</b> : une nouvelle section pour écrire aux utilisateurs SIP de votre opérateur ou de votre standard, par exemple vos collègues, par leur numéro de poste. Ce ne sont pas des SMS.</li>
+<li><b>Jusqu'à 30 appels simultanés</b> (Lina Pro) : mettez en attente autant d'appels que votre activité le demande. La version gratuite en gère 4.</li>
+<li><b>Fiche du CRM à chaque appel</b> (Lina Pro) : Lina ouvre la fiche de votre correspondant dans votre CRM quand l'appel sonne ou quand vous décrochez. Modèles pour HubSpot et Zoho CRM, ou votre propre adresse, dans Préférences, Général.</li>
+<li><b>Installation en équipe</b> : un lien ou un fichier de configuration remplit les réglages d'un compte, il ne reste qu'à taper le mot de passe. « Partager ce réglage », dans l'éditeur de compte, crée le vôtre. Les parcs gérés par MDM peuvent imposer comptes et réglages.</li>
+<li><b>Sécurité</b> : un correspondant ne peut plus faire transférer votre appel vers un numéro de son choix, un lien d'appel vers un serveur inconnu attend votre confirmation dans le clavier, et les bibliothèques de téléphonie et de chiffrement sont à jour.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.7.0/Lina-1.7.0.dmg" length="10934202" type="application/octet-stream" sparkle:edSignature="pdS86/Qdxz0d+V9DX7YrjkydI5cJxTNzj5uIoBppobMWNNSnKO/CWcynx31Bu6eXCehISPAP4ZwxjcS/XXiJBQ=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina-1.8.0.dmg" length="9864543" type="application/octet-stream" sparkle:edSignature="94siqJPAsDjcP+5FdzG8fXPvfbxPz9babcA3BggwXoSSKML6k1Ao5ltXwqtrLx9k2XlL+6RRefkQDYoWvcm7Cg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.7.0/Lina20-19.delta" sparkle:deltaFrom="19" length="942650" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="2L0HJXb9myDqGXhbhbTBpm3CRUJednhoghLAdcp/lxEEETKyaq/jj5Tln1zMcD/DL4WZ06aPkGtSpGpWAwLQCw=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.7.0/Lina20-18.delta" sparkle:deltaFrom="18" length="949122" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="S2gXqTJyxtjcuKHnU3QFYq8mJVMNCupBtjGqiY/juf9kFONKHNZagUmgZ3+cZqz3w3Y6wwwBuv8niNBiCq15BQ=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.7.0/Lina20-17.delta" sparkle:deltaFrom="17" length="1409942" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="v/gFq8yCR53hUWYxxu4UBz0DlhPmvyxUnznwoYPulCvQm6tAdmvYKwsc4xd210Y8Jnaovh0DUXrSudRRlZmeAg=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.7.0/Lina20-16.delta" sparkle:deltaFrom="16" length="1505538" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="usOS8n8ok6iiG7Wr/X519UTmb1//ATjkBejUHu9Cq3Iy43eFFjHeHrXg2cs79l6MCAyLyLm2g/zkqm8t92fPCw=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.7.0/Lina20-15.delta" sparkle:deltaFrom="15" length="1526414" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="npF6m5uCdaxqqvEVChoWxbgvVzbJBVuQWEkApAbLk265XiIHgrKVsFDRL+SAJqOS6DrLEaaMrRYP+d5JbqS6Bg=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina21-20.delta" sparkle:deltaFrom="20" length="2878494" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T3C2FsFP33zBOqx9FdaB9f8fecuYwmYN0PyBZMXozvrn+kOeZLfOJA1VLFoAfSGvB40B2kz734u2qz7+0ZqRCg=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina21-19.delta" sparkle:deltaFrom="19" length="2910778" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="g+QuKUZZJ+nw3MRTDTUYmwFNzlDCz2/LKkli5MkCFGK/dJ5APqsN25Qlxdm7CI2RZoyjv08tCZB+/oCKYXYtBw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina21-18.delta" sparkle:deltaFrom="18" length="2910826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JLkuo1Yyluu3FkFU3d6q7zWRFIDoTTQYyp/67zK3CBosms0aZM+tlbdHmu4vhf1HB0YL5h501p419qsSZOq8DQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina21-17.delta" sparkle:deltaFrom="17" length="3031378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FbW17o+l8bJPz6My/dg2/lX3z5NsXDfq9r0ARnfr+C2LEd1hoeJf5OlNV0UjKXD1tOiHVOvkXB4mld3pkuc0CQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina21-16.delta" sparkle:deltaFrom="16" length="3072814" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0Xyd408m2+T20voMZjr5e3Gsanekpf4eS6eZIKc9B5XtO6g2JFaMbF9bQMWC2H/XLTmurMdT8bptD7Y+syPkDw=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>1.6.1</title>
-            <pubDate>Fri, 27 Nov 2026 02:30:51 +0100</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>19</sparkle:version>
-            <sparkle:shortVersionString>1.6.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.6.1</h3>
-<ul>
-<li><b>Sidebar fixed</b>: in 1.6.0 a click on Keypad, History and the other sections of the sidebar no longer did anything. They work again. Sorry for the trouble.</li>
-<li><b>Your hours</b>: in Settings, General, Availability, tell Lina when you take calls. Outside those hours it switches to “Do Not Disturb” by itself: calls go to your voicemail and stay in the history as missed calls.</li>
-<li><b>Call notes</b>: write down what was said or promised on any call of the history (the “…” button). The note comes back on screen the next time that person calls, and in the contact's card.</li>
-<li><b>Callbacks</b>: mark a call “Call Back”, with a reminder in an hour, tomorrow morning or whenever you choose. Calls to return stay at the top of the history until you have spoken to the person.</li>
-<li><b>Part of Lina Pro</b>: these three features are included in your licence, and in the 14-day trial.</li>
-<li><b>One more column</b>: the CSV export of the history now carries your notes.</li>
-</ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.1/Lina-1.6.1.dmg" length="10862601" type="application/octet-stream" sparkle:edSignature="7oGLaGz1trrUCB13Ds0ZY8bgZlpEKNRooIZehhVyGPhc1TkTdVQdDyAhZcCNZLOv6twt0FYHcyhTm95uliYWBA=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.1/Lina19-18.delta" sparkle:deltaFrom="18" length="524974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8YPIR2XPA9WIgtRAZTJCJi08HvIJSRPweTKJ0oqh47uDPLg0eW2UfWdwX8IrOLaSsYqSeyfQR4SDmdKkozOBAA=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.1/Lina19-17.delta" sparkle:deltaFrom="17" length="1321482" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="i30aU1tGTEMtpOsthk7nGAwAbIA21ubQ2+TP5BltBaMA4kJAd+PoPTDrXEbdM6uAMAOOSQ2SiFe0V1V2xeEYAg=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.1/Lina19-16.delta" sparkle:deltaFrom="16" length="1438954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qW/mDwTVhu03yzl1i7Ir/dsac1qGlkabtinw3STwBpqli56bv7gjSvZUmfUcwP6HrLJU45BgXYuDD4Ajs9EEDw=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.1/Lina19-15.delta" sparkle:deltaFrom="15" length="1462690" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Grwa6ygVNlOoQ73W3mRrUd5I9RFAXD0ZJlpXDUlN3riRbysPZWjeneXk7GwjVgWCKqRgdIMhrSdMNTvjCpa/Cw=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.1/Lina19-14.delta" sparkle:deltaFrom="14" length="1500754" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pCX79wGQn+w7xAg53acbHLRV75lHqduORfYT5F9D03v6giuuz2+ahNPzdnHrN9sTr+cxMX3ylOBrVgsq+lALBw=="/>
-            </sparkle:deltas>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.6.1</h3>
-<ul>
-<li><b>Seitenleiste repariert</b>: In 1.6.0 reagierten Tastenfeld, Verlauf und die anderen Bereiche der Seitenleiste nicht mehr auf Klicks. Sie funktionieren wieder. Bitte entschuldigen Sie die Umstände.</li>
-<li><b>Ihre Zeiten</b>: Legen Sie unter Einstellungen > Allgemein > Erreichbarkeit fest, wann Sie Anrufe annehmen. Außerhalb dieser Zeiten wechselt Lina von selbst zu „Nicht stören“: Anrufe gehen an Ihre Mailbox und bleiben als verpasste Anrufe im Verlauf.</li>
-<li><b>Anrufnotizen</b>: Notieren Sie zu jedem Anruf im Verlauf (Taste „…“), was besprochen oder zugesagt wurde. Die Notiz erscheint wieder, wenn diese Person das nächste Mal anruft, und in der Kontaktkarte.</li>
-<li><b>Rückrufe</b>: Markieren Sie einen Anruf als „Rückruf“, mit einer Erinnerung in einer Stunde, morgen früh oder zu einem Zeitpunkt Ihrer Wahl. Offene Rückrufe bleiben oben im Verlauf, bis Sie mit der Person gesprochen haben.</li>
-<li><b>Teil von Lina Pro</b>: Diese drei Funktionen sind in Ihrer Lizenz enthalten, ebenso in der 14-tägigen Testphase.</li>
-<li><b>Eine Spalte mehr</b>: Der CSV-Export des Verlaufs enthält nun Ihre Notizen.</li>
-</ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.6.1</h3>
-<ul>
-<li><b>Barra lateral reparada</b>: en la 1.6.0, un clic en Teclado, Historial y las demás secciones de la barra lateral ya no hacía nada. Vuelven a funcionar. Disculpa las molestias.</li>
-<li><b>Tu horario</b>: en Ajustes, General, Disponibilidad, indica cuándo atiendes llamadas. Fuera de ese horario, Lina pasa sola a «No molestar»: las llamadas van a tu buzón de voz y quedan en el historial como llamadas perdidas.</li>
-<li><b>Notas de llamada</b>: anota lo que se dijo o lo que prometiste en cualquier llamada del historial (botón «…»). La nota vuelve a la pantalla la próxima vez que esa persona llame, y en la ficha del contacto.</li>
-<li><b>Llamadas pendientes</b>: marca una llamada «Llamar más tarde», con un recordatorio dentro de una hora, mañana por la mañana o cuando elijas. Las llamadas por devolver siguen arriba en el historial hasta que hayas hablado con la persona.</li>
-<li><b>En Lina Pro</b>: estas tres funciones están incluidas en tu licencia y en la prueba de 14 días.</li>
-<li><b>Una columna más</b>: la exportación CSV del historial incluye ahora tus notas.</li>
-</ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.6.1</h3>
-<ul>
-<li><b>Barre latérale réparée</b>: dans la 1.6.0, un clic sur Clavier, Historique et les autres sections de la barre latérale ne faisait plus rien. Elles répondent de nouveau. Toutes nos excuses.</li>
-<li><b>Vos horaires</b>: dans Préférences, Général, Disponibilité, indiquez quand vous prenez les appels. En dehors de ces horaires, Lina passe d'elle-même en « Ne pas déranger » : les appels vont vers votre messagerie et restent dans l'historique comme appels manqués.</li>
-<li><b>Notes d'appel</b>: notez ce qui s'est dit ou ce que vous avez promis sur n'importe quel appel de l'historique (bouton « … »). La note revient à l'écran au prochain appel de cette personne, et dans la fiche du contact.</li>
-<li><b>Rappels</b>: marquez un appel « À rappeler », avec un rappel dans une heure, demain matin ou au moment de votre choix. Les appels à rendre restent en haut de l'historique tant que vous n'avez pas parlé à la personne.</li>
-<li><b>Dans Lina Pro</b>: ces trois fonctions sont comprises dans votre licence, et dans l'essai de 14 jours.</li>
-<li><b>Une colonne de plus</b>: l'export CSV de l'historique contient désormais vos notes.</li>
-</ul>]]></description>
-        </item>
-        <item>
-            <title>1.6.0</title>
-            <pubDate>Fri, 27 Nov 2026 02:20:29 +0100</pubDate>
-            <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>18</sparkle:version>
-            <sparkle:shortVersionString>1.6.0</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.6.0</h3>
-<ul>
-<li><b>Your hours</b>: in Settings, General, Availability, tell Lina when you take calls. Outside those hours it switches to “Do Not Disturb” by itself: calls go to your voicemail and stay in the history as missed calls.</li>
-<li><b>Call notes</b>: write down what was said or promised on any call of the history (the “…” button). The note comes back on screen the next time that person calls, and in the contact's card.</li>
-<li><b>Callbacks</b>: mark a call “Call Back”, with a reminder in an hour, tomorrow morning or whenever you choose. Calls to return stay at the top of the history until you have spoken to the person.</li>
-<li><b>Part of Lina Pro</b>: these three features are included in your licence, and in the 14-day trial.</li>
-<li><b>One more column</b>: the CSV export of the history now carries your notes.</li>
-</ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.0/Lina-1.6.0.dmg" length="10860849" type="application/octet-stream" sparkle:edSignature="AoZiln/orMyMO7LNENMEC6V1bhqOyKUfCwrCyORIQdaW5sx1s6Rwytb1vAVZTGvPxvHdJbcFooy8/+Plxx4SCg=="/>
-            <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.0/Lina18-17.delta" sparkle:deltaFrom="17" length="1306026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="HRbMWLATCRsLapRr/y9w21Mvf+L33ZiJ4tBDrC8Udkrhqc8gnF7flIr77+cFgbWIaRAvV9zu/8H9SjVv2bOPCQ=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.0/Lina18-16.delta" sparkle:deltaFrom="16" length="1422854" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Be0TSb+hbdYoPOkuBgLxsAQsdoHyYUww0oBJsRIq0Rs3uigdFiyflXOycUv3AxfSTR8SaPEfH5lw0EgoeItpBQ=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.0/Lina18-15.delta" sparkle:deltaFrom="15" length="1451290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zJ6fDykU1P7YFO8xBNmWmrSYXz9L1clFkiZuVg/BUVFyRW5ijRiFk7sFXwrDPy+cm3YdDFkBxeg05IArCatlDg=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.0/Lina18-14.delta" sparkle:deltaFrom="14" length="1492370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="h7lyReoGwPHv7e7JtxvlnjZDCLcmsWG6cPB2Nqcbi5Z6AaVBWqAJMG0w56EOxuRlCVAnjrqmHJ4XUP6uo7grBg=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.6.0/Lina18-13.delta" sparkle:deltaFrom="13" length="1489542" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Z8AuF1ObFAPobeNSLsLSgmHJ52kBMiWV3HOgown5v0ZN5SJhSLB0iUCGVjZ0U0YXVTHvrrqGeIlz59qAjYiHDg=="/>
-            </sparkle:deltas>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.6.0</h3>
-<ul>
-<li><b>Ihre Zeiten</b>: Legen Sie unter Einstellungen > Allgemein > Erreichbarkeit fest, wann Sie Anrufe annehmen. Außerhalb dieser Zeiten wechselt Lina von selbst zu „Nicht stören“: Anrufe gehen an Ihre Mailbox und bleiben als verpasste Anrufe im Verlauf.</li>
-<li><b>Anrufnotizen</b>: Notieren Sie zu jedem Anruf im Verlauf (Taste „…“), was besprochen oder zugesagt wurde. Die Notiz erscheint wieder, wenn diese Person das nächste Mal anruft, und in der Kontaktkarte.</li>
-<li><b>Rückrufe</b>: Markieren Sie einen Anruf als „Rückruf“, mit einer Erinnerung in einer Stunde, morgen früh oder zu einem Zeitpunkt Ihrer Wahl. Offene Rückrufe bleiben oben im Verlauf, bis Sie mit der Person gesprochen haben.</li>
-<li><b>Teil von Lina Pro</b>: Diese drei Funktionen sind in Ihrer Lizenz enthalten, ebenso in der 14-tägigen Testphase.</li>
-<li><b>Eine Spalte mehr</b>: Der CSV-Export des Verlaufs enthält nun Ihre Notizen.</li>
-</ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.6.0</h3>
-<ul>
-<li><b>Tu horario</b>: en Ajustes, General, Disponibilidad, indica cuándo atiendes llamadas. Fuera de ese horario, Lina pasa sola a «No molestar»: las llamadas van a tu buzón de voz y quedan en el historial como llamadas perdidas.</li>
-<li><b>Notas de llamada</b>: anota lo que se dijo o lo que prometiste en cualquier llamada del historial (botón «…»). La nota vuelve a la pantalla la próxima vez que esa persona llame, y en la ficha del contacto.</li>
-<li><b>Llamadas pendientes</b>: marca una llamada «Llamar más tarde», con un recordatorio dentro de una hora, mañana por la mañana o cuando elijas. Las llamadas por devolver siguen arriba en el historial hasta que hayas hablado con la persona.</li>
-<li><b>En Lina Pro</b>: estas tres funciones están incluidas en tu licencia y en la prueba de 14 días.</li>
-<li><b>Una columna más</b>: la exportación CSV del historial incluye ahora tus notas.</li>
-</ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.6.0</h3>
-<ul>
-<li><b>Vos horaires</b>: dans Préférences, Général, Disponibilité, indiquez quand vous prenez les appels. En dehors de ces horaires, Lina passe d'elle-même en « Ne pas déranger » : les appels vont vers votre messagerie et restent dans l'historique comme appels manqués.</li>
-<li><b>Notes d'appel</b>: notez ce qui s'est dit ou ce que vous avez promis sur n'importe quel appel de l'historique (bouton « … »). La note revient à l'écran au prochain appel de cette personne, et dans la fiche du contact.</li>
-<li><b>Rappels</b>: marquez un appel « À rappeler », avec un rappel dans une heure, demain matin ou au moment de votre choix. Les appels à rendre restent en haut de l'historique tant que vous n'avez pas parlé à la personne.</li>
-<li><b>Dans Lina Pro</b>: ces trois fonctions sont comprises dans votre licence, et dans l'essai de 14 jours.</li>
-<li><b>Une colonne de plus</b>: l'export CSV de l'historique contient désormais vos notes.</li>
-</ul>]]></description>
         </item>
     </channel>
 </rss>
