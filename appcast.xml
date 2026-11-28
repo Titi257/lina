@@ -3,35 +3,35 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.8.1</title>
-            <pubDate>Sat, 28 Nov 2026 18:18:10 +0100</pubDate>
+            <title>1.8.2</title>
+            <pubDate>Sat, 28 Nov 2026 19:26:57 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
+            <sparkle:version>23</sparkle:version>
+            <sparkle:shortVersionString>1.8.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.8.1</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.8.2</h3>
 <ul>
-<li><b>A silent microphone is flagged</b>: if your microphone sends no sound during a call (a Bluetooth headset that is switched off and still the Mac's input, for example), the call screen says so after three seconds, instead of leaving the other party in silence.</li>
-<li><b>A clear request to update</b>: if a version of Lina becomes too old to activate or renew a licence, the About pane says so and offers the update. Your key is kept.</li>
+<li><b>A backup microphone takes over</b>: when your microphone sends no sound during a call (a Bluetooth headset that is switched off, for example), Lina moves that call to the Mac's built-in microphone after three seconds and says so on the call screen. Your settings are not changed.</li>
+<li><b>Cleaner transcripts</b>: a reply no longer starts with a stray comma or full stop.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.8.1</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.8.2</h3>
 <ul>
-<li><b>Hinweis bei stummem Mikrofon</b>: wenn Ihr Mikrofon während eines Anrufs keinen Ton sendet (zum Beispiel ein ausgeschaltetes Bluetooth-Headset, das noch der Eingang des Mac ist), zeigt der Anrufbildschirm das nach drei Sekunden an, statt Ihren Gesprächspartner in Stille zu lassen.</li>
-<li><b>Klare Aufforderung zum Update</b>: wenn eine Version von Lina zu alt ist, um eine Lizenz zu aktivieren oder zu erneuern, steht das unter „Über“, mit dem Update gleich daneben. Ihr Schlüssel bleibt erhalten.</li>
+<li><b>Ein Ersatzmikrofon springt ein</b>: Wenn Ihr Mikrofon während eines Anrufs keinen Ton sendet (zum Beispiel ein ausgeschaltetes Bluetooth-Headset), wechselt Lina für diesen Anruf nach drei Sekunden auf das integrierte Mikrofon des Mac und zeigt das auf dem Anrufbildschirm an. Ihre Einstellungen bleiben unverändert.</li>
+<li><b>Sauberere Transkripte</b>: Eine Antwort beginnt nicht mehr mit einem einzelnen Komma oder Punkt.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.8.1</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.8.2</h3>
 <ul>
-<li><b>Aviso de micrófono mudo</b>: si tu micrófono no envía ningún sonido durante una llamada (unos auriculares Bluetooth apagados que siguen siendo la entrada del Mac, por ejemplo), la pantalla de llamada lo indica a los tres segundos, en lugar de dejar a tu interlocutor en silencio.</li>
-<li><b>Actualización pedida con claridad</b>: si una versión de Lina es demasiado antigua para activar o renovar una licencia, «Acerca de» lo indica y propone la actualización. Tu clave se conserva.</li>
+<li><b>Un micrófono de reserva toma el relevo</b>: cuando su micrófono no envía ningún sonido durante una llamada (unos auriculares Bluetooth apagados, por ejemplo), Lina pasa esa llamada al micrófono integrado del Mac al cabo de tres segundos y lo indica en la pantalla de llamada. Sus ajustes no cambian.</li>
+<li><b>Transcripciones más limpias</b>: una réplica ya no empieza con una coma o un punto sueltos.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.8.1</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.8.2</h3>
 <ul>
-<li><b>Micro muet signalé</b> : si votre micro n'envoie aucun son pendant un appel (un casque Bluetooth éteint resté l'entrée du Mac, par exemple), l'écran d'appel le dit au bout de trois secondes, au lieu de laisser votre correspondant dans le silence.</li>
-<li><b>Mise à jour demandée clairement</b> : si une version de Lina devient trop ancienne pour activer ou renouveler une licence, « À propos » le dit et propose la mise à jour. Votre clé est conservée.</li>
+<li><b>Un micro de secours prend le relais</b> : quand votre micro n'envoie aucun son pendant un appel (un casque Bluetooth éteint, par exemple), Lina passe cet appel sur le micro intégré du Mac au bout de trois secondes et l'indique sur l'écran d'appel. Vos réglages ne changent pas.</li>
+<li><b>Transcriptions plus propres</b> : une réplique ne commence plus par une virgule ou un point isolé.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.1/Lina-1.8.1.dmg" length="9872083" type="application/octet-stream" sparkle:edSignature="njT1O5cMr8yn4gss79h+1lSH9rm/CCkSDVtca3937FKg+356fsYqOx/lZU5RsYdc0lMyk9zJs7Xwnf8vkepgAA=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.2/Lina-1.8.2.dmg" length="9878553" type="application/octet-stream" sparkle:edSignature="O84qzy0mveefLMoUyUO8aIjOgrPX9Rt831YqK87dXS5zbAMspIkcpz7hipIaUWx93Okzp3Z8rzRIdE0U8r3lBA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.1/Lina22-21.delta" sparkle:deltaFrom="21" length="699902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9UV9Aec0ThqBDsb4574Q1tSIty3/Pr6xxL1NOyEhbxlFIRGvIeDECkZ0bZPsBqfXlrmljx/HDsstdqD41xOiAg=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.2/Lina23-22.delta" sparkle:deltaFrom="22" length="685238" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="yEMJkmONEWuWHhwA8jOP+Ko3bxizoreHRb+qU/suV2Xeh13DSKLMdVyd0Itqz8+82m82TbxH7O0gjck5uWrzCQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
