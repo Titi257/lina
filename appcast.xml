@@ -3,59 +3,35 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.8.0</title>
-            <pubDate>Sat, 28 Nov 2026 17:04:54 +0100</pubDate>
+            <title>1.8.1</title>
+            <pubDate>Sat, 28 Nov 2026 18:18:10 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>21</sparkle:version>
-            <sparkle:shortVersionString>1.8.0</sparkle:shortVersionString>
+            <sparkle:version>22</sparkle:version>
+            <sparkle:shortVersionString>1.8.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.8.0</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.8.1</h3>
 <ul>
-<li><b>Transcripts of recorded calls</b> (Lina Pro): Lina writes the text of each recorded call, with who said what, and the history's search finds what was said. It all happens on your Mac, with macOS's speech recognition: neither the audio nor the text leaves it. Turn it on in Settings, General (macOS 26 or later).</li>
-<li><b>Monitored extensions and call pickup</b> (Lina Pro): add your colleagues' extensions (Contacts, + button, “New extension…”) and see at a glance who is free, whose phone is ringing and who is on a call. An extension rings? “Pick up” takes the call. Your PBX must allow extension monitoring (BLF).</li>
-<li><b>Messages</b>: a new section to write to the SIP users of your provider or PBX, your colleagues for instance, by their extension number. These are not SMS.</li>
-<li><b>Up to 30 calls at once</b> (Lina Pro): put as many calls on hold as your work needs. The free version handles 4.</li>
-<li><b>CRM record at each call</b> (Lina Pro): Lina opens your caller's record in your CRM when the call rings or when you answer. Templates for HubSpot and Zoho CRM, or your own address, in Settings, General.</li>
-<li><b>Team setup</b>: a configuration link or file fills in an account's settings, only the password is left to type. “Share these settings”, in the account editor, creates yours. Fleets managed with an MDM can enforce accounts and settings.</li>
-<li><b>Security</b>: the other party can no longer have your call transferred to a number of their choosing, a call link to an unknown server waits for your confirmation in the keypad, and the telephony and encryption libraries are up to date.</li>
+<li><b>A silent microphone is flagged</b>: if your microphone sends no sound during a call (a Bluetooth headset that is switched off and still the Mac's input, for example), the call screen says so after three seconds, instead of leaving the other party in silence.</li>
+<li><b>A clear request to update</b>: if a version of Lina becomes too old to activate or renew a licence, the About pane says so and offers the update. Your key is kept.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.8.0</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.8.1</h3>
 <ul>
-<li><b>Transkription aufgenommener Anrufe</b> (Lina Pro): Lina schreibt den Text jedes aufgenommenen Anrufs mit, samt wer was gesagt hat, und die Suche im Verlauf findet das Gesagte. Alles geschieht auf Ihrem Mac, mit der Spracherkennung von macOS: Weder der Ton noch der Text verlassen ihn. Einzuschalten unter Einstellungen, Allgemein (macOS 26 oder neuer).</li>
-<li><b>Überwachte Nebenstellen und Anrufübernahme</b> (Lina Pro): Fügen Sie die Nebenstellen Ihrer Kollegen hinzu (Kontakte, Taste +, „Neue Nebenstelle …“) und sehen Sie auf einen Blick, wer frei ist, bei wem es klingelt und wer telefoniert. Eine Nebenstelle klingelt? „Übernehmen“ holt den Anruf zu Ihnen. Ihre Telefonanlage muss die Überwachung von Nebenstellen (BLF) erlauben.</li>
-<li><b>Nachrichten</b>: ein neuer Bereich, um den SIP-Nutzern Ihres Anbieters oder Ihrer Telefonanlage zu schreiben, zum Beispiel Ihren Kollegen, über deren Nebenstellennummer. Es sind keine SMS.</li>
-<li><b>Bis zu 30 Anrufe gleichzeitig</b> (Lina Pro): Halten Sie so viele Anrufe, wie Ihre Arbeit verlangt. Die kostenlose Version führt 4.</li>
-<li><b>CRM-Eintrag bei jedem Anruf</b> (Lina Pro): Lina öffnet den Eintrag Ihres Gesprächspartners in Ihrem CRM, wenn der Anruf klingelt oder wenn Sie annehmen. Vorlagen für HubSpot und Zoho CRM oder Ihre eigene Adresse unter Einstellungen, Allgemein.</li>
-<li><b>Einrichtung im Team</b>: Ein Konfigurationslink oder eine Konfigurationsdatei füllt die Einstellungen eines Accounts aus, nur das Passwort bleibt einzugeben. „Diese Einstellungen teilen“ im Account-Editor erstellt Ihre eigene. Per MDM verwaltete Macs können Accounts und Einstellungen vorgeben.</li>
-<li><b>Sicherheit</b>: Ihr Gesprächspartner kann Ihren Anruf nicht mehr an eine Nummer seiner Wahl weiterleiten lassen, ein Anruflink zu einem unbekannten Server wartet im Tastenfeld auf Ihre Bestätigung, und die Bibliotheken für Telefonie und Verschlüsselung sind auf dem neuesten Stand.</li>
+<li><b>Hinweis bei stummem Mikrofon</b>: wenn Ihr Mikrofon während eines Anrufs keinen Ton sendet (zum Beispiel ein ausgeschaltetes Bluetooth-Headset, das noch der Eingang des Mac ist), zeigt der Anrufbildschirm das nach drei Sekunden an, statt Ihren Gesprächspartner in Stille zu lassen.</li>
+<li><b>Klare Aufforderung zum Update</b>: wenn eine Version von Lina zu alt ist, um eine Lizenz zu aktivieren oder zu erneuern, steht das unter „Über“, mit dem Update gleich daneben. Ihr Schlüssel bleibt erhalten.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.8.0</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.8.1</h3>
 <ul>
-<li><b>Transcripción de las llamadas grabadas</b> (Lina Pro): Lina escribe el texto de cada llamada grabada, con quién dijo qué, y la búsqueda del historial encuentra lo que se dijo. Todo se hace en tu Mac, con el reconocimiento de voz de macOS: ni el sonido ni el texto salen de él. Se activa en Ajustes, General (macOS 26 o posterior).</li>
-<li><b>Extensiones supervisadas y captura de llamadas</b> (Lina Pro): añade las extensiones de tus compañeros (Contactos, botón +, «Nueva extensión…») y mira de un vistazo quién está libre, a quién le suena el teléfono y quién está en una llamada. ¿Suena una extensión? «Capturar» atiende la llamada. Tu centralita debe permitir la supervisión de extensiones (BLF).</li>
-<li><b>Mensajes</b>: una nueva sección para escribir a los usuarios SIP de tu operador o de tu centralita, por ejemplo tus compañeros, por su número de extensión. No son SMS.</li>
-<li><b>Hasta 30 llamadas simultáneas</b> (Lina Pro): pon en espera tantas llamadas como tu trabajo necesite. La versión gratuita gestiona 4.</li>
-<li><b>Ficha del CRM en cada llamada</b> (Lina Pro): Lina abre la ficha de tu interlocutor en tu CRM cuando suena la llamada o cuando contestas. Plantillas para HubSpot y Zoho CRM, o tu propia dirección, en Ajustes, General.</li>
-<li><b>Instalación en equipo</b>: un enlace o un archivo de configuración rellena los ajustes de una cuenta, solo queda escribir la contraseña. «Compartir estos ajustes», en el editor de cuenta, crea el tuyo. Los equipos gestionados con un MDM pueden imponer cuentas y ajustes.</li>
-<li><b>Seguridad</b>: tu interlocutor ya no puede hacer transferir tu llamada a un número de su elección, un enlace de llamada hacia un servidor desconocido espera tu confirmación en el teclado, y las bibliotecas de telefonía y de cifrado están al día.</li>
+<li><b>Aviso de micrófono mudo</b>: si tu micrófono no envía ningún sonido durante una llamada (unos auriculares Bluetooth apagados que siguen siendo la entrada del Mac, por ejemplo), la pantalla de llamada lo indica a los tres segundos, en lugar de dejar a tu interlocutor en silencio.</li>
+<li><b>Actualización pedida con claridad</b>: si una versión de Lina es demasiado antigua para activar o renovar una licencia, «Acerca de» lo indica y propone la actualización. Tu clave se conserva.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.8.0</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.8.1</h3>
 <ul>
-<li><b>Transcription des appels enregistrés</b> (Lina Pro) : Lina écrit le texte de chaque appel enregistré, avec qui a dit quoi, et la recherche de l'historique retrouve ce qui a été dit. Tout se fait sur votre Mac, avec la reconnaissance vocale de macOS : ni le son ni le texte ne le quittent. À activer dans Préférences, Général (macOS 26 ou plus récent).</li>
-<li><b>Postes supervisés et interception</b> (Lina Pro) : ajoutez les postes de vos collègues (Contacts, bouton +, « Nouveau poste… ») et voyez d'un coup d'œil qui est libre, qui sonne, qui est en communication. Un poste sonne ? « Intercepter » prend l'appel. Votre standard doit autoriser la supervision des postes (BLF).</li>
-<li><b>Messages</b> : une nouvelle section pour écrire aux utilisateurs SIP de votre opérateur ou de votre standard, par exemple vos collègues, par leur numéro de poste. Ce ne sont pas des SMS.</li>
-<li><b>Jusqu'à 30 appels simultanés</b> (Lina Pro) : mettez en attente autant d'appels que votre activité le demande. La version gratuite en gère 4.</li>
-<li><b>Fiche du CRM à chaque appel</b> (Lina Pro) : Lina ouvre la fiche de votre correspondant dans votre CRM quand l'appel sonne ou quand vous décrochez. Modèles pour HubSpot et Zoho CRM, ou votre propre adresse, dans Préférences, Général.</li>
-<li><b>Installation en équipe</b> : un lien ou un fichier de configuration remplit les réglages d'un compte, il ne reste qu'à taper le mot de passe. « Partager ce réglage », dans l'éditeur de compte, crée le vôtre. Les parcs gérés par MDM peuvent imposer comptes et réglages.</li>
-<li><b>Sécurité</b> : un correspondant ne peut plus faire transférer votre appel vers un numéro de son choix, un lien d'appel vers un serveur inconnu attend votre confirmation dans le clavier, et les bibliothèques de téléphonie et de chiffrement sont à jour.</li>
+<li><b>Micro muet signalé</b> : si votre micro n'envoie aucun son pendant un appel (un casque Bluetooth éteint resté l'entrée du Mac, par exemple), l'écran d'appel le dit au bout de trois secondes, au lieu de laisser votre correspondant dans le silence.</li>
+<li><b>Mise à jour demandée clairement</b> : si une version de Lina devient trop ancienne pour activer ou renouveler une licence, « À propos » le dit et propose la mise à jour. Votre clé est conservée.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina-1.8.0.dmg" length="9864543" type="application/octet-stream" sparkle:edSignature="94siqJPAsDjcP+5FdzG8fXPvfbxPz9babcA3BggwXoSSKML6k1Ao5ltXwqtrLx9k2XlL+6RRefkQDYoWvcm7Cg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.1/Lina-1.8.1.dmg" length="9872083" type="application/octet-stream" sparkle:edSignature="njT1O5cMr8yn4gss79h+1lSH9rm/CCkSDVtca3937FKg+356fsYqOx/lZU5RsYdc0lMyk9zJs7Xwnf8vkepgAA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina21-20.delta" sparkle:deltaFrom="20" length="2878494" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="T3C2FsFP33zBOqx9FdaB9f8fecuYwmYN0PyBZMXozvrn+kOeZLfOJA1VLFoAfSGvB40B2kz734u2qz7+0ZqRCg=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina21-19.delta" sparkle:deltaFrom="19" length="2910778" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="g+QuKUZZJ+nw3MRTDTUYmwFNzlDCz2/LKkli5MkCFGK/dJ5APqsN25Qlxdm7CI2RZoyjv08tCZB+/oCKYXYtBw=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina21-18.delta" sparkle:deltaFrom="18" length="2910826" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JLkuo1Yyluu3FkFU3d6q7zWRFIDoTTQYyp/67zK3CBosms0aZM+tlbdHmu4vhf1HB0YL5h501p419qsSZOq8DQ=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina21-17.delta" sparkle:deltaFrom="17" length="3031378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FbW17o+l8bJPz6My/dg2/lX3z5NsXDfq9r0ARnfr+C2LEd1hoeJf5OlNV0UjKXD1tOiHVOvkXB4mld3pkuc0CQ=="/>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.0/Lina21-16.delta" sparkle:deltaFrom="16" length="3072814" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0Xyd408m2+T20voMZjr5e3Gsanekpf4eS6eZIKc9B5XtO6g2JFaMbF9bQMWC2H/XLTmurMdT8bptD7Y+syPkDw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.8.1/Lina22-21.delta" sparkle:deltaFrom="21" length="699902" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9UV9Aec0ThqBDsb4574Q1tSIty3/Pr6xxL1NOyEhbxlFIRGvIeDECkZ0bZPsBqfXlrmljx/HDsstdqD41xOiAg=="/>
             </sparkle:deltas>
         </item>
     </channel>
