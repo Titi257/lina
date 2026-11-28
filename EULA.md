@@ -2,7 +2,7 @@
 
 **Éditeur :** KB Digital Services LLC, société immatriculée dans l'État du Wyoming (États-Unis) sous le numéro 2026-002040292, siège : 30 N Gould St, Ste R, Sheridan, WY 82801, contact@kevin-boileux.com (« l'Éditeur »).
 **Logiciel :** Lina, softphone SIP pour macOS (« le Logiciel »).
-**Version du contrat :** 1.1 du 31 octobre 2026 (activation en ligne de Lina Pro, version 1.2 du Logiciel).
+**Version du contrat :** 1.2 du 28 novembre 2026 (Lina Pro se met en pause après 14 jours sans connexion, au lieu de 30 ; fonctions de la version 1.8 du Logiciel).
 
 En installant ou en utilisant le Logiciel, vous (« l'Utilisateur ») acceptez le présent contrat. Si vous ne l'acceptez pas, n'installez pas et n'utilisez pas le Logiciel.
 
@@ -10,7 +10,7 @@ En installant ou en utilisant le Logiciel, vous (« l'Utilisateur ») acceptez l
 
 - **Version gratuite :** le Logiciel se télécharge et s'utilise gratuitement, sans limite de durée, avec un seul compte SIP actif.
 - **Essai de Lina Pro :** pendant 14 jours à compter de la première ouverture, toutes les fonctions de Lina Pro sont disponibles.
-- **Lina Pro :** une clé de licence achetée débloque les comptes SIP multiples, le transfert supervisé, l'historique illimité avec son export et les statistiques d'appels.
+- **Lina Pro :** une clé de licence achetée débloque l'enregistrement des appels, les noms, photos et listes des Contacts du Mac, les comptes SIP multiples, le transfert supervisé, la conférence à trois, la transcription des appels enregistrés, la supervision des postes avec interception d'appel, jusqu'à 30 appels simultanés, la fiche du CRM à chaque appel, l'historique illimité avec son export, les statistiques d'appels, les horaires de disponibilité, les notes d'appel et les rappels.
 
 Le Logiciel est **concédé sous licence, non vendu**.
 
@@ -37,7 +37,7 @@ Le Logiciel intègre des composants tiers sous licences permissives : baresip et
 
 ## 6. Données personnelles
 
-Le Logiciel n'envoie aucune télémétrie. Seuls l'essai et l'activation de Lina Pro contactent le serveur de l'Éditeur, avec une empreinte anonyme du Mac (et la clé, pour une activation) ; l'activation est renouvelée en arrière-plan, et Lina Pro se met en pause après 30 jours sans connexion jusqu'au renouvellement. Les identifiants SIP sont conservés dans le trousseau macOS ; les comptes, contacts, historique et préférences restent sur le Mac. Les appels passent directement entre l'Utilisateur et son opérateur VoIP. Le Logiciel consulte seulement, une fois par jour, la liste publique des mises à jour, sans transmettre d'identifiant. La politique de confidentialité complète est publiée sur kevin-boileux.com/fr/lina/confidentialite.
+Le Logiciel n'envoie aucune télémétrie. Seuls l'essai et l'activation de Lina Pro contactent le serveur de l'Éditeur, avec une empreinte anonyme du Mac (et la clé, pour une activation) ; l'activation est renouvelée en arrière-plan, et Lina Pro se met en pause après 14 jours sans connexion jusqu'au renouvellement. Les identifiants SIP sont conservés dans le trousseau macOS ; les comptes, contacts, historique et préférences restent sur le Mac. Les appels passent directement entre l'Utilisateur et son opérateur VoIP. Le Logiciel consulte seulement, une fois par jour, la liste publique des mises à jour, sans transmettre d'identifiant. La politique de confidentialité complète est publiée sur kevin-boileux.com/fr/lina/confidentialite.
 
 ## 7. Garantie
 
