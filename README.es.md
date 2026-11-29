@@ -18,6 +18,7 @@ Haz y recibe llamadas en tu Mac con cualquier operador SIP o centralita (Asteris
 
 - **Llamadas que funcionan:** espera, transferencia ciega y asistida, llamada en espera con cambio de línea en un clic, teclado DTMF, indicador de buzón de voz, motivo claro cuando una llamada falla (ocupado, número desconocido).
 - **Llamar con un clic:** los números de tu navegador, CRM o Contactos (enlaces `tel:`, `callto:`, `sip:`) llaman con Lina.
+- **Llamadas salientes bajo control:** permite solo ciertos prefijos, o prohíbe algunos (tarificación adicional, internacional); los números de emergencia siempre pasan.
 - **Seguridad comprobable:** señalización TLS y voz SRTP, con un indicador honesto que solo dice «cifrado» cuando la voz realmente lo está.
 - **Hecha para Mac:** barra de menús, notificaciones con Responder y Rechazar, modo No molestar, atajo global (⌃⌥Espacio) para responder o colgar, actualizaciones automáticas.
 - **Privada:** sin cuenta ni telemetría. Las contraseñas se quedan en el llavero de macOS y todo lo demás en tu Mac.
@@ -27,7 +28,7 @@ Haz y recibe llamadas en tu Mac con cualquier operador SIP o centralita (Asteris
 La versión gratuita no tiene límite de tiempo y gestiona una cuenta SIP. Cada instalación nueva incluye **14 días de Lina Pro**.
 
 **Lina Pro, 29 € por usuario, pago único** (actualizaciones de la versión 1 incluidas):
-grabación de llamadas, nombres, fotos y listas de los Contactos del Mac, varias cuentas SIP, transferencia asistida, conferencia a tres, transcripción de las llamadas grabadas en tu Mac, extensiones supervisadas (BLF) con captura de llamadas, hasta 30 llamadas simultáneas, ficha del CRM en cada llamada, historial ilimitado con exportación CSV, estadísticas de llamadas, horario de disponibilidad, notas de llamada y llamadas pendientes.
+grabación de llamadas, nombres, fotos y listas de los Contactos del Mac, varias cuentas SIP, transferencia asistida, conferencia a tres, transcripción de las llamadas grabadas en tu Mac, extensiones supervisadas (BLF) con captura de llamadas, hasta 30 llamadas simultáneas, ficha del CRM en cada llamada, lista de destinos impuesta por la organización (MDM), historial ilimitado con exportación CSV, estadísticas de llamadas, horario de disponibilidad, notas de llamada y llamadas pendientes.
 
 [Comprar Lina Pro](https://lina-softphone.com/es#acheter)
 

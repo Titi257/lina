@@ -18,6 +18,7 @@ Telefonieren Sie auf Ihrem Mac mit jedem SIP-Anbieter oder jeder Telefonanlage (
 
 - **Anrufe, die einfach funktionieren:** Halten, unbetreute und betreute Weiterleitung, Dreierkonferenz, Anklopfen mit Wechsel per Klick, DTMF-Tastenfeld, Mailbox-Anzeige, klare Gründe bei fehlgeschlagenen Anrufen (besetzt, unbekannte Nummer).
 - **Klicken zum Anrufen:** Nummern im Browser, im CRM oder in Kontakte (Links `tel:`, `callto:`, `sip:`) rufen über Lina an.
+- **Ausgehende Anrufe im Griff:** nur bestimmte Vorwahlen zulassen oder einzelne sperren (Sonderrufnummern, Ausland); Notrufnummern gehen immer durch.
 - **Überprüfbare Sicherheit:** Signalisierung über TLS und Sprache über SRTP, mit einer ehrlichen Anzeige, die „verschlüsselt“ nur dann zeigt, wenn der Ton es wirklich ist.
 - **Für den Mac gemacht:** Steuerung über die Menüleiste, Mitteilungen mit Annehmen / Ablehnen, „Nicht stören“, ein globaler Kurzbefehl (⌃⌥Leertaste) zum Annehmen oder Auflegen, automatische Updates.
 - **Privat:** kein Benutzerkonto, keine Telemetrie. Passwörter bleiben im macOS-Schlüsselbund, alles andere bleibt auf Ihrem Mac.
@@ -27,7 +28,7 @@ Telefonieren Sie auf Ihrem Mac mit jedem SIP-Anbieter oder jeder Telefonanlage (
 Die kostenlose Version ist zeitlich unbegrenzt und unterstützt einen SIP-Account. Jede neue Installation enthält **14 Tage Lina Pro**.
 
 **Lina Pro, 29 € pro Benutzer, Einmalkauf** (Updates der Version 1 inklusive):
-Anrufaufnahme, Namen, Fotos und Listen aus den Kontakten des Mac, mehrere SIP-Accounts, betreute Weiterleitung, Dreierkonferenz, Transkription aufgenommener Anrufe auf Ihrem Mac, überwachte Nebenstellen (BLF) mit Anrufübernahme, bis zu 30 Anrufe gleichzeitig, CRM-Eintrag bei jedem Anruf, unbegrenzter Verlauf mit CSV-Export, Anrufstatistiken, Erreichbarkeitszeiten, Anrufnotizen und Rückrufe.
+Anrufaufnahme, Namen, Fotos und Listen aus den Kontakten des Mac, mehrere SIP-Accounts, betreute Weiterleitung, Dreierkonferenz, Transkription aufgenommener Anrufe auf Ihrem Mac, überwachte Nebenstellen (BLF) mit Anrufübernahme, bis zu 30 Anrufe gleichzeitig, CRM-Eintrag bei jedem Anruf, von der Organisation vorgegebene Zielliste (MDM), unbegrenzter Verlauf mit CSV-Export, Anrufstatistiken, Erreichbarkeitszeiten, Anrufnotizen und Rückrufe.
 
 [Lina Pro kaufen](https://lina-softphone.com/de#acheter)
 

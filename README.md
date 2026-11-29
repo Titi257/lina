@@ -18,6 +18,7 @@ Make and receive calls on your Mac with any SIP provider or PBX (Asterisk, FreeP
 
 - **Calls that just work:** hold, blind and attended transfer, three-way conference, call waiting with one click to switch lines, DTMF keypad, voicemail indicator, clear reasons when a call fails (busy, unknown number).
 - **Click to call:** numbers in your browser, CRM or Contacts (`tel:`, `callto:`, `sip:` links) call through Lina.
+- **Outgoing calls under control:** allow only some prefixes, or block some (premium-rate numbers, international calls); emergency numbers always go through.
 - **Security you can check:** TLS signaling and SRTP audio, with an honest badge that says « encrypted » only when the audio really is.
 - **Built for the Mac:** menu bar control, notifications with Answer / Decline, Do Not Disturb, a global shortcut (⌃⌥Space) to answer or hang up, automatic updates.
 - **Private:** no account, no telemetry. Passwords stay in the macOS Keychain, everything else stays on your Mac.
@@ -27,7 +28,7 @@ Make and receive calls on your Mac with any SIP provider or PBX (Asterisk, FreeP
 The free version has no time limit and runs one SIP account. Every new install includes **14 days of Lina Pro**.
 
 **Lina Pro, €29 per user, one-time purchase** (updates for version 1 included):
-call recording, names, photos and lists from your Mac Contacts, multiple SIP accounts, attended transfer, three-way conference, transcripts of recorded calls written on your Mac, monitored extensions (BLF) with call pickup, up to 30 calls at once, the CRM record at each call, unlimited history with CSV export, call statistics, availability hours, call notes and callbacks.
+call recording, names, photos and lists from your Mac Contacts, multiple SIP accounts, attended transfer, three-way conference, transcripts of recorded calls written on your Mac, monitored extensions (BLF) with call pickup, up to 30 calls at once, the CRM record at each call, a destination list enforced by your organisation (MDM), unlimited history with CSV export, call statistics, availability hours, call notes and callbacks.
 
 [Buy Lina Pro](https://lina-softphone.com/en#acheter)
 
