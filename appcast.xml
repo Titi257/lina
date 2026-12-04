@@ -3,36 +3,35 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.9.0</title>
-            <pubDate>Sun, 29 Nov 2026 04:29:36 +0100</pubDate>
+            <title>1.9.1</title>
+            <pubDate>Fri, 04 Dec 2026 09:22:31 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>24</sparkle:version>
-            <sparkle:shortVersionString>1.9.0</sparkle:shortVersionString>
+            <sparkle:version>25</sparkle:version>
+            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.9.0</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.9.1</h3>
 <ul>
-<li><b>Limit outgoing calls by prefix</b>: in Settings, General, “Outgoing calls”, choose “Only these prefixes” or “Never these prefixes” (0900 for premium-rate numbers, 00 for international calls, for example). Lina refuses the call before placing it, whether it comes from the keypad, a clicked link, the history, a contact or a transfer. Emergency numbers always go through.</li>
-<li><b>For teams</b>: the same rule fits in a configuration file (.linaconfig). With Lina Pro, an MDM profile can enforce it: it can then no longer be changed on the Mac.</li>
+<li><b>Calls refused with “Authentication rejected by the provider”</b>: some providers ask for the password twice when a call is placed, although the line is connected. Lina now answers both requests and the call goes through.</li>
+<li><b>Your Mac's contacts, one click away</b>: when the Contacts screen is empty, it now offers “Show the Mac's contacts” (Lina Pro). macOS asks for your permission at that moment.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.0</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.1</h3>
 <ul>
-<li><b>Ausgehende Anrufe nach Vorwahl begrenzen</b>: Wählen Sie in Einstellungen, Allgemein, „Ausgehende Anrufe“ entweder „Nur diese Vorwahlen“ oder „Nie diese Vorwahlen“ (zum Beispiel 0900 für Sonderrufnummern, 00 für Auslandsgespräche). Lina lehnt den Anruf ab, bevor er aufgebaut wird, egal ob er vom Tastenfeld, einem angeklickten Link, aus dem Verlauf, von einem Kontakt oder aus einer Weiterleitung kommt. Notrufnummern gehen immer durch.</li>
-<li><b>Für Teams</b>: Dieselbe Regel passt in eine Konfigurationsdatei (.linaconfig). Mit Lina Pro kann ein MDM-Profil sie vorgeben: Sie lässt sich dann auf dem Mac nicht mehr ändern.</li>
+<li><b>Abgelehnte Anrufe mit „Authentifizierung vom Anbieter abgelehnt“</b>: Manche Anbieter fragen das Passwort beim Anruf zweimal ab, obwohl die Leitung verbunden ist. Lina beantwortet jetzt beide Anfragen, und der Anruf kommt zustande.</li>
+<li><b>Die Kontakte Ihres Mac mit einem Klick</b>: Ist der Bildschirm „Kontakte“ leer, bietet er nun „Kontakte des Mac anzeigen“ an (Lina Pro). macOS fragt Sie in diesem Moment nach der Erlaubnis.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.0</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.1</h3>
 <ul>
-<li><b>Limita las llamadas salientes por prefijo</b>: en Ajustes, General, «Llamadas salientes», elige «Solo estos prefijos» o «Nunca estos prefijos» (803 para números de tarificación adicional, 00 para las llamadas internacionales, por ejemplo). Lina rechaza la llamada antes de realizarla, venga del teclado, de un enlace pulsado, del historial, de un contacto o de una transferencia. Los números de emergencia siempre pasan.</li>
-<li><b>Para los equipos</b>: la misma regla cabe en un archivo de configuración (.linaconfig). Con Lina Pro, un perfil MDM puede imponerla: entonces ya no se puede modificar en el Mac.</li>
-<li><b>Textos en español</b>: los textos recientes te tutean, como el resto de la app.</li>
+<li><b>Llamadas rechazadas con «Autenticación rechazada por el operador»</b>: algunos operadores piden la contraseña dos veces al llamar, aunque la línea esté conectada. Lina responde ahora a las dos peticiones y la llamada sale.</li>
+<li><b>Los contactos de tu Mac con un clic</b>: cuando la pantalla Contactos está vacía, ofrece «Mostrar los contactos del Mac» (Lina Pro). macOS te pide permiso en ese momento.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.0</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.1</h3>
 <ul>
-<li><b>Limitez les appels sortants par préfixe</b> : dans Préférences, Général, « Appels sortants », choisissez « Seulement ces préfixes » ou « Jamais ces préfixes » (0899 pour des numéros surtaxés, 00 pour l'international, par exemple). Lina refuse l'appel avant de le passer, qu'il vienne du clavier, d'un lien cliqué, de l'historique, d'un contact ou d'un transfert. Les numéros d'urgence passent toujours.</li>
-<li><b>Pour les équipes</b> : la même règle se met dans un fichier de configuration (.linaconfig). Avec Lina Pro, un profil MDM peut l'imposer : elle ne se modifie alors plus sur le Mac.</li>
+<li><b>Appels refusés avec « Authentification refusée par l'opérateur »</b> : certains opérateurs demandent le mot de passe deux fois au moment de l'appel, alors que la ligne est connectée. Lina répond désormais aux deux demandes et l'appel passe.</li>
+<li><b>Les contacts de votre Mac en un clic</b> : quand l'écran Contacts est vide, il propose « Afficher les contacts du Mac » (Lina Pro). macOS vous demande l'autorisation à ce moment-là.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.0/Lina-1.9.0.dmg" length="9950096" type="application/octet-stream" sparkle:edSignature="P0xpHX+F6gSlYMS8XkNcQFb+1jjOu0HU0lixFEedWKTpQFh7c4Q1PMxGW7NjJ3yUrSc7Ka4WHBvWepsOOlciDQ=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.1/Lina-1.9.1.dmg" length="9962234" type="application/octet-stream" sparkle:edSignature="P1Q4Tl2hD5I8FgYabxfBFSd9ztzAp1bllSanKSiNYhON9Ttu3Bsy5jPXAxE5q7e/lx5xQX9lbKJELr98AC0rDg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.0/Lina24-23.delta" sparkle:deltaFrom="23" length="820222" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8B+r0viUK+Lri8YjOkYt7vYrC7ZUts2yeC1PrrceHGBLhSu4qZNifTct6Hk+WuS9Qn8BL4S63xezsEc5nk/kDQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.1/Lina25-24.delta" sparkle:deltaFrom="24" length="568734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tq/XtXDmCYwKtMxaCKVFt+qtMGC5EJ4LBb/m1odUwnHxUuquDPyLY6CW04ctgAA9QtBE9xMQhZacCCuN5MHZBg=="/>
             </sparkle:deltas>
         </item>
     </channel>
