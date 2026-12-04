@@ -1,0 +1,6 @@
+<h3>Novedades de Lina 1.9.3</h3>
+<ul>
+<li><b>Llamadas con los operadores que tienen varios servidores tras un mismo nombre</b>: cuando el primer servidor respondía que no estaba disponible, Lina pasaba al siguiente y luego enviaba el resto del intercambio al primero. Los dos servidores volvían a pedir la contraseña por turnos y la llamada terminaba en «Autenticación rechazada», aunque la contraseña era correcta. Ahora Lina se queda con el servidor que responde.</li>
+<li><b>El motivo real de una llamada rechazada</b>: un operador que no está disponible se indica ahora como tal, y ya no como un problema de contraseña.</li>
+<li><b>Archivo de diagnóstico</b>: ahora dice cuál de los servidores del operador respondió qué, paso a paso. Sigue sin contener contraseñas, números ni nombres.</li>
+</ul>

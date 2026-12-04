@@ -1,0 +1,6 @@
+<h3>What's new in Lina 1.9.3</h3>
+<ul>
+<li><b>Calls with providers that run several servers behind one name</b>: when the first server answered that it was unavailable, Lina moved on to the next one, then sent the rest of the exchange back to the first. The two servers kept asking for the password in turn and the call ended on "Authentication rejected", although the password was right. Lina now stays with the server that answers.</li>
+<li><b>The real reason of a refused call</b>: a provider that is unavailable is now reported as such, no longer as a password problem.</li>
+<li><b>Diagnostic file</b>: it now tells which of the provider's servers answered what, step by step. It still holds no password, no number and no name.</li>
+</ul>

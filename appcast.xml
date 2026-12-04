@@ -3,35 +3,39 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.9.2</title>
-            <pubDate>Fri, 04 Dec 2026 10:05:17 +0100</pubDate>
+            <title>1.9.3</title>
+            <pubDate>Fri, 04 Dec 2026 11:55:42 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>26</sparkle:version>
-            <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
+            <sparkle:version>27</sparkle:version>
+            <sparkle:shortVersionString>1.9.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.9.2</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.9.3</h3>
 <ul>
-<li><b>Calls with providers that kept refusing them</b>: on a call, Lina no longer writes the standard port in its own address, as other softphones do. Some hosted switchboards asked for the password again and again because of it, although the line was connected.</li>
-<li><b>A more useful diagnostic file</b>: when a provider refuses a call, the file you can send to support now says what the provider answered. It still holds no password, no number and no name.</li>
+<li><b>Calls with providers that run several servers behind one name</b>: when the first server answered that it was unavailable, Lina moved on to the next one, then sent the rest of the exchange back to the first. The two servers kept asking for the password in turn and the call ended on "Authentication rejected", although the password was right. Lina now stays with the server that answers.</li>
+<li><b>The real reason of a refused call</b>: a provider that is unavailable is now reported as such, no longer as a password problem.</li>
+<li><b>Diagnostic file</b>: it now tells which of the provider's servers answered what, step by step. It still holds no password, no number and no name.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.2</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.3</h3>
 <ul>
-<li><b>Anrufe bei Anbietern, die sie bisher ablehnten</b>: Bei einem Anruf schreibt Lina den Standardport nicht mehr in die eigene Adresse, so wie andere Softphones. Manche gehosteten Telefonanlagen fragten deshalb immer wieder nach dem Passwort, obwohl die Leitung verbunden war.</li>
-<li><b>Eine nützlichere Diagnosedatei</b>: Lehnt ein Anbieter einen Anruf ab, steht in der Datei, die Sie an den Support senden können, nun, was der Anbieter geantwortet hat. Sie enthält weiterhin weder Passwort noch Nummer noch Namen.</li>
+<li><b>Anrufe bei Anbietern mit mehreren Servern hinter einem Namen</b>: Meldete sich der erste Server als nicht verfügbar, wechselte Lina zum nächsten und schickte den Rest des Austauschs dann wieder an den ersten. Die beiden Server fragten abwechselnd nach dem Passwort, und der Anruf endete mit „Authentifizierung abgelehnt“, obwohl das Passwort stimmte. Lina bleibt jetzt bei dem Server, der antwortet.</li>
+<li><b>Der wirkliche Grund eines abgelehnten Anrufs</b>: Ein nicht verfügbarer Anbieter wird jetzt als solcher gemeldet, nicht mehr als Passwortproblem.</li>
+<li><b>Diagnosedatei</b>: Sie zeigt jetzt Schritt für Schritt, welcher Server des Anbieters was geantwortet hat. Sie enthält weiterhin weder Passwort noch Nummer noch Namen.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.2</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.3</h3>
 <ul>
-<li><b>Llamadas con los operadores que las rechazaban</b>: durante una llamada, Lina ya no escribe el puerto estándar en su propia dirección, igual que los demás softphones. Algunas centralitas alojadas volvían a pedir la contraseña una y otra vez por ese motivo, aunque la línea estuviera conectada.</li>
-<li><b>Un archivo de diagnóstico más útil</b>: cuando un operador rechaza una llamada, el archivo que puedes enviar al soporte dice ahora qué respondió el operador. Sigue sin contener contraseñas, números ni nombres.</li>
+<li><b>Llamadas con los operadores que tienen varios servidores tras un mismo nombre</b>: cuando el primer servidor respondía que no estaba disponible, Lina pasaba al siguiente y luego enviaba el resto del intercambio al primero. Los dos servidores volvían a pedir la contraseña por turnos y la llamada terminaba en «Autenticación rechazada», aunque la contraseña era correcta. Ahora Lina se queda con el servidor que responde.</li>
+<li><b>El motivo real de una llamada rechazada</b>: un operador que no está disponible se indica ahora como tal, y ya no como un problema de contraseña.</li>
+<li><b>Archivo de diagnóstico</b>: ahora dice cuál de los servidores del operador respondió qué, paso a paso. Sigue sin contener contraseñas, números ni nombres.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.2</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.3</h3>
 <ul>
-<li><b>Appels avec les opérateurs qui les refusaient</b> : pendant un appel, Lina n'écrit plus le port standard dans sa propre adresse, comme les autres softphones. Certains standards hébergés redemandaient le mot de passe sans fin à cause de lui, alors que la ligne était connectée.</li>
-<li><b>Un fichier de diagnostic plus utile</b> : quand un opérateur refuse un appel, le fichier que vous pouvez envoyer au support dit maintenant ce que l'opérateur a répondu. Il ne contient toujours ni mot de passe, ni numéro, ni nom.</li>
+<li><b>Appels avec les opérateurs qui ont plusieurs serveurs derrière un même nom</b> : quand le premier serveur se disait indisponible, Lina passait au suivant, puis renvoyait la suite de l'échange au premier. Les deux serveurs redemandaient le mot de passe à tour de rôle et l'appel finissait sur « Authentification refusée », alors que le mot de passe était bon. Lina reste maintenant sur le serveur qui répond.</li>
+<li><b>La vraie raison d'un appel refusé</b> : un opérateur indisponible est maintenant signalé comme tel, et non comme un problème de mot de passe.</li>
+<li><b>Fichier de diagnostic</b> : il indique maintenant lequel des serveurs de l'opérateur a répondu quoi, étape par étape. Il ne contient toujours ni mot de passe, ni numéro, ni nom.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.2/Lina-1.9.2.dmg" length="9963857" type="application/octet-stream" sparkle:edSignature="caAO40sndVrBX2giejHOwj2cO3Pigi3U5Rl3KnL4RyQU3yYgQnpbOXKJNSsizFU3hNUZlurVb/MU7epzxnOiAw=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.3/Lina-1.9.3.dmg" length="9968015" type="application/octet-stream" sparkle:edSignature="cGls0yJ03ibO+aPyX7ELSBwuD0nik/j7YGCQ0WlNhX5SaTwb6JShBWn1bAdBjda2UbSu2zjEKdA4o3sbO+TeDw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.2/Lina26-25.delta" sparkle:deltaFrom="25" length="562890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UWaVg5IW2PhsGsCeMWeRCFZWV+2b3+2ihHuQ7Ir+n7P1l76XOGxDx2KJbmfMR+qEjWWmkZzhaCl6m51AOdZxAw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.3/Lina27-26.delta" sparkle:deltaFrom="26" length="524010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Fe0bPIvDV26Xml1xtEZE/s6xngo1MmBdnXhAR/xrNi/a797gx1q3ia83ypySpE3HBPYlvRXj4OOza47sLuHCAA=="/>
             </sparkle:deltas>
         </item>
     </channel>
