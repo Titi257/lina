@@ -3,35 +3,35 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.9.1</title>
-            <pubDate>Fri, 04 Dec 2026 09:22:31 +0100</pubDate>
+            <title>1.9.2</title>
+            <pubDate>Fri, 04 Dec 2026 10:05:17 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>25</sparkle:version>
-            <sparkle:shortVersionString>1.9.1</sparkle:shortVersionString>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>1.9.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.9.1</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.9.2</h3>
 <ul>
-<li><b>Calls refused with “Authentication rejected by the provider”</b>: some providers ask for the password twice when a call is placed, although the line is connected. Lina now answers both requests and the call goes through.</li>
-<li><b>Your Mac's contacts, one click away</b>: when the Contacts screen is empty, it now offers “Show the Mac's contacts” (Lina Pro). macOS asks for your permission at that moment.</li>
+<li><b>Calls with providers that kept refusing them</b>: on a call, Lina no longer writes the standard port in its own address, as other softphones do. Some hosted switchboards asked for the password again and again because of it, although the line was connected.</li>
+<li><b>A more useful diagnostic file</b>: when a provider refuses a call, the file you can send to support now says what the provider answered. It still holds no password, no number and no name.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.1</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.2</h3>
 <ul>
-<li><b>Abgelehnte Anrufe mit „Authentifizierung vom Anbieter abgelehnt“</b>: Manche Anbieter fragen das Passwort beim Anruf zweimal ab, obwohl die Leitung verbunden ist. Lina beantwortet jetzt beide Anfragen, und der Anruf kommt zustande.</li>
-<li><b>Die Kontakte Ihres Mac mit einem Klick</b>: Ist der Bildschirm „Kontakte“ leer, bietet er nun „Kontakte des Mac anzeigen“ an (Lina Pro). macOS fragt Sie in diesem Moment nach der Erlaubnis.</li>
+<li><b>Anrufe bei Anbietern, die sie bisher ablehnten</b>: Bei einem Anruf schreibt Lina den Standardport nicht mehr in die eigene Adresse, so wie andere Softphones. Manche gehosteten Telefonanlagen fragten deshalb immer wieder nach dem Passwort, obwohl die Leitung verbunden war.</li>
+<li><b>Eine nützlichere Diagnosedatei</b>: Lehnt ein Anbieter einen Anruf ab, steht in der Datei, die Sie an den Support senden können, nun, was der Anbieter geantwortet hat. Sie enthält weiterhin weder Passwort noch Nummer noch Namen.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.1</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.2</h3>
 <ul>
-<li><b>Llamadas rechazadas con «Autenticación rechazada por el operador»</b>: algunos operadores piden la contraseña dos veces al llamar, aunque la línea esté conectada. Lina responde ahora a las dos peticiones y la llamada sale.</li>
-<li><b>Los contactos de tu Mac con un clic</b>: cuando la pantalla Contactos está vacía, ofrece «Mostrar los contactos del Mac» (Lina Pro). macOS te pide permiso en ese momento.</li>
+<li><b>Llamadas con los operadores que las rechazaban</b>: durante una llamada, Lina ya no escribe el puerto estándar en su propia dirección, igual que los demás softphones. Algunas centralitas alojadas volvían a pedir la contraseña una y otra vez por ese motivo, aunque la línea estuviera conectada.</li>
+<li><b>Un archivo de diagnóstico más útil</b>: cuando un operador rechaza una llamada, el archivo que puedes enviar al soporte dice ahora qué respondió el operador. Sigue sin contener contraseñas, números ni nombres.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.1</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.2</h3>
 <ul>
-<li><b>Appels refusés avec « Authentification refusée par l'opérateur »</b> : certains opérateurs demandent le mot de passe deux fois au moment de l'appel, alors que la ligne est connectée. Lina répond désormais aux deux demandes et l'appel passe.</li>
-<li><b>Les contacts de votre Mac en un clic</b> : quand l'écran Contacts est vide, il propose « Afficher les contacts du Mac » (Lina Pro). macOS vous demande l'autorisation à ce moment-là.</li>
+<li><b>Appels avec les opérateurs qui les refusaient</b> : pendant un appel, Lina n'écrit plus le port standard dans sa propre adresse, comme les autres softphones. Certains standards hébergés redemandaient le mot de passe sans fin à cause de lui, alors que la ligne était connectée.</li>
+<li><b>Un fichier de diagnostic plus utile</b> : quand un opérateur refuse un appel, le fichier que vous pouvez envoyer au support dit maintenant ce que l'opérateur a répondu. Il ne contient toujours ni mot de passe, ni numéro, ni nom.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.1/Lina-1.9.1.dmg" length="9962234" type="application/octet-stream" sparkle:edSignature="P1Q4Tl2hD5I8FgYabxfBFSd9ztzAp1bllSanKSiNYhON9Ttu3Bsy5jPXAxE5q7e/lx5xQX9lbKJELr98AC0rDg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.2/Lina-1.9.2.dmg" length="9963857" type="application/octet-stream" sparkle:edSignature="caAO40sndVrBX2giejHOwj2cO3Pigi3U5Rl3KnL4RyQU3yYgQnpbOXKJNSsizFU3hNUZlurVb/MU7epzxnOiAw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.1/Lina25-24.delta" sparkle:deltaFrom="24" length="568734" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="tq/XtXDmCYwKtMxaCKVFt+qtMGC5EJ4LBb/m1odUwnHxUuquDPyLY6CW04ctgAA9QtBE9xMQhZacCCuN5MHZBg=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.2/Lina26-25.delta" sparkle:deltaFrom="25" length="562890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="UWaVg5IW2PhsGsCeMWeRCFZWV+2b3+2ihHuQ7Ir+n7P1l76XOGxDx2KJbmfMR+qEjWWmkZzhaCl6m51AOdZxAw=="/>
             </sparkle:deltas>
         </item>
     </channel>
