@@ -3,39 +3,42 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.9.3</title>
-            <pubDate>Fri, 04 Dec 2026 11:55:42 +0100</pubDate>
+            <title>1.9.4</title>
+            <pubDate>Wed, 09 Dec 2026 10:28:14 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>27</sparkle:version>
-            <sparkle:shortVersionString>1.9.3</sparkle:shortVersionString>
+            <sparkle:version>28</sparkle:version>
+            <sparkle:shortVersionString>1.9.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.9.3</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.9.4</h3>
 <ul>
-<li><b>Calls with providers that run several servers behind one name</b>: when the first server answered that it was unavailable, Lina moved on to the next one, then sent the rest of the exchange back to the first. The two servers kept asking for the password in turn and the call ended on "Authentication rejected", although the password was right. Lina now stays with the server that answers.</li>
-<li><b>The real reason of a refused call</b>: a provider that is unavailable is now reported as such, no longer as a password problem.</li>
-<li><b>Diagnostic file</b>: it now tells which of the provider's servers answered what, step by step. It still holds no password, no number and no name.</li>
+<li><b>A line that does not register is no longer shown as online</b>: with "Register with the server" switched off, Lina sent nothing to the provider and still showed a green dot, so a line could look connected and never ring. It now reads "No registration", and Lina says what that means.</li>
+<li><b>A warning when registration is probably needed</b>: if a username and a password are filled in on a line that does not register, the account screen says so and offers "Turn on registration" in one click.</li>
+<li><b>Server typed with its port</b>: "sip.example.com:5062" in the server field is now understood, and the port goes to its own field.</li>
+<li><b>English, Spanish and German</b>: the button that closes the account screen after a successful connection said "Ended"; it now says "Done".</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.3</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.4</h3>
 <ul>
-<li><b>Anrufe bei Anbietern mit mehreren Servern hinter einem Namen</b>: Meldete sich der erste Server als nicht verfügbar, wechselte Lina zum nächsten und schickte den Rest des Austauschs dann wieder an den ersten. Die beiden Server fragten abwechselnd nach dem Passwort, und der Anruf endete mit „Authentifizierung abgelehnt“, obwohl das Passwort stimmte. Lina bleibt jetzt bei dem Server, der antwortet.</li>
-<li><b>Der wirkliche Grund eines abgelehnten Anrufs</b>: Ein nicht verfügbarer Anbieter wird jetzt als solcher gemeldet, nicht mehr als Passwortproblem.</li>
-<li><b>Diagnosedatei</b>: Sie zeigt jetzt Schritt für Schritt, welcher Server des Anbieters was geantwortet hat. Sie enthält weiterhin weder Passwort noch Nummer noch Namen.</li>
+<li><b>Eine Leitung ohne Registrierung wird nicht mehr als online angezeigt</b>: War „Beim Server registrieren“ ausgeschaltet, schickte Lina nichts an den Anbieter und zeigte trotzdem einen grünen Punkt. Eine Leitung konnte also verbunden aussehen und nie klingeln. Sie zeigt jetzt „Ohne Registrierung“, und Lina erklärt, was das bedeutet.</li>
+<li><b>Ein Hinweis, wenn die Registrierung wahrscheinlich nötig ist</b>: Sind Benutzername und Passwort bei einer Leitung ohne Registrierung eingetragen, weist der Account-Bildschirm darauf hin und bietet „Registrierung aktivieren“ mit einem Klick an.</li>
+<li><b>Server mit Port eingegeben</b>: „sip.example.com:5062“ im Serverfeld wird jetzt verstanden, und der Port kommt in sein eigenes Feld.</li>
+<li><b>Schaltfläche „Fertig“</b>: Die Schaltfläche, die den Account-Bildschirm nach erfolgreicher Verbindung schließt, hieß „Beendet“.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.3</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.4</h3>
 <ul>
-<li><b>Llamadas con los operadores que tienen varios servidores tras un mismo nombre</b>: cuando el primer servidor respondía que no estaba disponible, Lina pasaba al siguiente y luego enviaba el resto del intercambio al primero. Los dos servidores volvían a pedir la contraseña por turnos y la llamada terminaba en «Autenticación rechazada», aunque la contraseña era correcta. Ahora Lina se queda con el servidor que responde.</li>
-<li><b>El motivo real de una llamada rechazada</b>: un operador que no está disponible se indica ahora como tal, y ya no como un problema de contraseña.</li>
-<li><b>Archivo de diagnóstico</b>: ahora dice cuál de los servidores del operador respondió qué, paso a paso. Sigue sin contener contraseñas, números ni nombres.</li>
+<li><b>Una línea que no se registra ya no aparece como conectada</b>: con «Registrarse en el servidor» desactivado, Lina no enviaba nada al operador y aun así mostraba un punto verde. Una línea podía parecer conectada y no sonar nunca. Ahora indica «Sin registro», y Lina explica lo que significa.</li>
+<li><b>Un aviso cuando el registro es probablemente necesario</b>: si hay un usuario y una contraseña en una línea que no se registra, la pantalla de la cuenta lo señala y ofrece «Activar el registro» con un clic.</li>
+<li><b>Servidor escrito con su puerto</b>: «sip.example.com:5062» en el campo del servidor ahora se entiende, y el puerto pasa a su propio campo.</li>
+<li><b>Botón «Listo»</b>: el botón que cierra la pantalla de la cuenta tras una conexión correcta decía «Finalizada».</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.3</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.4</h3>
 <ul>
-<li><b>Appels avec les opérateurs qui ont plusieurs serveurs derrière un même nom</b> : quand le premier serveur se disait indisponible, Lina passait au suivant, puis renvoyait la suite de l'échange au premier. Les deux serveurs redemandaient le mot de passe à tour de rôle et l'appel finissait sur « Authentification refusée », alors que le mot de passe était bon. Lina reste maintenant sur le serveur qui répond.</li>
-<li><b>La vraie raison d'un appel refusé</b> : un opérateur indisponible est maintenant signalé comme tel, et non comme un problème de mot de passe.</li>
-<li><b>Fichier de diagnostic</b> : il indique maintenant lequel des serveurs de l'opérateur a répondu quoi, étape par étape. Il ne contient toujours ni mot de passe, ni numéro, ni nom.</li>
+<li><b>Une ligne qui ne s'enregistre pas n'est plus affichée comme connectée</b> : avec « S'enregistrer auprès du serveur » désactivé, Lina n'envoyait rien à l'opérateur et affichait quand même un point vert. Une ligne pouvait donc sembler connectée et ne jamais sonner. Elle indique maintenant « Sans enregistrement », et Lina explique ce que cela veut dire.</li>
+<li><b>Un avertissement quand l'enregistrement est sans doute nécessaire</b> : si un identifiant et un mot de passe sont saisis sur une ligne qui ne s'enregistre pas, l'écran du compte le signale et propose « Activer l'enregistrement » en un clic.</li>
+<li><b>Serveur saisi avec son port</b> : « sip.example.com:5062 » dans le champ du serveur est maintenant compris, et le port va dans son propre champ.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.3/Lina-1.9.3.dmg" length="9968015" type="application/octet-stream" sparkle:edSignature="cGls0yJ03ibO+aPyX7ELSBwuD0nik/j7YGCQ0WlNhX5SaTwb6JShBWn1bAdBjda2UbSu2zjEKdA4o3sbO+TeDw=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.4/Lina-1.9.4.dmg" length="9982700" type="application/octet-stream" sparkle:edSignature="XUdIBfi/DH/DwaxmhJ6jbzwYVRpxsdlmzGDlJv6YzzsUuiOAgREn5M4HT6XnZZiUWuS5l2Wln8Ph/eNesQgNAw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.3/Lina27-26.delta" sparkle:deltaFrom="26" length="524010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Fe0bPIvDV26Xml1xtEZE/s6xngo1MmBdnXhAR/xrNi/a797gx1q3ia83ypySpE3HBPYlvRXj4OOza47sLuHCAA=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.4/Lina28-27.delta" sparkle:deltaFrom="27" length="662078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZI5nw+oNhwAV94usRXWcJgRNBcZ0EX0qaHMaJGJRqYFoKO6t2smI0iYi7PW4xQAJI97DEqIL88AjLo16+5jJBg=="/>
             </sparkle:deltas>
         </item>
     </channel>
