@@ -3,31 +3,31 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.9.6</title>
-            <pubDate>Wed, 09 Dec 2026 16:59:29 +0100</pubDate>
+            <title>1.9.7</title>
+            <pubDate>Wed, 09 Dec 2026 19:08:28 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>30</sparkle:version>
-            <sparkle:shortVersionString>1.9.6</sparkle:shortVersionString>
+            <sparkle:version>31</sparkle:version>
+            <sparkle:shortVersionString>1.9.7</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.9.6</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.9.7</h3>
 <ul>
-<li><b>A refused password is no longer sent again by itself</b>: when a server rejects the user name or password, Lina now stops and waits for you to correct them or to click retry. Before, it kept trying every minute or so, and some providers block your internet address after three failed sign-ins: the line then showed "The server does not respond" even with the right password.</li>
+<li><b>Pasted passwords</b>: a user name or password copied from an email often carries an invisible space at the end, and the server then refused it. Lina now removes such spaces at both ends.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.6</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.7</h3>
 <ul>
-<li><b>Ein abgelehntes Passwort wird nicht mehr von selbst erneut gesendet</b>: Lehnt ein Server Benutzername oder Passwort ab, hält Lina an und wartet, bis Sie die Daten korrigieren oder auf „Erneut versuchen“ klicken. Bisher versuchte Lina es etwa jede Minute erneut, und manche Anbieter sperren Ihre Internetadresse nach drei Fehlversuchen: Die Leitung zeigte dann „Der Server antwortet nicht“, selbst mit dem richtigen Passwort.</li>
+<li><b>Eingefügte Passwörter</b>: Ein aus einer E-Mail kopierter Benutzername oder ein Passwort enthält oft ein unsichtbares Leerzeichen am Ende, und der Server lehnte es ab. Lina entfernt solche Leerzeichen jetzt an beiden Enden.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.6</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.7</h3>
 <ul>
-<li><b>Una contraseña rechazada ya no se reenvía sola</b>: cuando un servidor rechaza el usuario o la contraseña, Lina se detiene y espera a que los corrijas o pulses reintentar. Antes lo intentaba de nuevo cada minuto más o menos, y algunos operadores bloquean tu dirección de Internet tras tres intentos fallidos: la línea mostraba entonces «El servidor no responde», incluso con la contraseña correcta.</li>
+<li><b>Contraseñas pegadas</b>: un usuario o una contraseña copiados de un correo suelen llevar un espacio invisible al final, y el servidor los rechazaba. Lina elimina ahora esos espacios en ambos extremos.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.6</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.7</h3>
 <ul>
-<li><b>Un mot de passe refusé n'est plus renvoyé tout seul</b> : quand un serveur refuse l'identifiant ou le mot de passe, Lina s'arrête et attend que vous les corrigiez ou que vous cliquiez sur réessayer. Avant, Lina réessayait environ chaque minute, et certains opérateurs bloquent votre adresse Internet après trois échecs : la ligne affichait alors « Le serveur ne répond pas », même avec le bon mot de passe.</li>
+<li><b>Mots de passe collés</b> : un identifiant ou un mot de passe copié depuis un e-mail emporte souvent une espace invisible à la fin, et le serveur le refusait. Lina retire désormais ces espaces aux deux extrémités.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.6/Lina-1.9.6.dmg" length="9994472" type="application/octet-stream" sparkle:edSignature="CtImdinLxRUIg6Xu7cLMnKv4kQxYdRj7RPmV8qIHztIFXtrfwR7wHUQF3svWgHhJJoTrorvs6cLWmWTnCdwoDg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.7/Lina-1.9.7.dmg" length="9995901" type="application/octet-stream" sparkle:edSignature="mx5u9UZWobOemdNqQCt4JnIoEiSdcNV1cxc5vk7zFqeRKqP3zP7ZEffvt4r2bL2KTef12dQ0jdzFzhPk333NAw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.6/Lina30-29.delta" sparkle:deltaFrom="29" length="527190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wfyqFjgqAptSO0iTdtnAIZS1gwBp0xovS7d10SYBUpS28kdDIUBfGopf8gJR7QoyKfr3z9GKEJXaAzNLkDUuAw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.7/Lina31-30.delta" sparkle:deltaFrom="30" length="580614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JfRYMJNMbSQR6q27fTNkz0x67dJvHncQey1/V08X0EFzTMd7bchiIsLO6aSqdweJLa7+4H243k+Vtdw49mK4Aw=="/>
             </sparkle:deltas>
         </item>
     </channel>
