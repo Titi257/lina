@@ -3,35 +3,31 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.9.5</title>
-            <pubDate>Wed, 09 Dec 2026 15:55:47 +0100</pubDate>
+            <title>1.9.6</title>
+            <pubDate>Wed, 09 Dec 2026 16:59:29 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>29</sparkle:version>
-            <sparkle:shortVersionString>1.9.5</sparkle:shortVersionString>
+            <sparkle:version>30</sparkle:version>
+            <sparkle:shortVersionString>1.9.6</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.9.5</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.9.6</h3>
 <ul>
-<li><b>Send diagnostics</b>: in Settings, About, one click prepares an email to support with Lina's technical log attached, instead of looking for a file in the Library. The log holds no password, no number and no name, and nothing leaves your Mac until you send the email yourself.</li>
-<li><b>Lost your key?</b>: a link next to the license field takes you to the page that sends your Lina Pro key again to the address of your purchase.</li>
+<li><b>A refused password is no longer sent again by itself</b>: when a server rejects the user name or password, Lina now stops and waits for you to correct them or to click retry. Before, it kept trying every minute or so, and some providers block your internet address after three failed sign-ins: the line then showed "The server does not respond" even with the right password.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.5</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.6</h3>
 <ul>
-<li><b>Diagnose senden</b>: Unter Einstellungen, Über bereitet ein Klick eine E-Mail an den Support mit Linas technischem Protokoll im Anhang vor, statt eine Datei in der Library zu suchen. Das Protokoll enthält weder Passwort noch Nummer noch Namen, und nichts verlässt Ihren Mac, bevor Sie die E-Mail selbst senden.</li>
-<li><b>Schlüssel verloren?</b>: Ein Link neben dem Lizenzfeld führt zu der Seite, die Ihren Lina-Pro-Schlüssel erneut an die Adresse Ihres Kaufs sendet.</li>
+<li><b>Ein abgelehntes Passwort wird nicht mehr von selbst erneut gesendet</b>: Lehnt ein Server Benutzername oder Passwort ab, hält Lina an und wartet, bis Sie die Daten korrigieren oder auf „Erneut versuchen“ klicken. Bisher versuchte Lina es etwa jede Minute erneut, und manche Anbieter sperren Ihre Internetadresse nach drei Fehlversuchen: Die Leitung zeigte dann „Der Server antwortet nicht“, selbst mit dem richtigen Passwort.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.5</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.6</h3>
 <ul>
-<li><b>Enviar el diagnóstico</b>: en Ajustes, Acerca de, un clic prepara un correo para el soporte con el registro técnico de Lina adjunto, en lugar de buscar un archivo en la Biblioteca. El registro no contiene contraseñas, números ni nombres, y nada sale de tu Mac hasta que envías el correo tú mismo.</li>
-<li><b>¿Has perdido la clave?</b>: un enlace junto al campo de licencia lleva a la página que reenvía tu clave de Lina Pro a la dirección de tu compra.</li>
+<li><b>Una contraseña rechazada ya no se reenvía sola</b>: cuando un servidor rechaza el usuario o la contraseña, Lina se detiene y espera a que los corrijas o pulses reintentar. Antes lo intentaba de nuevo cada minuto más o menos, y algunos operadores bloquean tu dirección de Internet tras tres intentos fallidos: la línea mostraba entonces «El servidor no responde», incluso con la contraseña correcta.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.5</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.6</h3>
 <ul>
-<li><b>Envoyer le diagnostic</b> : dans Préférences, À propos, un clic prépare un e-mail au support avec le journal technique de Lina en pièce jointe, au lieu d'aller chercher un fichier dans la Bibliothèque. Le journal ne contient ni mot de passe, ni numéro, ni nom, et rien ne quitte votre Mac tant que vous n'envoyez pas l'e-mail vous-même.</li>
-<li><b>Clé perdue ?</b> : un lien à côté du champ de licence mène à la page qui renvoie votre clé Lina Pro à l'adresse de votre achat.</li>
+<li><b>Un mot de passe refusé n'est plus renvoyé tout seul</b> : quand un serveur refuse l'identifiant ou le mot de passe, Lina s'arrête et attend que vous les corrigiez ou que vous cliquiez sur réessayer. Avant, Lina réessayait environ chaque minute, et certains opérateurs bloquent votre adresse Internet après trois échecs : la ligne affichait alors « Le serveur ne répond pas », même avec le bon mot de passe.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.5/Lina-1.9.5.dmg" length="9994345" type="application/octet-stream" sparkle:edSignature="Zr9lqWFAYsxIjox47vNAtooKcdUa2bZWtvopiHT7H6KzSYbvDCjW0mPEColPOGs3NdS8aH/vdWiwQnLMqi1vBw=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.6/Lina-1.9.6.dmg" length="9994472" type="application/octet-stream" sparkle:edSignature="CtImdinLxRUIg6Xu7cLMnKv4kQxYdRj7RPmV8qIHztIFXtrfwR7wHUQF3svWgHhJJoTrorvs6cLWmWTnCdwoDg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.5/Lina29-28.delta" sparkle:deltaFrom="28" length="643118" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QMsmM5jXyif/cltsBLNRO4aOovhuhV2hrm2gMh1GUHGKgKJmNTKB31GNDdaXepV7rn4oBO86p+N+eGs75geGDA=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.6/Lina30-29.delta" sparkle:deltaFrom="29" length="527190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="wfyqFjgqAptSO0iTdtnAIZS1gwBp0xovS7d10SYBUpS28kdDIUBfGopf8gJR7QoyKfr3z9GKEJXaAzNLkDUuAw=="/>
             </sparkle:deltas>
         </item>
     </channel>
