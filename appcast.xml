@@ -3,42 +3,35 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.9.4</title>
-            <pubDate>Wed, 09 Dec 2026 10:28:14 +0100</pubDate>
+            <title>1.9.5</title>
+            <pubDate>Wed, 09 Dec 2026 15:55:47 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>28</sparkle:version>
-            <sparkle:shortVersionString>1.9.4</sparkle:shortVersionString>
+            <sparkle:version>29</sparkle:version>
+            <sparkle:shortVersionString>1.9.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.9.4</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.9.5</h3>
 <ul>
-<li><b>A line that does not register is no longer shown as online</b>: with "Register with the server" switched off, Lina sent nothing to the provider and still showed a green dot, so a line could look connected and never ring. It now reads "No registration", and Lina says what that means.</li>
-<li><b>A warning when registration is probably needed</b>: if a username and a password are filled in on a line that does not register, the account screen says so and offers "Turn on registration" in one click.</li>
-<li><b>Server typed with its port</b>: "sip.example.com:5062" in the server field is now understood, and the port goes to its own field.</li>
-<li><b>English, Spanish and German</b>: the button that closes the account screen after a successful connection said "Ended"; it now says "Done".</li>
+<li><b>Send diagnostics</b>: in Settings, About, one click prepares an email to support with Lina's technical log attached, instead of looking for a file in the Library. The log holds no password, no number and no name, and nothing leaves your Mac until you send the email yourself.</li>
+<li><b>Lost your key?</b>: a link next to the license field takes you to the page that sends your Lina Pro key again to the address of your purchase.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.4</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.5</h3>
 <ul>
-<li><b>Eine Leitung ohne Registrierung wird nicht mehr als online angezeigt</b>: War „Beim Server registrieren“ ausgeschaltet, schickte Lina nichts an den Anbieter und zeigte trotzdem einen grünen Punkt. Eine Leitung konnte also verbunden aussehen und nie klingeln. Sie zeigt jetzt „Ohne Registrierung“, und Lina erklärt, was das bedeutet.</li>
-<li><b>Ein Hinweis, wenn die Registrierung wahrscheinlich nötig ist</b>: Sind Benutzername und Passwort bei einer Leitung ohne Registrierung eingetragen, weist der Account-Bildschirm darauf hin und bietet „Registrierung aktivieren“ mit einem Klick an.</li>
-<li><b>Server mit Port eingegeben</b>: „sip.example.com:5062“ im Serverfeld wird jetzt verstanden, und der Port kommt in sein eigenes Feld.</li>
-<li><b>Schaltfläche „Fertig“</b>: Die Schaltfläche, die den Account-Bildschirm nach erfolgreicher Verbindung schließt, hieß „Beendet“.</li>
+<li><b>Diagnose senden</b>: Unter Einstellungen, Über bereitet ein Klick eine E-Mail an den Support mit Linas technischem Protokoll im Anhang vor, statt eine Datei in der Library zu suchen. Das Protokoll enthält weder Passwort noch Nummer noch Namen, und nichts verlässt Ihren Mac, bevor Sie die E-Mail selbst senden.</li>
+<li><b>Schlüssel verloren?</b>: Ein Link neben dem Lizenzfeld führt zu der Seite, die Ihren Lina-Pro-Schlüssel erneut an die Adresse Ihres Kaufs sendet.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.4</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.5</h3>
 <ul>
-<li><b>Una línea que no se registra ya no aparece como conectada</b>: con «Registrarse en el servidor» desactivado, Lina no enviaba nada al operador y aun así mostraba un punto verde. Una línea podía parecer conectada y no sonar nunca. Ahora indica «Sin registro», y Lina explica lo que significa.</li>
-<li><b>Un aviso cuando el registro es probablemente necesario</b>: si hay un usuario y una contraseña en una línea que no se registra, la pantalla de la cuenta lo señala y ofrece «Activar el registro» con un clic.</li>
-<li><b>Servidor escrito con su puerto</b>: «sip.example.com:5062» en el campo del servidor ahora se entiende, y el puerto pasa a su propio campo.</li>
-<li><b>Botón «Listo»</b>: el botón que cierra la pantalla de la cuenta tras una conexión correcta decía «Finalizada».</li>
+<li><b>Enviar el diagnóstico</b>: en Ajustes, Acerca de, un clic prepara un correo para el soporte con el registro técnico de Lina adjunto, en lugar de buscar un archivo en la Biblioteca. El registro no contiene contraseñas, números ni nombres, y nada sale de tu Mac hasta que envías el correo tú mismo.</li>
+<li><b>¿Has perdido la clave?</b>: un enlace junto al campo de licencia lleva a la página que reenvía tu clave de Lina Pro a la dirección de tu compra.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.4</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.5</h3>
 <ul>
-<li><b>Une ligne qui ne s'enregistre pas n'est plus affichée comme connectée</b> : avec « S'enregistrer auprès du serveur » désactivé, Lina n'envoyait rien à l'opérateur et affichait quand même un point vert. Une ligne pouvait donc sembler connectée et ne jamais sonner. Elle indique maintenant « Sans enregistrement », et Lina explique ce que cela veut dire.</li>
-<li><b>Un avertissement quand l'enregistrement est sans doute nécessaire</b> : si un identifiant et un mot de passe sont saisis sur une ligne qui ne s'enregistre pas, l'écran du compte le signale et propose « Activer l'enregistrement » en un clic.</li>
-<li><b>Serveur saisi avec son port</b> : « sip.example.com:5062 » dans le champ du serveur est maintenant compris, et le port va dans son propre champ.</li>
+<li><b>Envoyer le diagnostic</b> : dans Préférences, À propos, un clic prépare un e-mail au support avec le journal technique de Lina en pièce jointe, au lieu d'aller chercher un fichier dans la Bibliothèque. Le journal ne contient ni mot de passe, ni numéro, ni nom, et rien ne quitte votre Mac tant que vous n'envoyez pas l'e-mail vous-même.</li>
+<li><b>Clé perdue ?</b> : un lien à côté du champ de licence mène à la page qui renvoie votre clé Lina Pro à l'adresse de votre achat.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.4/Lina-1.9.4.dmg" length="9982700" type="application/octet-stream" sparkle:edSignature="XUdIBfi/DH/DwaxmhJ6jbzwYVRpxsdlmzGDlJv6YzzsUuiOAgREn5M4HT6XnZZiUWuS5l2Wln8Ph/eNesQgNAw=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.5/Lina-1.9.5.dmg" length="9994345" type="application/octet-stream" sparkle:edSignature="Zr9lqWFAYsxIjox47vNAtooKcdUa2bZWtvopiHT7H6KzSYbvDCjW0mPEColPOGs3NdS8aH/vdWiwQnLMqi1vBw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.4/Lina28-27.delta" sparkle:deltaFrom="27" length="662078" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ZI5nw+oNhwAV94usRXWcJgRNBcZ0EX0qaHMaJGJRqYFoKO6t2smI0iYi7PW4xQAJI97DEqIL88AjLo16+5jJBg=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.5/Lina29-28.delta" sparkle:deltaFrom="28" length="643118" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QMsmM5jXyif/cltsBLNRO4aOovhuhV2hrm2gMh1GUHGKgKJmNTKB31GNDdaXepV7rn4oBO86p+N+eGs75geGDA=="/>
             </sparkle:deltas>
         </item>
     </channel>
