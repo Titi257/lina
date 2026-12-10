@@ -3,43 +3,31 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.0.0</title>
-            <pubDate>Thu, 10 Dec 2026 06:32:55 +0100</pubDate>
+            <title>2.0.1</title>
+            <pubDate>Thu, 10 Dec 2026 07:04:50 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>34</sparkle:version>
-            <sparkle:shortVersionString>2.0.0</sparkle:shortVersionString>
+            <sparkle:version>35</sparkle:version>
+            <sparkle:shortVersionString>2.0.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.0</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.0.1</h3>
 <ul>
-<li><b>Connection assistant</b>: when a line does not connect, Lina now finds out why by itself: it checks the server's address, whether the server answers, and whether your user name and password are accepted. It tells you what to correct in plain words, and when the server answers on another transport or port, one button applies the setting that works. In Accounts, click the stethoscope on a line that failed.</li>
-<li><b>Call summary (Lina Pro)</b>: after a recorded call is transcribed, Lina can write what the call was about and the points to remember (what was promised, dates, amounts). The summary sits on top of the transcript and becomes the call's note if you have not written one. It is written on your Mac by Apple Intelligence (macOS 26 or later): nothing is sent, to us or to anyone. Turn it on in Settings, General.</li>
-<li><b>Team directory (Lina Pro)</b>: give Lina the https address of a file your team shares (JSON or CSV: name, number, department). Its contacts appear in Contacts and their names show on calls, for everyone on the team. In Settings, General, or through a configuration file.</li>
-<li><b>No sound from the other party</b>: when a call is connected and no sound at all arrives from the other side, the call screen now says so, with where to look (most often a router or a firewall).</li>
+<li><b>Lina's mascot</b>: the fennec now sits at the bottom of the sidebar, with the app's name.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.0</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.0.1</h3>
 <ul>
-<li><b>Verbindungsassistent</b>: wenn sich eine Leitung nicht verbindet, findet Lina jetzt selbst heraus, warum: Sie prüft die Adresse des Servers, ob er antwortet und ob Benutzername und Passwort akzeptiert werden. Sie sagt Ihnen klar, was zu korrigieren ist, und wenn der Server über ein anderes Transportprotokoll oder einen anderen Port antwortet, übernimmt eine Taste die funktionierende Einstellung. Klicken Sie unter „Accounts“ auf das Stethoskop einer fehlgeschlagenen Leitung.</li>
-<li><b>Anrufzusammenfassung (Lina Pro)</b>: nach der Transkription eines aufgezeichneten Anrufs kann Lina festhalten, worum es ging und welche Punkte wichtig sind (Zusagen, Termine, Beträge). Die Zusammenfassung steht über dem Transkript und wird zur Notiz des Anrufs, wenn Sie keine geschrieben haben. Sie wird auf Ihrem Mac von Apple Intelligence verfasst (macOS 26 oder neuer): Es wird nichts gesendet, weder an uns noch an Dritte. Einschalten unter Einstellungen, Allgemein.</li>
-<li><b>Team-Verzeichnis (Lina Pro)</b>: geben Sie Lina die https-Adresse einer Datei, die Ihr Team teilt (JSON oder CSV: Name, Nummer, Abteilung). Ihre Kontakte erscheinen unter „Kontakte“ und ihre Namen bei Anrufen, für das ganze Team. Unter Einstellungen, Allgemein, oder über eine Konfigurationsdatei.</li>
-<li><b>Kein Ton vom Gesprächspartner</b>: wenn ein Anruf verbunden ist und von der Gegenseite gar kein Ton ankommt, zeigt der Anrufbildschirm das jetzt an, mit einem Hinweis, wo zu suchen ist (meist Router oder Firewall).</li>
+<li><b>Linas Maskottchen</b>: der Fennek sitzt jetzt unten in der Seitenleiste, neben dem Namen der App.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.0</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.0.1</h3>
 <ul>
-<li><b>Asistente de conexión</b>: cuando una línea no se conecta, Lina averigua ahora por sí misma el motivo: comprueba la dirección del servidor, si responde y si tu usuario y tu contraseña son aceptados. Te dice con claridad qué corregir y, cuando el servidor responde por otro transporte o puerto, un botón aplica el ajuste que funciona. En Cuentas, haz clic en el estetoscopio de una línea con error.</li>
-<li><b>Resumen de llamadas (Lina Pro)</b>: tras transcribir una llamada grabada, Lina puede escribir de qué trató la llamada y los puntos clave (lo que se prometió, fechas, importes). El resumen aparece encima de la transcripción y pasa a ser la nota de la llamada si no has escrito ninguna. Se redacta en tu Mac con Apple Intelligence (macOS 26 o posterior): no se envía nada, ni a nosotros ni a nadie. Actívalo en Ajustes, General.</li>
-<li><b>Directorio del equipo (Lina Pro)</b>: indica a Lina la dirección https de un archivo que comparte tu equipo (JSON o CSV: nombre, número, departamento). Sus contactos aparecen en Contactos y sus nombres se muestran en las llamadas, para todo el equipo. En Ajustes, General, o mediante un archivo de configuración.</li>
-<li><b>Sin sonido del interlocutor</b>: cuando una llamada está establecida y no llega ningún sonido del otro lado, la pantalla de llamada lo indica ahora, con dónde buscar (lo más habitual, un router o un cortafuegos).</li>
+<li><b>La mascota de Lina</b>: el fénec se instala en la parte inferior de la barra lateral, con el nombre de la app.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.0</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.0.1</h3>
 <ul>
-<li><b>Assistant de connexion</b> : quand une ligne ne se connecte pas, Lina cherche maintenant elle-même pourquoi : elle vérifie l'adresse du serveur, s'il répond, et si votre identifiant et votre mot de passe sont acceptés. Elle vous dit en clair quoi corriger, et quand le serveur répond sur un autre transport ou un autre port, un bouton applique le réglage qui fonctionne. Dans Comptes, cliquez sur le stéthoscope d'une ligne en échec.</li>
-<li><b>Résumé des appels (Lina Pro)</b> : après la transcription d'un appel enregistré, Lina peut écrire de quoi l'appel a parlé et les points à retenir (ce qui a été promis, les dates, les montants). Le résumé s'affiche en haut de la transcription et devient la note de l'appel si vous n'en avez pas écrit. Il est rédigé sur votre Mac par Apple Intelligence (macOS 26 ou plus récent) : rien n'est envoyé, ni à nous ni à personne. À activer dans Préférences, Général.</li>
-<li><b>Annuaire de l'équipe (Lina Pro)</b> : donnez à Lina l'adresse https d'un fichier que votre équipe partage (JSON ou CSV : nom, numéro, service). Ses contacts apparaissent dans Contacts et leurs noms s'affichent sur les appels, pour toute l'équipe. Dans Préférences, Général, ou par un fichier de configuration.</li>
-<li><b>Aucun son du correspondant</b> : quand un appel est établi et qu'aucun son n'arrive de l'autre côté, l'écran d'appel le dit désormais, avec où chercher (le plus souvent un routeur ou un pare-feu).</li>
+<li><b>La mascotte de Lina</b> : le fennec s'installe en bas de la barre latérale, avec le nom de l'app.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.0.0/Lina-2.0.0.dmg" length="10903885" type="application/octet-stream" sparkle:edSignature="jViPkUYxqagidRXP59ubo89C0/ADTeGiIytqkAnL6MGENyWQA8t/+Sz/3MFRJ2qzNfjAdABlSx6Uvz2TIADwAA=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.0.1/Lina-2.0.1.dmg" length="10911029" type="application/octet-stream" sparkle:edSignature="50uWVaJ+EfYz1MZrNwqzwbI6p2U0eL5NuM3PCJCmgfEW1rNfv1aVRUoxhFL/2FSUf0/DVWS6zBzxR/t6HhTwCQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.0.0/Lina34-33.delta" sparkle:deltaFrom="33" length="1305070" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FevtKoA+YZ0Id2rZ1B26hbWTZaHkjWAjBYLOL5aXgiiC5yWQ7xumIcCo5qn7v5pNcIyu51hZxK9J8c9O2L8rAw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.0.1/Lina35-34.delta" sparkle:deltaFrom="34" length="578938" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="F1i1+O8ayQ6pBQOGYMRfXk0R/KSXDrcggyp4ouQIr8Ytk/cDsmsOp6gXTfRX/08o9qBIb5xLdU7UgOQrnmX0Aw=="/>
             </sparkle:deltas>
         </item>
     </channel>
