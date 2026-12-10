@@ -3,35 +3,31 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.0.2</title>
-            <pubDate>Thu, 10 Dec 2026 07:30:24 +0100</pubDate>
+            <title>2.1.0</title>
+            <pubDate>Thu, 10 Dec 2026 08:13:39 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>36</sparkle:version>
-            <sparkle:shortVersionString>2.0.2</sparkle:shortVersionString>
+            <sparkle:version>37</sparkle:version>
+            <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.0.2</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.1</h3>
 <ul>
-<li><b>Lina Pro within reach</b>: in the free version and during the trial, the bottom of the sidebar shows the days left and a button to get Lina Pro.</li>
-<li><b>Call summary</b>: on a Mac that cannot write summaries, the setting now shows as off instead of a greyed-out « on ».</li>
+<li><b>Headset buttons (experimental, Lina Pro)</b>: answer, hang up and mute from the buttons of a USB headset or its USB adapter, with its lamps following the call. Off by default: turn it on in Settings, Sound. It follows the standard these headsets share, but it is still waiting for its first reports: tell us whether it works with yours. A headset linked by Bluetooth alone does not pass its buttons on.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.0.2</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.1</h3>
 <ul>
-<li><b>Lina Pro in Reichweite</b>: in der kostenlosen Version und während der Testphase zeigt der untere Rand der Seitenleiste die verbleibenden Tage und eine Taste, um Lina Pro zu kaufen.</li>
-<li><b>Anrufzusammenfassung</b>: auf einem Mac, der keine Zusammenfassungen schreiben kann, erscheint die Einstellung jetzt ausgeschaltet statt als ausgegrautes „Ein“.</li>
+<li><b>Headset-Tasten (experimentell, Lina Pro)</b>: Anrufe über die Tasten eines USB-Headsets oder seines USB-Adapters annehmen, auflegen und das Mikrofon stummschalten; die Leuchten folgen dem Anruf. Standardmäßig aus: Einschalten unter Einstellungen, Ton. Die Funktion folgt dem gemeinsamen Standard dieser Headsets, wartet aber noch auf erste Rückmeldungen: Teilen Sie uns mit, ob sie mit Ihrem Headset funktioniert. Ein nur per Bluetooth verbundenes Headset gibt seine Tasten nicht weiter.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.0.2</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.1</h3>
 <ul>
-<li><b>Lina Pro a un clic</b>: en la versión gratuita y durante la prueba, la parte inferior de la barra lateral muestra los días restantes y un botón para pasar a Lina Pro.</li>
-<li><b>Resumen de llamadas</b>: en un Mac que no puede redactar resúmenes, el ajuste aparece ahora desactivado, en lugar de un «activado» atenuado.</li>
+<li><b>Botones de los auriculares (experimental, Lina Pro)</b>: contesta, cuelga y silencia el micrófono desde los botones de unos auriculares USB o de su adaptador USB, cuyas luces siguen la llamada. Desactivado por defecto: actívalo en Ajustes, Sonido. La función sigue el estándar común a estos auriculares, pero aún espera sus primeros comentarios: dinos si funciona con los tuyos. Unos auriculares conectados solo por Bluetooth no transmiten sus botones.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.0.2</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.1</h3>
 <ul>
-<li><b>Lina Pro à portée de clic</b> : en version gratuite et pendant l'essai, le bas de la barre latérale affiche les jours restants et un bouton pour passer à Lina Pro.</li>
-<li><b>Résumé des appels</b> : sur un Mac qui ne peut pas rédiger de résumé, le réglage s'affiche désormais désactivé, au lieu d'un « activé » grisé.</li>
+<li><b>Boutons du casque (expérimental, Lina Pro)</b> : décrochez, raccrochez et coupez le micro depuis les boutons d'un casque USB ou de son adaptateur USB, dont les voyants suivent l'appel. Désactivé par défaut : à activer dans Préférences, Son. La fonction suit le standard commun à ces casques, mais attend encore ses premiers retours : dites-nous si elle fonctionne avec le vôtre. Un casque relié en Bluetooth seul ne transmet pas ses boutons.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.0.2/Lina-2.0.2.dmg" length="10924438" type="application/octet-stream" sparkle:edSignature="8iG8eKaFN9uYYLjG2gC+DKEtVHvrj5JvbyqbQa8qXeCAPAC3LRN/D6dbHWkqQJ+opeWR7Nly1ZhXP6KBOeElAA=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.1.0/Lina-2.1.0.dmg" length="10929722" type="application/octet-stream" sparkle:edSignature="ux2U62BTFg7+6wfUJlxQfeVa8wjBXivNr7+EqZ0/PaqIqHi/AsgFt23Mzvcl4O6tiPia6nHMD6vryxFcQv3nDg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.0.2/Lina36-35.delta" sparkle:deltaFrom="35" length="602054" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="h6zXUuKtJ6ce/wHIMf6edgJzMaxowsrYt8VAsSRrYgy+5V9MbIfGNE5zMyOW9CqtAjLnNgW0uFZUvQirGCKECA=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.1.0/Lina37-36.delta" sparkle:deltaFrom="36" length="637294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="W8xZwCXJYX4sFAQDRwHfzxcl8sCxQY+XodRTP1c75SBDXb2se31pn1wgzD6+0uj7s8v82k5qea22kQEX3SwLBA=="/>
             </sparkle:deltas>
         </item>
     </channel>
