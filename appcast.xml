@@ -3,31 +3,35 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.9.7</title>
-            <pubDate>Wed, 09 Dec 2026 19:08:28 +0100</pubDate>
+            <title>1.9.8</title>
+            <pubDate>Thu, 10 Dec 2026 04:06:20 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>31</sparkle:version>
-            <sparkle:shortVersionString>1.9.7</sparkle:shortVersionString>
+            <sparkle:version>32</sparkle:version>
+            <sparkle:shortVersionString>1.9.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.9.7</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.9.8</h3>
 <ul>
-<li><b>Pasted passwords</b>: a user name or password copied from an email often carries an invisible space at the end, and the server then refused it. Lina now removes such spaces at both ends.</li>
+<li><b>Changing a line's password</b>: when you pasted a new password into a line that already had one, the new one was added to the old one instead of replacing it, without any sign of it, and the server refused it. A pasted password now replaces the previous one, and Lina says so.</li>
+<li><b>Show password</b>: an eye button next to the password lets you check what you typed.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.7</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.8</h3>
 <ul>
-<li><b>Eingefügte Passwörter</b>: Ein aus einer E-Mail kopierter Benutzername oder ein Passwort enthält oft ein unsichtbares Leerzeichen am Ende, und der Server lehnte es ab. Lina entfernt solche Leerzeichen jetzt an beiden Enden.</li>
+<li><b>Passwort einer Leitung ändern</b>: Wenn Sie ein neues Passwort in eine Leitung einfügten, die bereits eines hatte, wurde das neue an das alte angehängt, statt es zu ersetzen, ohne jeden Hinweis, und der Server lehnte es ab. Ein eingefügtes Passwort ersetzt jetzt das bisherige, und Lina weist darauf hin.</li>
+<li><b>Passwort einblenden</b>: Mit der Augen-Taste neben dem Passwort können Sie prüfen, was Sie eingegeben haben.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.7</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.8</h3>
 <ul>
-<li><b>Contraseñas pegadas</b>: un usuario o una contraseña copiados de un correo suelen llevar un espacio invisible al final, y el servidor los rechazaba. Lina elimina ahora esos espacios en ambos extremos.</li>
+<li><b>Cambiar la contraseña de una línea</b>: al pegar una contraseña nueva en una línea que ya tenía una, la nueva se añadía a la antigua en lugar de sustituirla, sin que nada lo indicara, y el servidor la rechazaba. Ahora la contraseña pegada sustituye a la anterior, y Lina te lo dice.</li>
+<li><b>Mostrar la contraseña</b>: un botón con un ojo, junto a la contraseña, te permite comprobar lo que has escrito.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.7</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.8</h3>
 <ul>
-<li><b>Mots de passe collés</b> : un identifiant ou un mot de passe copié depuis un e-mail emporte souvent une espace invisible à la fin, et le serveur le refusait. Lina retire désormais ces espaces aux deux extrémités.</li>
+<li><b>Changer le mot de passe d'une ligne</b> : quand vous colliez un nouveau mot de passe dans une ligne qui en avait déjà un, le nouveau s'ajoutait à l'ancien au lieu de le remplacer, sans que rien ne le montre, et le serveur le refusait. Un mot de passe collé remplace désormais l'ancien, et Lina le dit.</li>
+<li><b>Afficher le mot de passe</b> : un bouton en forme d'œil, à côté du mot de passe, permet de vérifier ce que vous avez saisi.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.7/Lina-1.9.7.dmg" length="9995901" type="application/octet-stream" sparkle:edSignature="mx5u9UZWobOemdNqQCt4JnIoEiSdcNV1cxc5vk7zFqeRKqP3zP7ZEffvt4r2bL2KTef12dQ0jdzFzhPk333NAw=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.8/Lina-1.9.8.dmg" length="10007331" type="application/octet-stream" sparkle:edSignature="rGgYLihaELzpfhFBG8bNiIHimmTF+DM8Sa59Sp32QS2Prcne0PbphaA4IL5tctmt7eHgNJgLLcsubYCp4BnrCw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.7/Lina31-30.delta" sparkle:deltaFrom="30" length="580614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JfRYMJNMbSQR6q27fTNkz0x67dJvHncQey1/V08X0EFzTMd7bchiIsLO6aSqdweJLa7+4H243k+Vtdw49mK4Aw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.8/Lina32-31.delta" sparkle:deltaFrom="31" length="661790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3RgYhEYhEBtP2OlZ122YpWll9apFi7XWMLjs1I+JpJiv2aKlKRQz8w7xf/xxLgqCFQ6Kxq42FN8Zq613ulA+Cw=="/>
             </sparkle:deltas>
         </item>
     </channel>
