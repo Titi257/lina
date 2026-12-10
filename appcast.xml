@@ -3,35 +3,31 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>1.9.8</title>
-            <pubDate>Thu, 10 Dec 2026 04:06:20 +0100</pubDate>
+            <title>1.9.9</title>
+            <pubDate>Thu, 10 Dec 2026 04:57:02 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>32</sparkle:version>
-            <sparkle:shortVersionString>1.9.8</sparkle:shortVersionString>
+            <sparkle:version>33</sparkle:version>
+            <sparkle:shortVersionString>1.9.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 1.9.8</h3>
+            <description><![CDATA[<h3>What's new in Lina 1.9.9</h3>
 <ul>
-<li><b>Changing a line's password</b>: when you pasted a new password into a line that already had one, the new one was added to the old one instead of replacing it, without any sign of it, and the server refused it. A pasted password now replaces the previous one, and Lina says so.</li>
-<li><b>Show password</b>: an eye button next to the password lets you check what you typed.</li>
+<li><b>A new icon</b>: Lina now has a mascot, a fennec fox wearing a headset. You will find it in the Dock, in the menus and on the website. Nothing else changes.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.8</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 1.9.9</h3>
 <ul>
-<li><b>Passwort einer Leitung ändern</b>: Wenn Sie ein neues Passwort in eine Leitung einfügten, die bereits eines hatte, wurde das neue an das alte angehängt, statt es zu ersetzen, ohne jeden Hinweis, und der Server lehnte es ab. Ein eingefügtes Passwort ersetzt jetzt das bisherige, und Lina weist darauf hin.</li>
-<li><b>Passwort einblenden</b>: Mit der Augen-Taste neben dem Passwort können Sie prüfen, was Sie eingegeben haben.</li>
+<li><b>Ein neues Symbol</b>: Lina hat jetzt ein Maskottchen, einen Wüstenfuchs mit Headset. Sie finden es im Dock, in den Menüs und auf der Website. Sonst ändert sich nichts.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.8</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 1.9.9</h3>
 <ul>
-<li><b>Cambiar la contraseña de una línea</b>: al pegar una contraseña nueva en una línea que ya tenía una, la nueva se añadía a la antigua en lugar de sustituirla, sin que nada lo indicara, y el servidor la rechazaba. Ahora la contraseña pegada sustituye a la anterior, y Lina te lo dice.</li>
-<li><b>Mostrar la contraseña</b>: un botón con un ojo, junto a la contraseña, te permite comprobar lo que has escrito.</li>
+<li><b>Un icono nuevo</b>: Lina ya tiene mascota, un fénec con auriculares. La verás en el Dock, en los menús y en la web. Nada más cambia.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.8</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 1.9.9</h3>
 <ul>
-<li><b>Changer le mot de passe d'une ligne</b> : quand vous colliez un nouveau mot de passe dans une ligne qui en avait déjà un, le nouveau s'ajoutait à l'ancien au lieu de le remplacer, sans que rien ne le montre, et le serveur le refusait. Un mot de passe collé remplace désormais l'ancien, et Lina le dit.</li>
-<li><b>Afficher le mot de passe</b> : un bouton en forme d'œil, à côté du mot de passe, permet de vérifier ce que vous avez saisi.</li>
+<li><b>Une nouvelle icône</b> : Lina a désormais une mascotte, un fennec coiffé d'un casque. Vous la retrouvez dans le Dock, dans les menus et sur le site. Rien d'autre ne change.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.8/Lina-1.9.8.dmg" length="10007331" type="application/octet-stream" sparkle:edSignature="rGgYLihaELzpfhFBG8bNiIHimmTF+DM8Sa59Sp32QS2Prcne0PbphaA4IL5tctmt7eHgNJgLLcsubYCp4BnrCw=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.9/Lina-1.9.9.dmg" length="10539404" type="application/octet-stream" sparkle:edSignature="paTdhUxZOJCd0FJ/5hR56izlP6RCcSeWnaNckWIR0FC+If6/bdbaUARwGWy6xFIzLaQWgp7e6MeO5ugroLtDBA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.8/Lina32-31.delta" sparkle:deltaFrom="31" length="661790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="3RgYhEYhEBtP2OlZ122YpWll9apFi7XWMLjs1I+JpJiv2aKlKRQz8w7xf/xxLgqCFQ6Kxq42FN8Zq613ulA+Cw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v1.9.9/Lina33-32.delta" sparkle:deltaFrom="32" length="768614" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0haV6MIfuggXmKvG8xxs7qlFvTjV2YHrYxI8SPzgZ7hj3qS89Yg24sP7jhjMaj04MtXrrfthBfhkGl7rLXaRBg=="/>
             </sparkle:deltas>
         </item>
     </channel>
