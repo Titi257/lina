@@ -1,0 +1,5 @@
+<h3>What's new in Lina 2.1.1</h3>
+<ul>
+<li><b>Outgoing calls refused by some providers</b>: on a UDP or TCP line, Lina offered voice encryption beside plain audio in every call. Providers built on FreeSWITCH refuse such a call: the phone you called rang, then the call dropped when it was answered, or ended on "Service unavailable" or "Incompatible audio formats", with no ringing tone on your side. Lina no longer offers it on these lines, where the key would have travelled unprotected anyway. Nothing changes on a TLS line.</li>
+<li><b>Voice encryption, per line</b>: in a line's settings, under Advanced, "Voice encryption (SRTP)": Automatic, Always or Never.</li>
+</ul>

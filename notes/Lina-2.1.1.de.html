@@ -1,0 +1,5 @@
+<h3>Neu in Lina 2.1.1</h3>
+<ul>
+<li><b>Ausgehende Anrufe, die manche Anbieter ablehnten</b>: Bei einer UDP- oder TCP-Leitung bot Lina in jedem Anruf die Sprachverschlüsselung neben unverschlüsseltem Ton an. Anbieter, die auf FreeSWITCH aufbauen, lehnen einen solchen Anruf ab: Das angerufene Telefon klingelte, dann brach der Anruf beim Abheben ab oder endete mit „Dienst nicht verfügbar“ oder „Inkompatible Audioformate“, ohne Freizeichen auf Ihrer Seite. Lina bietet sie bei diesen Leitungen nicht mehr an, bei denen der Schlüssel ohnehin ungeschützt übertragen worden wäre. Bei einer TLS-Leitung ändert sich nichts.</li>
+<li><b>Sprachverschlüsselung pro Leitung</b>: in den Einstellungen einer Leitung unter „Erweitert“: „Sprachverschlüsselung (SRTP)“ mit Automatisch, Immer oder Nie.</li>
+</ul>

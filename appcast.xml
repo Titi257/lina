@@ -3,31 +3,35 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.1.0</title>
-            <pubDate>Thu, 10 Dec 2026 08:13:39 +0100</pubDate>
+            <title>2.1.1</title>
+            <pubDate>Fri, 11 Dec 2026 14:27:28 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>37</sparkle:version>
-            <sparkle:shortVersionString>2.1.0</sparkle:shortVersionString>
+            <sparkle:version>38</sparkle:version>
+            <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.1</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.1.1</h3>
 <ul>
-<li><b>Headset buttons (experimental, Lina Pro)</b>: answer, hang up and mute from the buttons of a USB headset or its USB adapter, with its lamps following the call. Off by default: turn it on in Settings, Sound. It follows the standard these headsets share, but it is still waiting for its first reports: tell us whether it works with yours. A headset linked by Bluetooth alone does not pass its buttons on.</li>
+<li><b>Outgoing calls refused by some providers</b>: on a UDP or TCP line, Lina offered voice encryption beside plain audio in every call. Providers built on FreeSWITCH refuse such a call: the phone you called rang, then the call dropped when it was answered, or ended on "Service unavailable" or "Incompatible audio formats", with no ringing tone on your side. Lina no longer offers it on these lines, where the key would have travelled unprotected anyway. Nothing changes on a TLS line.</li>
+<li><b>Voice encryption, per line</b>: in a line's settings, under Advanced, "Voice encryption (SRTP)": Automatic, Always or Never.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.1</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.1.1</h3>
 <ul>
-<li><b>Headset-Tasten (experimentell, Lina Pro)</b>: Anrufe über die Tasten eines USB-Headsets oder seines USB-Adapters annehmen, auflegen und das Mikrofon stummschalten; die Leuchten folgen dem Anruf. Standardmäßig aus: Einschalten unter Einstellungen, Ton. Die Funktion folgt dem gemeinsamen Standard dieser Headsets, wartet aber noch auf erste Rückmeldungen: Teilen Sie uns mit, ob sie mit Ihrem Headset funktioniert. Ein nur per Bluetooth verbundenes Headset gibt seine Tasten nicht weiter.</li>
+<li><b>Ausgehende Anrufe, die manche Anbieter ablehnten</b>: Bei einer UDP- oder TCP-Leitung bot Lina in jedem Anruf die Sprachverschlüsselung neben unverschlüsseltem Ton an. Anbieter, die auf FreeSWITCH aufbauen, lehnen einen solchen Anruf ab: Das angerufene Telefon klingelte, dann brach der Anruf beim Abheben ab oder endete mit „Dienst nicht verfügbar“ oder „Inkompatible Audioformate“, ohne Freizeichen auf Ihrer Seite. Lina bietet sie bei diesen Leitungen nicht mehr an, bei denen der Schlüssel ohnehin ungeschützt übertragen worden wäre. Bei einer TLS-Leitung ändert sich nichts.</li>
+<li><b>Sprachverschlüsselung pro Leitung</b>: in den Einstellungen einer Leitung unter „Erweitert“: „Sprachverschlüsselung (SRTP)“ mit Automatisch, Immer oder Nie.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.1</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.1.1</h3>
 <ul>
-<li><b>Botones de los auriculares (experimental, Lina Pro)</b>: contesta, cuelga y silencia el micrófono desde los botones de unos auriculares USB o de su adaptador USB, cuyas luces siguen la llamada. Desactivado por defecto: actívalo en Ajustes, Sonido. La función sigue el estándar común a estos auriculares, pero aún espera sus primeros comentarios: dinos si funciona con los tuyos. Unos auriculares conectados solo por Bluetooth no transmiten sus botones.</li>
+<li><b>Llamadas salientes rechazadas por algunos operadores</b>: en una línea UDP o TCP, Lina ofrecía el cifrado de la voz junto al audio sin cifrar en cada llamada. Los operadores basados en FreeSWITCH rechazan una llamada así: el teléfono al que llamabas sonaba y la llamada se cortaba al descolgar, o terminaba en «Servicio no disponible» o «Formatos de audio incompatibles», sin tono de llamada de tu lado. Lina ya no lo ofrece en estas líneas, donde la clave habría viajado sin protección de todos modos. Nada cambia en una línea TLS.</li>
+<li><b>Cifrado de la voz, línea por línea</b>: en los ajustes de una línea, en Avanzado, «Cifrado de la voz (SRTP)»: Automático, Siempre o Nunca.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.1</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.1.1</h3>
 <ul>
-<li><b>Boutons du casque (expérimental, Lina Pro)</b> : décrochez, raccrochez et coupez le micro depuis les boutons d'un casque USB ou de son adaptateur USB, dont les voyants suivent l'appel. Désactivé par défaut : à activer dans Préférences, Son. La fonction suit le standard commun à ces casques, mais attend encore ses premiers retours : dites-nous si elle fonctionne avec le vôtre. Un casque relié en Bluetooth seul ne transmet pas ses boutons.</li>
+<li><b>Appels sortants refusés par certains opérateurs</b> : sur une ligne UDP ou TCP, Lina proposait le chiffrement de la voix à côté de l'audio en clair dans chaque appel. Les opérateurs bâtis sur FreeSWITCH refusent un tel appel : le téléphone appelé sonnait, puis l'appel coupait au décroché, ou se terminait sur « Service indisponible » ou « Formats audio incompatibles », sans tonalité de votre côté. Lina ne le propose plus sur ces lignes, où la clé aurait de toute façon circulé sans protection. Rien ne change sur une ligne TLS.</li>
+<li><b>Chiffrement de la voix, ligne par ligne</b> : dans les réglages d'une ligne, sous Avancé, « Chiffrement de la voix (SRTP) » : Automatique, Toujours ou Jamais.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.1.0/Lina-2.1.0.dmg" length="10929722" type="application/octet-stream" sparkle:edSignature="ux2U62BTFg7+6wfUJlxQfeVa8wjBXivNr7+EqZ0/PaqIqHi/AsgFt23Mzvcl4O6tiPia6nHMD6vryxFcQv3nDg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.1.1/Lina-2.1.1.dmg" length="10944126" type="application/octet-stream" sparkle:edSignature="FQZglDoL6vWCoV9Fw34ORay/cjDhjzRxSGsV3COl91T8RhsONmzqCvewlGkgB9tlQhQbvwQvxj1AvL5qVfmTDQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.1.0/Lina37-36.delta" sparkle:deltaFrom="36" length="637294" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="W8xZwCXJYX4sFAQDRwHfzxcl8sCxQY+XodRTP1c75SBDXb2se31pn1wgzD6+0uj7s8v82k5qea22kQEX3SwLBA=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.1.1/Lina38-37.delta" sparkle:deltaFrom="37" length="706026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="knNt5mCYHOT6adqXbo5uThGhFhuGT67Xt6EpLAOVw7KnWUEnkmWxJhMQlZ74FlgjO7fdy6oc8ZWYYWdaUde8Aw=="/>
             </sparkle:deltas>
         </item>
     </channel>

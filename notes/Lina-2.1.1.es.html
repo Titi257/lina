@@ -1,0 +1,5 @@
+<h3>Novedades de Lina 2.1.1</h3>
+<ul>
+<li><b>Llamadas salientes rechazadas por algunos operadores</b>: en una línea UDP o TCP, Lina ofrecía el cifrado de la voz junto al audio sin cifrar en cada llamada. Los operadores basados en FreeSWITCH rechazan una llamada así: el teléfono al que llamabas sonaba y la llamada se cortaba al descolgar, o terminaba en «Servicio no disponible» o «Formatos de audio incompatibles», sin tono de llamada de tu lado. Lina ya no lo ofrece en estas líneas, donde la clave habría viajado sin protección de todos modos. Nada cambia en una línea TLS.</li>
+<li><b>Cifrado de la voz, línea por línea</b>: en los ajustes de una línea, en Avanzado, «Cifrado de la voz (SRTP)»: Automático, Siempre o Nunca.</li>
+</ul>
