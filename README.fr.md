@@ -43,6 +43,12 @@ enregistrement des appels, noms, photos et listes des Contacts du Mac, comptes S
 2. Ouvrez-le et glissez **Lina** dans **Applications**.
 3. Lancez Lina, puis ajoutez votre compte SIP dans **Comptes**.
 
+Ou avec [Homebrew](https://brew.sh) :
+
+```sh
+brew install --cask titi257/tap/lina
+```
+
 ## Liens
 
 - Site : [lina-softphone.com/fr](https://lina-softphone.com/fr)
