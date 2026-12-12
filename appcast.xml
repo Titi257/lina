@@ -3,69 +3,60 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.2.0</title>
-            <pubDate>Sat, 12 Dec 2026 06:54:45 +0100</pubDate>
+            <title>2.2.1</title>
+            <pubDate>Sat, 12 Dec 2026 07:45:21 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>39</sparkle:version>
-            <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
+            <sparkle:version>40</sparkle:version>
+            <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.2.0</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.2.1</h3>
 <ul>
-<li><b>G.722 codec</b>: HD voice on the many PBXs and providers that do not offer Opus (FRITZ!Box, Asterisk, 3CX and others). It is on by default; Settings, Codecs, to turn it off.</li>
-<li><b>Opus stays in the offer</b>: once the list of codecs had been edited in the settings, Opus was no longer offered to the server, even when ticked. The chosen list is now applied as it is.</li>
-<li><b>Five new languages</b>: Italiano, Português (Brasil), Nederlands, Türkçe and Русский. Lina follows the language of your Mac; Settings, General, Language, to choose another.</li>
+<li><b>Italian, Portuguese, Dutch, Turkish and Russian reread</b>: about a hundred texts corrected after a second reading, among them the call buttons in Dutch (« Opname », « Demp »), the callbacks in Turkish and Russian, and the registration switch in Italian.</li>
+<li><b>The site in Italian, Portuguese and Dutch</b>: the purchase page, the licence and the lost-key page now open in these languages from Lina.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.2.0</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.2.1</h3>
 <ul>
-<li><b>Codec G.722</b>: HD-Sprache an den vielen Telefonanlagen und bei den Anbietern, die kein Opus anbieten (FRITZ!Box, Asterisk, 3CX und andere). Er ist standardmäßig aktiv; zum Abschalten: Einstellungen, Codecs.</li>
-<li><b>Opus bleibt im Angebot</b>: Sobald die Codec-Liste in den Einstellungen geändert worden war, wurde Opus dem Server nicht mehr angeboten, auch wenn es angekreuzt war. Die gewählte Liste wird jetzt unverändert angewendet.</li>
-<li><b>Fünf neue Sprachen</b>: Italiano, Português (Brasil), Nederlands, Türkçe und Русский. Lina folgt der Sprache Ihres Mac; eine andere wählen Sie unter Einstellungen, Allgemein, Sprache.</li>
+<li><b>Italienisch, Portugiesisch, Niederländisch, Türkisch und Russisch überarbeitet</b>: rund hundert Texte nach einem zweiten Lesedurchgang korrigiert, darunter die Anruftasten auf Niederländisch („Opname“, „Demp“), die Rückrufe auf Türkisch und Russisch und die Option zur Registrierung am Server auf Italienisch.</li>
+<li><b>Die Website auf Italienisch, Portugiesisch und Niederländisch</b>: Kaufseite, Lizenz und die Seite für verlorene Schlüssel öffnen sich aus Lina jetzt in diesen Sprachen.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.2.0</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.2.1</h3>
 <ul>
-<li><b>Códec G.722</b>: voz HD en las muchas centralitas y operadores que no ofrecen Opus (FRITZ!Box, Asterisk, 3CX y otros). Está activado por defecto; Ajustes, Códecs, para desactivarlo.</li>
-<li><b>Opus sigue en la oferta</b>: tras modificar la lista de códecs en los ajustes, Opus dejaba de ofrecerse al servidor aunque estuviera marcado. Ahora la lista elegida se aplica tal cual.</li>
-<li><b>Cinco idiomas nuevos</b>: Italiano, Português (Brasil), Nederlands, Türkçe y Русский. Lina sigue el idioma de tu Mac; Ajustes, General, Idioma, para elegir otro.</li>
+<li><b>Italiano, portugués, neerlandés, turco y ruso revisados</b>: un centenar de textos corregidos tras una segunda lectura, entre ellos los botones de llamada en neerlandés (« Opname », « Demp »), las devoluciones de llamada en turco y en ruso, y la opción de registro en el servidor en italiano.</li>
+<li><b>El sitio en italiano, portugués y neerlandés</b>: la página de compra, la licencia y la página de clave perdida se abren ahora en estos idiomas desde Lina.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.2.0</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.2.1</h3>
 <ul>
-<li><b>Codec G.722</b> : la voix HD sur les nombreux standards et opérateurs qui ne proposent pas Opus (FRITZ!Box, Asterisk, 3CX et d'autres). Il est activé par défaut ; Réglages, Codecs, pour le désactiver.</li>
-<li><b>Opus reste dans l'offre</b> : une fois la liste des codecs modifiée dans les réglages, Opus n'était plus proposé au serveur, même coché. La liste choisie est maintenant appliquée telle quelle.</li>
-<li><b>Cinq nouvelles langues</b> : Italiano, Português (Brasil), Nederlands, Türkçe et Русский. Lina suit la langue de votre Mac ; Réglages, Général, Langue, pour en choisir une autre.</li>
+<li><b>Italien, portugais, néerlandais, turc et russe relus</b> : une centaine de textes corrigés après une seconde lecture, dont les boutons d'appel en néerlandais (« Opname », « Demp »), les rappels en turc et en russe, et l'option d'enregistrement auprès du serveur en italien.</li>
+<li><b>Le site en italien, en portugais et en néerlandais</b> : la page d'achat, la licence et la page « clé perdue » s'ouvrent maintenant dans ces langues depuis Lina.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.2.0</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.2.1</h3>
 <ul>
-<li><b>Lina parla italiano</b>: insieme a Português (Brasil), Nederlands, Türkçe e Русский. Lina segue la lingua del Mac; Impostazioni, Generali, Lingua, per sceglierne un'altra.</li>
-<li><b>Codec G.722</b>: voce HD sui tanti centralini e operatori che non offrono Opus (FRITZ!Box, Asterisk, 3CX e altri). È attivo di default; Impostazioni, Codec, per disattivarlo.</li>
-<li><b>Opus resta nell'offerta</b>: dopo aver modificato l'elenco dei codec nelle impostazioni, Opus non veniva più proposto al server, anche se selezionato. Ora l'elenco scelto viene applicato così com'è.</li>
+<li><b>Testi italiani riletti</b>: una ventina di testi corretti dopo una seconda lettura, tra cui l'opzione « Registrazione al server (REGISTER) » e il prefisso internazionale. Riletti anche portoghese, olandese, turco e russo.</li>
+<li><b>Il sito in italiano</b>: la pagina di acquisto, la licenza e la pagina per la chiave smarrita ora si aprono in italiano da Lina (anche in portoghese e in olandese).</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.2.0</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.2.1</h3>
 <ul>
-<li><b>Lina spreekt Nederlands</b>: samen met Italiano, Português (Brasil), Türkçe en Русский. Lina volgt de taal van je Mac; kies een andere taal via Instellingen, Algemeen, Taal.</li>
-<li><b>G.722-codec</b>: HD-spraak bij de vele telefooncentrales en providers die geen Opus aanbieden (FRITZ!Box, Asterisk, 3CX en andere). Staat standaard aan; uitzetten kan via Instellingen, Codecs.</li>
-<li><b>Opus blijft in het aanbod</b>: zodra de lijst met codecs in de instellingen was aangepast, werd Opus niet meer aan de server aangeboden, ook niet als het was aangevinkt. De gekozen lijst wordt nu ongewijzigd toegepast.</li>
+<li><b>Nederlandse teksten nagelezen</b>: een dertigtal teksten verbeterd na een tweede lezing, waaronder de gespreksknoppen (« Opname » in plaats van « Neem op », « Demp » in plaats van « Geluid uit ») en « Geen gehoor ». Ook Italiaans, Portugees, Turks en Russisch zijn nagelezen.</li>
+<li><b>De website in het Nederlands</b>: de aankooppagina, de licentie en de pagina voor een verloren sleutel openen nu vanuit Lina in het Nederlands (ook in het Italiaans en Portugees).</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.2.0</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.2.1</h3>
 <ul>
-<li><b>A Lina fala português</b>: junto com Italiano, Nederlands, Türkçe e Русский. A Lina segue o idioma do Mac; Ajustes, Geral, Idioma, para escolher outro.</li>
-<li><b>Codec G.722</b>: voz em HD nos muitos PABX e operadoras que não oferecem Opus (FRITZ!Box, Asterisk, 3CX e outros). Vem ativado por padrão; Ajustes, Codecs, para desativar.</li>
-<li><b>O Opus continua na oferta</b>: depois que a lista de codecs era alterada nos ajustes, o Opus deixava de ser oferecido ao servidor, mesmo marcado. Agora a lista escolhida é aplicada como está.</li>
+<li><b>Textos em português revisados</b>: uma dezena de textos corrigidos após uma segunda leitura, entre eles « Retornar ligação » e o log de diagnóstico. Italiano, holandês, turco e russo também foram revisados.</li>
+<li><b>O site em português</b>: a página de compra, a licença e a página de chave perdida agora abrem em português a partir da Lina (também em italiano e holandês).</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.2.0</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.2.1</h3>
 <ul>
-<li><b>Lina теперь на русском</b>: а также на Italiano, Português (Brasil), Nederlands и Türkçe. Lina следует языку вашего Mac; выбрать другой можно в разделе «Настройки», «Основные», «Язык».</li>
-<li><b>Кодек G.722</b>: HD-звук на многих АТС и у операторов, которые не предлагают Opus (FRITZ!Box, Asterisk, 3CX и другие). Включён по умолчанию; отключить можно в разделе «Настройки», «Кодеки».</li>
-<li><b>Opus остаётся в предложении</b>: после изменения списка кодеков в настройках Opus больше не предлагался серверу, даже если был отмечен. Теперь выбранный список применяется как есть.</li>
+<li><b>Русские тексты вычитаны</b>: после второго чтения исправлено около пятнадцати текстов, в том числе отметка о выполненном обратном вызове, «трёхсторонняя конференция» и «поступающий вызов». Также вычитаны итальянский, португальский, нидерландский и турецкий.</li>
+<li><b>Сайт на итальянском, португальском и нидерландском</b>: страница покупки, лицензия и страница восстановления ключа теперь открываются из Lina на этих языках; для русского по-прежнему открываются английские страницы.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.2.0 ile gelen yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.2.1'deki yenilikler</h3>
 <ul>
-<li><b>Lina artık Türkçe</b>: Italiano, Português (Brasil), Nederlands ve Русский ile birlikte. Lina, Mac'inizin dilini izler; başka bir dil seçmek için Ayarlar, Genel, Dil.</li>
-<li><b>G.722 codec'i</b>: Opus sunmayan pek çok santral ve operatörde HD ses (FRITZ!Box, Asterisk, 3CX ve diğerleri). Varsayılan olarak açıktır; kapatmak için Ayarlar, Codec'ler.</li>
-<li><b>Opus teklifte kalıyor</b>: ayarlarda codec listesi değiştirildikten sonra Opus, işaretli olsa bile sunucuya önerilmiyordu. Seçilen liste artık olduğu gibi uygulanıyor.</li>
+<li><b>Türkçe metinler gözden geçirildi</b>: ikinci bir okumanın ardından otuz kadar metin düzeltildi; bunların arasında « Geri Aranacak » işareti, « Çalışma saatlerime uy » ve sunucuya kayıt hatası var. İtalyanca, Portekizce, Felemenkçe ve Rusça da gözden geçirildi.</li>
+<li><b>Site İtalyanca, Portekizce ve Felemenkçe</b>: satın alma sayfası, lisans ve kayıp anahtar sayfası artık Lina'dan bu dillerde açılıyor; Türkçe için İngilizce sayfalar açılmaya devam ediyor.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.0/Lina-2.2.0.dmg" length="11144152" type="application/octet-stream" sparkle:edSignature="ZXpLMvCS0REWp99LAMf4pc7Mpk/oAltyXwj06VvCEZVhCcjXXtBaIcPDCAPl7pLvoJjnsgZ68qze1NkzohtnDQ=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.1/Lina-2.2.1.dmg" length="11143848" type="application/octet-stream" sparkle:edSignature="JhU1u6rcFWanLhPCdfX5/Jzyik92IBGk/2WfIewn7CKY/6/kp+mAClcxiICL0rapAjDQwsYNZXc2t9Mm6WWrAw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.0/Lina39-38.delta" sparkle:deltaFrom="38" length="842934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8F9FvqQA1DMfv1cWXynoAZ0kh/XW3EAkBUWeYPkToeMIqLP9txYJ+HcvkgMC1V6BTTAzc0gbKbxEEEKq9n69Cg=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.1/Lina40-39.delta" sparkle:deltaFrom="39" length="421834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k4ynDtcFDlm2hp+BDYc/4zXjL+9ANFslZuWNdSXpaSdJfhM+HosxMA+AgmYaKCNGhAJ+QNYyPYYnElp0dOINCg=="/>
             </sparkle:deltas>
         </item>
     </channel>
