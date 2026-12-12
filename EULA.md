@@ -33,7 +33,7 @@ L'Utilisateur s'engage à ne pas : (a) revendre, louer, prêter, publier ou part
 
 ## 5. Composants open source
 
-Le Logiciel intègre des composants tiers sous licences permissives : baresip et libre (BSD 3-Clause), Opus (BSD 3-Clause), OpenSSL (Apache 2.0) et Sparkle (licence MIT). Ces composants restent régis par leurs licences respectives, reproduites dans le Logiciel (Préférences, À propos). Rien dans le présent contrat ne restreint vos droits au titre de ces licences.
+Le Logiciel intègre des composants tiers sous licences permissives : baresip et libre (BSD 3-Clause), Opus (BSD 3-Clause), libg722 (domaine public et BSD 2-Clause), OpenSSL (Apache 2.0) et Sparkle (licence MIT). Ces composants restent régis par leurs licences respectives, reproduites dans le Logiciel (Préférences, À propos). Rien dans le présent contrat ne restreint vos droits au titre de ces licences.
 
 ## 6. Données personnelles
 

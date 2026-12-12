@@ -14,7 +14,7 @@ Un softphone SIP natif pour macOS : clair, rapide, confidentiel.
 
 ---
 
-Passez et recevez vos appels sur votre Mac avec n'importe quel opérateur SIP ou standard téléphonique (Asterisk, FreePBX, 3CX, OVH et autres). Application universelle (Intel et Apple Silicon), en français, anglais, espagnol et allemand, selon la langue de votre Mac ou celle choisie dans les Préférences de Lina.
+Passez et recevez vos appels sur votre Mac avec n'importe quel opérateur SIP ou standard téléphonique (Asterisk, FreePBX, 3CX, OVH et autres). Application universelle (Intel et Apple Silicon), en neuf langues (français, anglais, espagnol, allemand, italien, portugais du Brésil, néerlandais, turc et russe), selon la langue de votre Mac ou celle choisie dans les Préférences de Lina.
 
 - **Des appels qui fonctionnent :** mise en attente, transfert aveugle et supervisé, conférence à trois, double appel avec bascule en un clic, clavier DTMF, indicateur de messagerie vocale, raison claire quand un appel échoue (occupé, numéro inconnu).
 - **Appel en un clic :** les numéros de votre navigateur, de votre CRM ou de Contacts (liens `tel:`, `callto:`, `sip:`) appellent avec Lina.

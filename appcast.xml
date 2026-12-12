@@ -3,35 +3,69 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.1.1</title>
-            <pubDate>Fri, 11 Dec 2026 14:27:28 +0100</pubDate>
+            <title>2.2.0</title>
+            <pubDate>Sat, 12 Dec 2026 06:54:45 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>38</sparkle:version>
-            <sparkle:shortVersionString>2.1.1</sparkle:shortVersionString>
+            <sparkle:version>39</sparkle:version>
+            <sparkle:shortVersionString>2.2.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.1.1</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.2.0</h3>
 <ul>
-<li><b>Outgoing calls refused by some providers</b>: on a UDP or TCP line, Lina offered voice encryption beside plain audio in every call. Providers built on FreeSWITCH refuse such a call: the phone you called rang, then the call dropped when it was answered, or ended on "Service unavailable" or "Incompatible audio formats", with no ringing tone on your side. Lina no longer offers it on these lines, where the key would have travelled unprotected anyway. Nothing changes on a TLS line.</li>
-<li><b>Voice encryption, per line</b>: in a line's settings, under Advanced, "Voice encryption (SRTP)": Automatic, Always or Never.</li>
+<li><b>G.722 codec</b>: HD voice on the many PBXs and providers that do not offer Opus (FRITZ!Box, Asterisk, 3CX and others). It is on by default; Settings, Codecs, to turn it off.</li>
+<li><b>Opus stays in the offer</b>: once the list of codecs had been edited in the settings, Opus was no longer offered to the server, even when ticked. The chosen list is now applied as it is.</li>
+<li><b>Five new languages</b>: Italiano, Português (Brasil), Nederlands, Türkçe and Русский. Lina follows the language of your Mac; Settings, General, Language, to choose another.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.1.1</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.2.0</h3>
 <ul>
-<li><b>Ausgehende Anrufe, die manche Anbieter ablehnten</b>: Bei einer UDP- oder TCP-Leitung bot Lina in jedem Anruf die Sprachverschlüsselung neben unverschlüsseltem Ton an. Anbieter, die auf FreeSWITCH aufbauen, lehnen einen solchen Anruf ab: Das angerufene Telefon klingelte, dann brach der Anruf beim Abheben ab oder endete mit „Dienst nicht verfügbar“ oder „Inkompatible Audioformate“, ohne Freizeichen auf Ihrer Seite. Lina bietet sie bei diesen Leitungen nicht mehr an, bei denen der Schlüssel ohnehin ungeschützt übertragen worden wäre. Bei einer TLS-Leitung ändert sich nichts.</li>
-<li><b>Sprachverschlüsselung pro Leitung</b>: in den Einstellungen einer Leitung unter „Erweitert“: „Sprachverschlüsselung (SRTP)“ mit Automatisch, Immer oder Nie.</li>
+<li><b>Codec G.722</b>: HD-Sprache an den vielen Telefonanlagen und bei den Anbietern, die kein Opus anbieten (FRITZ!Box, Asterisk, 3CX und andere). Er ist standardmäßig aktiv; zum Abschalten: Einstellungen, Codecs.</li>
+<li><b>Opus bleibt im Angebot</b>: Sobald die Codec-Liste in den Einstellungen geändert worden war, wurde Opus dem Server nicht mehr angeboten, auch wenn es angekreuzt war. Die gewählte Liste wird jetzt unverändert angewendet.</li>
+<li><b>Fünf neue Sprachen</b>: Italiano, Português (Brasil), Nederlands, Türkçe und Русский. Lina folgt der Sprache Ihres Mac; eine andere wählen Sie unter Einstellungen, Allgemein, Sprache.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.1.1</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.2.0</h3>
 <ul>
-<li><b>Llamadas salientes rechazadas por algunos operadores</b>: en una línea UDP o TCP, Lina ofrecía el cifrado de la voz junto al audio sin cifrar en cada llamada. Los operadores basados en FreeSWITCH rechazan una llamada así: el teléfono al que llamabas sonaba y la llamada se cortaba al descolgar, o terminaba en «Servicio no disponible» o «Formatos de audio incompatibles», sin tono de llamada de tu lado. Lina ya no lo ofrece en estas líneas, donde la clave habría viajado sin protección de todos modos. Nada cambia en una línea TLS.</li>
-<li><b>Cifrado de la voz, línea por línea</b>: en los ajustes de una línea, en Avanzado, «Cifrado de la voz (SRTP)»: Automático, Siempre o Nunca.</li>
+<li><b>Códec G.722</b>: voz HD en las muchas centralitas y operadores que no ofrecen Opus (FRITZ!Box, Asterisk, 3CX y otros). Está activado por defecto; Ajustes, Códecs, para desactivarlo.</li>
+<li><b>Opus sigue en la oferta</b>: tras modificar la lista de códecs en los ajustes, Opus dejaba de ofrecerse al servidor aunque estuviera marcado. Ahora la lista elegida se aplica tal cual.</li>
+<li><b>Cinco idiomas nuevos</b>: Italiano, Português (Brasil), Nederlands, Türkçe y Русский. Lina sigue el idioma de tu Mac; Ajustes, General, Idioma, para elegir otro.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.1.1</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.2.0</h3>
 <ul>
-<li><b>Appels sortants refusés par certains opérateurs</b> : sur une ligne UDP ou TCP, Lina proposait le chiffrement de la voix à côté de l'audio en clair dans chaque appel. Les opérateurs bâtis sur FreeSWITCH refusent un tel appel : le téléphone appelé sonnait, puis l'appel coupait au décroché, ou se terminait sur « Service indisponible » ou « Formats audio incompatibles », sans tonalité de votre côté. Lina ne le propose plus sur ces lignes, où la clé aurait de toute façon circulé sans protection. Rien ne change sur une ligne TLS.</li>
-<li><b>Chiffrement de la voix, ligne par ligne</b> : dans les réglages d'une ligne, sous Avancé, « Chiffrement de la voix (SRTP) » : Automatique, Toujours ou Jamais.</li>
+<li><b>Codec G.722</b> : la voix HD sur les nombreux standards et opérateurs qui ne proposent pas Opus (FRITZ!Box, Asterisk, 3CX et d'autres). Il est activé par défaut ; Réglages, Codecs, pour le désactiver.</li>
+<li><b>Opus reste dans l'offre</b> : une fois la liste des codecs modifiée dans les réglages, Opus n'était plus proposé au serveur, même coché. La liste choisie est maintenant appliquée telle quelle.</li>
+<li><b>Cinq nouvelles langues</b> : Italiano, Português (Brasil), Nederlands, Türkçe et Русский. Lina suit la langue de votre Mac ; Réglages, Général, Langue, pour en choisir une autre.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.1.1/Lina-2.1.1.dmg" length="10944126" type="application/octet-stream" sparkle:edSignature="FQZglDoL6vWCoV9Fw34ORay/cjDhjzRxSGsV3COl91T8RhsONmzqCvewlGkgB9tlQhQbvwQvxj1AvL5qVfmTDQ=="/>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.2.0</h3>
+<ul>
+<li><b>Lina parla italiano</b>: insieme a Português (Brasil), Nederlands, Türkçe e Русский. Lina segue la lingua del Mac; Impostazioni, Generali, Lingua, per sceglierne un'altra.</li>
+<li><b>Codec G.722</b>: voce HD sui tanti centralini e operatori che non offrono Opus (FRITZ!Box, Asterisk, 3CX e altri). È attivo di default; Impostazioni, Codec, per disattivarlo.</li>
+<li><b>Opus resta nell'offerta</b>: dopo aver modificato l'elenco dei codec nelle impostazioni, Opus non veniva più proposto al server, anche se selezionato. Ora l'elenco scelto viene applicato così com'è.</li>
+</ul>]]></description>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.2.0</h3>
+<ul>
+<li><b>Lina spreekt Nederlands</b>: samen met Italiano, Português (Brasil), Türkçe en Русский. Lina volgt de taal van je Mac; kies een andere taal via Instellingen, Algemeen, Taal.</li>
+<li><b>G.722-codec</b>: HD-spraak bij de vele telefooncentrales en providers die geen Opus aanbieden (FRITZ!Box, Asterisk, 3CX en andere). Staat standaard aan; uitzetten kan via Instellingen, Codecs.</li>
+<li><b>Opus blijft in het aanbod</b>: zodra de lijst met codecs in de instellingen was aangepast, werd Opus niet meer aan de server aangeboden, ook niet als het was aangevinkt. De gekozen lijst wordt nu ongewijzigd toegepast.</li>
+</ul>]]></description>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.2.0</h3>
+<ul>
+<li><b>A Lina fala português</b>: junto com Italiano, Nederlands, Türkçe e Русский. A Lina segue o idioma do Mac; Ajustes, Geral, Idioma, para escolher outro.</li>
+<li><b>Codec G.722</b>: voz em HD nos muitos PABX e operadoras que não oferecem Opus (FRITZ!Box, Asterisk, 3CX e outros). Vem ativado por padrão; Ajustes, Codecs, para desativar.</li>
+<li><b>O Opus continua na oferta</b>: depois que a lista de codecs era alterada nos ajustes, o Opus deixava de ser oferecido ao servidor, mesmo marcado. Agora a lista escolhida é aplicada como está.</li>
+</ul>]]></description>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.2.0</h3>
+<ul>
+<li><b>Lina теперь на русском</b>: а также на Italiano, Português (Brasil), Nederlands и Türkçe. Lina следует языку вашего Mac; выбрать другой можно в разделе «Настройки», «Основные», «Язык».</li>
+<li><b>Кодек G.722</b>: HD-звук на многих АТС и у операторов, которые не предлагают Opus (FRITZ!Box, Asterisk, 3CX и другие). Включён по умолчанию; отключить можно в разделе «Настройки», «Кодеки».</li>
+<li><b>Opus остаётся в предложении</b>: после изменения списка кодеков в настройках Opus больше не предлагался серверу, даже если был отмечен. Теперь выбранный список применяется как есть.</li>
+</ul>]]></description>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.2.0 ile gelen yenilikler</h3>
+<ul>
+<li><b>Lina artık Türkçe</b>: Italiano, Português (Brasil), Nederlands ve Русский ile birlikte. Lina, Mac'inizin dilini izler; başka bir dil seçmek için Ayarlar, Genel, Dil.</li>
+<li><b>G.722 codec'i</b>: Opus sunmayan pek çok santral ve operatörde HD ses (FRITZ!Box, Asterisk, 3CX ve diğerleri). Varsayılan olarak açıktır; kapatmak için Ayarlar, Codec'ler.</li>
+<li><b>Opus teklifte kalıyor</b>: ayarlarda codec listesi değiştirildikten sonra Opus, işaretli olsa bile sunucuya önerilmiyordu. Seçilen liste artık olduğu gibi uygulanıyor.</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.0/Lina-2.2.0.dmg" length="11144152" type="application/octet-stream" sparkle:edSignature="ZXpLMvCS0REWp99LAMf4pc7Mpk/oAltyXwj06VvCEZVhCcjXXtBaIcPDCAPl7pLvoJjnsgZ68qze1NkzohtnDQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.1.1/Lina38-37.delta" sparkle:deltaFrom="37" length="706026" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="knNt5mCYHOT6adqXbo5uThGhFhuGT67Xt6EpLAOVw7KnWUEnkmWxJhMQlZ74FlgjO7fdy6oc8ZWYYWdaUde8Aw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.0/Lina39-38.delta" sparkle:deltaFrom="38" length="842934" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8F9FvqQA1DMfv1cWXynoAZ0kh/XW3EAkBUWeYPkToeMIqLP9txYJ+HcvkgMC1V6BTTAzc0gbKbxEEEKq9n69Cg=="/>
             </sparkle:deltas>
         </item>
     </channel>
