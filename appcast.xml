@@ -3,60 +3,69 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.2.1</title>
-            <pubDate>Sat, 12 Dec 2026 07:45:21 +0100</pubDate>
+            <title>2.2.2</title>
+            <pubDate>Sat, 12 Dec 2026 09:10:02 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>40</sparkle:version>
-            <sparkle:shortVersionString>2.2.1</sparkle:shortVersionString>
+            <sparkle:version>41</sparkle:version>
+            <sparkle:shortVersionString>2.2.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.2.1</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.2.2</h3>
 <ul>
-<li><b>Italian, Portuguese, Dutch, Turkish and Russian reread</b>: about a hundred texts corrected after a second reading, among them the call buttons in Dutch (« Opname », « Demp »), the callbacks in Turkish and Russian, and the registration switch in Italian.</li>
-<li><b>The site in Italian, Portuguese and Dutch</b>: the purchase page, the licence and the lost-key page now open in these languages from Lina.</li>
+<li><b>Compact window in one click</b>: a button at the foot of the sidebar shrinks Lina to the size of the keypad, to keep it in a corner of the screen, and another brings it back. Also in the Window menu (⇧⌘M).</li>
+<li><b>Transcription in a sixth language</b>: macOS keeps only five transcription languages per app; beyond that, transcription failed silently. Lina now releases the oldest one.</li>
+<li><b>FRITZ!Box</b>: the menu names quoted in the account settings are those of the FRITZ!Box interface in each language.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.2.1</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.2.2</h3>
 <ul>
-<li><b>Italienisch, Portugiesisch, Niederländisch, Türkisch und Russisch überarbeitet</b>: rund hundert Texte nach einem zweiten Lesedurchgang korrigiert, darunter die Anruftasten auf Niederländisch („Opname“, „Demp“), die Rückrufe auf Türkisch und Russisch und die Option zur Registrierung am Server auf Italienisch.</li>
-<li><b>Die Website auf Italienisch, Portugiesisch und Niederländisch</b>: Kaufseite, Lizenz und die Seite für verlorene Schlüssel öffnen sich aus Lina jetzt in diesen Sprachen.</li>
+<li><b>Kompaktes Fenster mit einem Klick</b>: eine Taste am Fuß der Seitenleiste verkleinert Lina auf die Größe des Ziffernblocks, damit sie in einer Ecke des Bildschirms bleibt, und eine weitere stellt die volle Größe wieder her. Auch im Menü „Fenster“ (⇧⌘M).</li>
+<li><b>Transkription in einer sechsten Sprache</b>: macOS behält pro App nur fünf Transkriptionssprachen; danach schlug die Transkription ohne Hinweis fehl. Lina gibt nun die älteste frei.</li>
+<li><b>FRITZ!Box</b>: die in den Account-Einstellungen genannten Menünamen entsprechen der FRITZ!Box-Oberfläche in jeder Sprache.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.2.1</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.2.2</h3>
 <ul>
-<li><b>Italiano, portugués, neerlandés, turco y ruso revisados</b>: un centenar de textos corregidos tras una segunda lectura, entre ellos los botones de llamada en neerlandés (« Opname », « Demp »), las devoluciones de llamada en turco y en ruso, y la opción de registro en el servidor en italiano.</li>
-<li><b>El sitio en italiano, portugués y neerlandés</b>: la página de compra, la licencia y la página de clave perdida se abren ahora en estos idiomas desde Lina.</li>
+<li><b>Ventana compacta con un clic</b>: un botón al pie de la barra lateral reduce Lina al tamaño del teclado, para tenerla en una esquina de la pantalla, y otro la devuelve a su tamaño. También en el menú Ventana (⇧⌘M).</li>
+<li><b>Transcripción en un sexto idioma</b>: macOS solo conserva cinco idiomas de transcripción por app; a partir de ahí, la transcripción fallaba sin avisar. Lina libera ahora el más antiguo.</li>
+<li><b>FRITZ!Box</b>: los nombres de los menús citados en los ajustes de la cuenta son los de la interfaz de la FRITZ!Box en cada idioma.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.2.1</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.2.2</h3>
 <ul>
-<li><b>Italien, portugais, néerlandais, turc et russe relus</b> : une centaine de textes corrigés après une seconde lecture, dont les boutons d'appel en néerlandais (« Opname », « Demp »), les rappels en turc et en russe, et l'option d'enregistrement auprès du serveur en italien.</li>
-<li><b>Le site en italien, en portugais et en néerlandais</b> : la page d'achat, la licence et la page « clé perdue » s'ouvrent maintenant dans ces langues depuis Lina.</li>
+<li><b>Fenêtre compacte en un clic</b> : un bouton au pied de la barre latérale réduit Lina à la taille du clavier, pour la garder dans un coin de l'écran, et un autre la ramène à sa taille. Aussi dans le menu Fenêtre (⇧⌘M).</li>
+<li><b>Transcription dans une sixième langue</b> : macOS ne garde que cinq langues de transcription par app ; au-delà, la transcription échouait sans rien dire. Lina libère maintenant la plus ancienne.</li>
+<li><b>FRITZ!Box</b> : les noms des menus cités dans le réglage du compte sont ceux de l'interface de la FRITZ!Box dans chaque langue.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.2.1</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.2.2</h3>
 <ul>
-<li><b>Testi italiani riletti</b>: una ventina di testi corretti dopo una seconda lettura, tra cui l'opzione « Registrazione al server (REGISTER) » e il prefisso internazionale. Riletti anche portoghese, olandese, turco e russo.</li>
-<li><b>Il sito in italiano</b>: la pagina di acquisto, la licenza e la pagina per la chiave smarrita ora si aprono in italiano da Lina (anche in portoghese e in olandese).</li>
+<li><b>Finestra compatta con un clic</b>: un pulsante in fondo alla barra laterale riduce Lina alle dimensioni del tastierino, per tenerla in un angolo dello schermo, e un altro la riporta alle sue dimensioni. Anche nel menu Finestra (⇧⌘M).</li>
+<li><b>Trascrizione in una sesta lingua</b>: macOS conserva solo cinque lingue di trascrizione per app; oltre, la trascrizione falliva senza avvisare. Ora Lina libera la più vecchia.</li>
+<li><b>FRITZ!Box</b>: i nomi dei menu citati nelle impostazioni dell'account sono quelli dell'interfaccia del FRITZ!Box in ogni lingua.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.2.1</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.2.2</h3>
 <ul>
-<li><b>Nederlandse teksten nagelezen</b>: een dertigtal teksten verbeterd na een tweede lezing, waaronder de gespreksknoppen (« Opname » in plaats van « Neem op », « Demp » in plaats van « Geluid uit ») en « Geen gehoor ». Ook Italiaans, Portugees, Turks en Russisch zijn nagelezen.</li>
-<li><b>De website in het Nederlands</b>: de aankooppagina, de licentie en de pagina voor een verloren sleutel openen nu vanuit Lina in het Nederlands (ook in het Italiaans en Portugees).</li>
+<li><b>Compact venster met één klik</b>: een knop onderaan de navigatiekolom verkleint Lina tot het formaat van het toetsenblok, zodat ze in een hoek van het scherm kan blijven staan, en een andere knop herstelt het volledige venster. Ook in het menu Venster (⇧⌘M).</li>
+<li><b>Transcriptie in een zesde taal</b>: macOS bewaart per app maar vijf transcriptietalen; daarna mislukte de transcriptie zonder melding. Lina geeft nu de oudste vrij.</li>
+<li><b>FRITZ!Box</b>: de menunamen in de accountinstellingen zijn die van de FRITZ!Box-interface in elke taal.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.2.1</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.2.2</h3>
 <ul>
-<li><b>Textos em português revisados</b>: uma dezena de textos corrigidos após uma segunda leitura, entre eles « Retornar ligação » e o log de diagnóstico. Italiano, holandês, turco e russo também foram revisados.</li>
-<li><b>O site em português</b>: a página de compra, a licença e a página de chave perdida agora abrem em português a partir da Lina (também em italiano e holandês).</li>
+<li><b>Janela compacta com um clique</b>: um botão no pé da barra lateral reduz a Lina ao tamanho do teclado, para deixá-la em um canto da tela, e outro a traz de volta ao tamanho normal. Também no menu Janela (⇧⌘M).</li>
+<li><b>Transcrição em um sexto idioma</b>: o macOS mantém apenas cinco idiomas de transcrição por app; além disso, a transcrição falhava sem avisar. Agora a Lina libera o mais antigo.</li>
+<li><b>FRITZ!Box</b>: os nomes dos menus citados nos ajustes da conta são os da interface da FRITZ!Box, em inglês, pois ela não existe em português.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.2.1</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.2.2</h3>
 <ul>
-<li><b>Русские тексты вычитаны</b>: после второго чтения исправлено около пятнадцати текстов, в том числе отметка о выполненном обратном вызове, «трёхсторонняя конференция» и «поступающий вызов». Также вычитаны итальянский, португальский, нидерландский и турецкий.</li>
-<li><b>Сайт на итальянском, португальском и нидерландском</b>: страница покупки, лицензия и страница восстановления ключа теперь открываются из Lina на этих языках; для русского по-прежнему открываются английские страницы.</li>
+<li><b>Компактное окно одним щелчком</b>: кнопка внизу боковой панели уменьшает Lina до размера клавиатуры, чтобы держать её в углу экрана, а другая возвращает прежний размер. Также в меню «Окно» (⇧⌘M).</li>
+<li><b>Расшифровка на шестом языке</b>: macOS хранит только пять языков расшифровки для одного приложения; после этого расшифровка молча не выполнялась. Теперь Lina освобождает самый старый.</li>
+<li><b>FRITZ!Box</b>: названия меню в настройках учётной записи приведены так, как они выглядят в интерфейсе FRITZ!Box на английском (русского интерфейса нет).</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.2.1'deki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.2.2 sürümündeki yenilikler</h3>
 <ul>
-<li><b>Türkçe metinler gözden geçirildi</b>: ikinci bir okumanın ardından otuz kadar metin düzeltildi; bunların arasında « Geri Aranacak » işareti, « Çalışma saatlerime uy » ve sunucuya kayıt hatası var. İtalyanca, Portekizce, Felemenkçe ve Rusça da gözden geçirildi.</li>
-<li><b>Site İtalyanca, Portekizce ve Felemenkçe</b>: satın alma sayfası, lisans ve kayıp anahtar sayfası artık Lina'dan bu dillerde açılıyor; Türkçe için İngilizce sayfalar açılmaya devam ediyor.</li>
+<li><b>Tek tıklamayla kompakt pencere</b>: kenar çubuğunun altındaki bir düğme Lina'yı tuş takımı boyutuna küçültür, böylece ekranın bir köşesinde durabilir; bir başka düğme onu eski boyutuna getirir. Pencere menüsünde de bulunur (⇧⌘M).</li>
+<li><b>Altıncı bir dilde transkripsiyon</b>: macOS uygulama başına yalnızca beş transkripsiyon dili tutar; bunun ötesinde transkripsiyon hiçbir şey söylemeden başarısız oluyordu. Lina artık en eskisini serbest bırakıyor.</li>
+<li><b>FRITZ!Box</b>: hesap ayarlarında geçen menü adları, FRITZ!Box arayüzündeki İngilizce adlardır (arayüzün Türkçesi yoktur).</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.1/Lina-2.2.1.dmg" length="11143848" type="application/octet-stream" sparkle:edSignature="JhU1u6rcFWanLhPCdfX5/Jzyik92IBGk/2WfIewn7CKY/6/kp+mAClcxiICL0rapAjDQwsYNZXc2t9Mm6WWrAw=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.2/Lina-2.2.2.dmg" length="11155022" type="application/octet-stream" sparkle:edSignature="jHNWKw4zkYS0n10nuD5cFvbDCqAR0jUMWZcQdULLLUyUY3FQ835+9o8oylWACu2gtaXLw6YFw36qmkSWFOH+AA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.1/Lina40-39.delta" sparkle:deltaFrom="39" length="421834" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="k4ynDtcFDlm2hp+BDYc/4zXjL+9ANFslZuWNdSXpaSdJfhM+HosxMA+AgmYaKCNGhAJ+QNYyPYYnElp0dOINCg=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.2/Lina41-40.delta" sparkle:deltaFrom="40" length="668862" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="q0dNDj8nC8U7mLrgqBBIAZk/Pw9cirycF/CtyiTHFAUFURqWzbukqDj92tr0vcKlWPU2ynQiW4co0x7osZdqDw=="/>
             </sparkle:deltas>
         </item>
     </channel>
