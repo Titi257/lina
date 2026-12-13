@@ -3,60 +3,51 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.2.4</title>
-            <pubDate>Sat, 12 Dec 2026 19:33:17 +0100</pubDate>
+            <title>2.2.5</title>
+            <pubDate>Sun, 13 Dec 2026 10:03:10 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>43</sparkle:version>
-            <sparkle:shortVersionString>2.2.4</sparkle:shortVersionString>
+            <sparkle:version>44</sparkle:version>
+            <sparkle:shortVersionString>2.2.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.2.4</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.2.5</h3>
 <ul>
-<li><b>Call screen</b>: the buttons of a call on hold and of a conference keep their whole title in languages with long words (Russian, German); the name gives way instead.</li>
-<li><b>Site in Turkish and Russian</b>: the links from Lina (purchase, licence, lost key) open the pages in these two languages.</li>
+<li><b>Call summary</b>: the key points read better in French, Spanish and German, for example « Enviar el contrato hoy » or « Vertrag: heute Nachmittag ».</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.2.4</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.2.5</h3>
 <ul>
-<li><b>Anrufbildschirm</b>: Die Tasten eines gehaltenen Anrufs und einer Konferenz behalten in Sprachen mit langen Wörtern (Russisch, Deutsch) ihre ganze Beschriftung; gekürzt wird der Name.</li>
-<li><b>Website auf Türkisch und Russisch</b>: Die Links aus Lina (Kauf, Lizenz, verlorener Schlüssel) öffnen die Seiten in diesen beiden Sprachen.</li>
+<li><b>Anrufzusammenfassung</b>: Die wichtigen Punkte sind auf Deutsch, Französisch und Spanisch besser formuliert, zum Beispiel „Vertrag: heute Nachmittag“.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.2.4</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.2.5</h3>
 <ul>
-<li><b>Pantalla de llamada</b>: los botones de una llamada en espera y de una conferencia conservan su título completo en los idiomas de palabras largas (ruso, alemán); es el nombre el que cede.</li>
-<li><b>Sitio en turco y en ruso</b>: los enlaces de Lina (compra, licencia, clave perdida) abren las páginas en estos dos idiomas.</li>
+<li><b>Resumen de la llamada</b>: los puntos clave están mejor redactados en español, francés y alemán, por ejemplo « Enviar el contrato hoy ».</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.2.4</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.2.5</h3>
 <ul>
-<li><b>Écran d'appel</b> : les boutons d'un appel en attente et d'une conférence gardent leur titre entier dans les langues aux mots longs (russe, allemand) ; c'est le nom qui cède.</li>
-<li><b>Site en turc et en russe</b> : les liens de Lina (achat, licence, clé perdue) ouvrent les pages dans ces deux langues.</li>
+<li><b>Résumé d'appel</b> : les points « À retenir » sont mieux écrits en français, en espagnol et en allemand, par exemple « Contrat à envoyer cet après-midi » ou « Vertrag: heute Nachmittag ».</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.2.4</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.2.5</h3>
 <ul>
-<li><b>Schermata di chiamata</b>: i pulsanti di una chiamata in attesa e di una conferenza mantengono il titolo intero nelle lingue dalle parole lunghe (russo, tedesco); è il nome a cedere.</li>
-<li><b>Sito in turco e in russo</b>: i link di Lina (acquisto, licenza, chiave persa) aprono le pagine in queste due lingue.</li>
+<li><b>Riassunto della chiamata</b>: i punti da ricordare sono scritti meglio in francese, spagnolo e tedesco.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.2.4</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.2.5</h3>
 <ul>
-<li><b>Gespreksscherm</b>: de knoppen van een gesprek in de wacht en van een conferentie houden hun hele titel in talen met lange woorden (Russisch, Duits); de naam wordt ingekort.</li>
-<li><b>Site in het Turks en Russisch</b>: de links vanuit Lina (aankoop, licentie, verloren licentiecode) openen de pagina's in deze twee talen.</li>
+<li><b>Samenvatting van het gesprek</b>: de belangrijkste punten zijn beter geformuleerd in het Frans, Spaans en Duits.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.2.4</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.2.5</h3>
 <ul>
-<li><b>Tela de ligação</b>: os botões de uma ligação em espera e de uma conferência mantêm o título inteiro nos idiomas de palavras longas (russo, alemão); é o nome que cede.</li>
-<li><b>Site em turco e em russo</b>: os links da Lina (compra, licença, chave perdida) abrem as páginas nesses dois idiomas.</li>
+<li><b>Resumo da chamada</b>: os pontos principais estão mais bem escritos em francês, espanhol e alemão.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.2.4</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.2.5</h3>
 <ul>
-<li><b>Экран вызова</b>: кнопки вызова на удержании и конференции сохраняют полное название в языках с длинными словами (русский, немецкий); сокращается имя.</li>
-<li><b>Сайт на турецком и русском</b>: ссылки из Lina (покупка, лицензия, потерянный ключ) открывают страницы на этих двух языках.</li>
+<li><b>Сводка звонка</b>: главные пункты лучше сформулированы на французском, испанском и немецком языках.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.2.4'teki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.2.5'teki yenilikler</h3>
 <ul>
-<li><b>Arama ekranı</b>: beklemedeki bir aramanın ve bir konferansın düğmeleri, uzun sözcüklü dillerde (Rusça, Almanca) başlıklarını tam olarak koruyor; kısalan ad oluyor.</li>
-<li><b>Türkçe ve Rusça site</b>: Lina'daki bağlantılar (satın alma, lisans, kayıp anahtar) sayfaları bu iki dilde açıyor.</li>
+<li><b>Arama özeti</b>: önemli noktalar Fransızca, İspanyolca ve Almancada daha iyi yazılıyor.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.4/Lina-2.2.4.dmg" length="11169605" type="application/octet-stream" sparkle:edSignature="9Z5UVb5npLXDgPDb5ekeDOw4QGqGt3B5IaYagCXdo8jW+KNn7akz8rtj7VGKguGyp0IW9IoeLgPjX/WaEAc3BA=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.5/Lina-2.2.5.dmg" length="11169027" type="application/octet-stream" sparkle:edSignature="lCsX03TP+ML03pAkEpaXNN1q63CQox3JOJCxFcPny/3js5bnoFdVVkCg3MdWrpAeSkV6qsAZrYzjOqUjXcL6Bg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.4/Lina43-42.delta" sparkle:deltaFrom="42" length="560514" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="gTQzJg+QyWyDhp6rR52KZccw1e2Ac6rIcCCY+7kUrCBjzu+Bv7iTVFcA5jlusOWMB1yoDGbnKWf0x2oQmvLjCw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.5/Lina44-43.delta" sparkle:deltaFrom="43" length="575882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="in/P26g+jg+laVPnNTZORo1eH7aSCH0HKr4FVhaHVYhREgq5B/lz6ASGXGR5uy8vKdf8EjRT9nImbrh8CpBNCA=="/>
             </sparkle:deltas>
         </item>
     </channel>
