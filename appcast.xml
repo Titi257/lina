@@ -3,51 +3,87 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.2.5</title>
-            <pubDate>Sun, 13 Dec 2026 10:03:10 +0100</pubDate>
+            <title>2.3.0</title>
+            <pubDate>Tue, 15 Dec 2026 10:45:17 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>44</sparkle:version>
-            <sparkle:shortVersionString>2.2.5</sparkle:shortVersionString>
+            <sparkle:version>45</sparkle:version>
+            <sparkle:shortVersionString>2.3.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.2.5</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.0</h3>
 <ul>
-<li><b>Call summary</b>: the key points read better in French, Spanish and German, for example « Enviar el contrato hoy » or « Vertrag: heute Nachmittag ».</li>
+<li><b>SIP sign-in.</b> Lina now handles servers that request both proxy and line authentication. After a refusal, automatic retries stay paused even if you restart Lina.</li>
+<li>Try the keypad and microphone on your Mac before setting up your first SIP line.</li>
+<li>Back up settings for up to 20 lines and import them on another Mac. Passwords stay out of the file.</li>
+<li>During calls, see the codec and available quality metrics, including packet loss and jitter.</li>
+<li>Click a timestamp in a summary to jump to the relevant part of the transcript. Lina flags partial summaries.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.2.5</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.0</h3>
 <ul>
-<li><b>Anrufzusammenfassung</b>: Die wichtigen Punkte sind auf Deutsch, Französisch und Spanisch besser formuliert, zum Beispiel „Vertrag: heute Nachmittag“.</li>
+<li><b>SIP-Anmeldung.</b> Lina verarbeitet aufeinanderfolgende Anmeldeanfragen von Proxy und Server. Nach einer Ablehnung bleiben automatische Versuche auch nach einem Neustart von Lina pausiert.</li>
+<li>Testen Sie die Wähltasten und das Mikrofon auf Ihrem Mac, bevor Sie die erste SIP-Leitung einrichten.</li>
+<li>Sichern Sie die Einstellungen für bis zu 20 Leitungen und übertragen Sie sie auf einen anderen Mac. Die Datei enthält keine Passwörter.</li>
+<li>Sehen Sie während eines Anrufs den Codec und verfügbare Qualitätswerte wie Paketverlust und Jitter.</li>
+<li>Klicken Sie in der Zusammenfassung auf eine Zeitangabe, um zur entsprechenden Stelle im Transkript zu springen. Lina kennzeichnet unvollständige Zusammenfassungen.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.2.5</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.0</h3>
 <ul>
-<li><b>Resumen de la llamada</b>: los puntos clave están mejor redactados en español, francés y alemán, por ejemplo « Enviar el contrato hoy ».</li>
+<li><b>Conexión SIP.</b> Lina gestiona las solicitudes de autenticación sucesivas del proxy y del servidor. Tras un rechazo, los reintentos automáticos siguen en pausa aunque reinicies Lina.</li>
+<li>Prueba el teclado y el micrófono en tu Mac antes de configurar tu primera línea SIP.</li>
+<li>Guarda la configuración de hasta 20 líneas e impórtala en otro Mac. El archivo no incluye contraseñas.</li>
+<li>Durante la llamada, consulta el códec y las métricas de calidad disponibles, como la pérdida de paquetes y la fluctuación de latencia.</li>
+<li>Pulsa una marca de tiempo del resumen para ir al pasaje correspondiente de la transcripción. Lina indica si el resumen es parcial.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.2.5</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.0</h3>
 <ul>
-<li><b>Résumé d'appel</b> : les points « À retenir » sont mieux écrits en français, en espagnol et en allemand, par exemple « Contrat à envoyer cet après-midi » ou « Vertrag: heute Nachmittag ».</li>
+<li><b>Connexion SIP.</b> Lina gère les demandes d’authentification successives du proxy et du serveur. Après un refus, les tentatives automatiques restent suspendues même si vous relancez Lina.</li>
+<li>Essayez le clavier et le micro sur votre Mac avant de configurer votre première ligne SIP.</li>
+<li>Sauvegardez vos réglages pour transférer jusqu’à 20 lignes sur un autre Mac. Les mots de passe sont exclus du fichier.</li>
+<li>Pendant un appel, consultez le codec et les mesures de qualité disponibles, dont les pertes de paquets et la gigue.</li>
+<li>Dans le résumé, cliquez sur un horodatage pour retrouver le passage de la transcription. Lina signale les résumés partiels.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.2.5</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.0</h3>
 <ul>
-<li><b>Riassunto della chiamata</b>: i punti da ricordare sono scritti meglio in francese, spagnolo e tedesco.</li>
+<li><b>Accesso SIP.</b> Lina gestisce le richieste di autenticazione successive del proxy e del server. Dopo un rifiuto, i tentativi automatici restano sospesi anche se riavvii Lina.</li>
+<li>Prova il tastierino e il microfono sul Mac prima di configurare la tua prima linea SIP.</li>
+<li>Salva le impostazioni di un massimo di 20 linee e importale su un altro Mac. Il file non contiene password.</li>
+<li>Durante le chiamate, consulta il codec e le misure di qualità disponibili, tra cui la perdita di pacchetti e il jitter.</li>
+<li>Fai clic su un riferimento temporale nel riepilogo per passare al punto corrispondente della trascrizione. Lina segnala i riepiloghi parziali.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.2.5</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.0</h3>
 <ul>
-<li><b>Samenvatting van het gesprek</b>: de belangrijkste punten zijn beter geformuleerd in het Frans, Spaans en Duits.</li>
+<li><b>SIP-aanmelding.</b> Lina kan nu achtereenvolgens bij de proxy en de server inloggen. Na een weigering blijven automatische pogingen gepauzeerd, ook als je Lina opnieuw start.</li>
+<li>Test de kiestoetsen en de microfoon op je Mac voordat je je eerste SIP-lijn instelt.</li>
+<li>Bewaar de instellingen van maximaal 20 lijnen en importeer ze op een andere Mac. Het bestand bevat geen wachtwoorden.</li>
+<li>Bekijk tijdens het gesprek de codec en de beschikbare kwaliteitsgegevens, zoals pakketverlies en jitter.</li>
+<li>Klik op een tijdstip in de samenvatting om naar de juiste plek in het transcript te gaan. Lina geeft aan wanneer een samenvatting onvolledig is.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.2.5</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades do Lina 2.3.0</h3>
 <ul>
-<li><b>Resumo da chamada</b>: os pontos principais estão mais bem escritos em francês, espanhol e alemão.</li>
+<li><b>Conexão SIP.</b> O Lina processa solicitações de autenticação sucessivas do proxy e do servidor. Após uma recusa, as tentativas automáticas continuam suspensas mesmo se você reiniciar o Lina.</li>
+<li>Teste o teclado e o microfone no Mac antes de configurar sua primeira linha SIP.</li>
+<li>Salve as configurações de até 20 linhas e importe-as em outro Mac. O arquivo não contém senhas.</li>
+<li>Durante a ligação, veja o codec e os indicadores de qualidade disponíveis, como perda de pacotes e jitter.</li>
+<li>Clique em um horário no resumo para ir ao trecho correspondente da transcrição. O Lina identifica resumos parciais.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.2.5</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.0</h3>
 <ul>
-<li><b>Сводка звонка</b>: главные пункты лучше сформулированы на французском, испанском и немецком языках.</li>
+<li><b>Регистрация SIP.</b> Lina обрабатывает запросы на аутентификацию от прокси и сервера по очереди. После отказа автоматические попытки остаются приостановленными даже после перезапуска Lina.</li>
+<li>Проверьте клавиатуру набора номера и микрофон на Mac перед настройкой первой линии SIP.</li>
+<li>Сохраните настройки до 20 линий и перенесите их на другой Mac. Пароли в файл не попадают.</li>
+<li>Во время звонка можно увидеть кодек и доступные показатели качества связи, включая потерю пакетов и джиттер.</li>
+<li>Нажмите на отметку времени в сводке, чтобы перейти к нужному фрагменту расшифровки. Lina отмечает неполные сводки.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.2.5'teki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.0’daki yenilikler</h3>
 <ul>
-<li><b>Arama özeti</b>: önemli noktalar Fransızca, İspanyolca ve Almancada daha iyi yazılıyor.</li>
+<li><b>SIP bağlantısı.</b> Lina artık proxy ve sunucudan art arda gelen kimlik doğrulama isteklerini işliyor. İstek reddedilirse Lina’yı yeniden başlatsanız bile otomatik denemeler duraklatılmış olarak kalır.</li>
+<li>İlk SIP hattınızı ayarlamadan önce Mac’inizde tuş takımını ve mikrofonu deneyin.</li>
+<li>En fazla 20 hattın ayarlarını yedekleyip başka bir Mac’e aktarın. Dosyaya parolalar dahil edilmez.</li>
+<li>Arama sırasında kullanılan ses kodeğini ve paket kaybı ile gecikme değişimi gibi mevcut kalite ölçümlerini görün.</li>
+<li>Dökümde ilgili bölüme gitmek için özetteki zaman damgasına tıklayın. Lina, eksik özetleri işaretler.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.5/Lina-2.2.5.dmg" length="11169027" type="application/octet-stream" sparkle:edSignature="lCsX03TP+ML03pAkEpaXNN1q63CQox3JOJCxFcPny/3js5bnoFdVVkCg3MdWrpAeSkV6qsAZrYzjOqUjXcL6Bg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.0/Lina-2.3.0.dmg" length="11411677" type="application/octet-stream" sparkle:edSignature="5JjMAgVn54XD0Eeq/S8sw0993HC7quesk2DuFFqbgvPdeYln6kDFJ7zHd/w7IDExALsvjfBon8P8xA4Kxd3BCA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.2.5/Lina44-43.delta" sparkle:deltaFrom="43" length="575882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="in/P26g+jg+laVPnNTZORo1eH7aSCH0HKr4FVhaHVYhREgq5B/lz6ASGXGR5uy8vKdf8EjRT9nImbrh8CpBNCA=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.0/Lina45-44.delta" sparkle:deltaFrom="44" length="1348298" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="U49FLqzlCQiLC/6mMKSB0Cbun7YI58dSAdcXRzWlOTsBzntE4wKZBTVQ6BVR9HCnalTQvSUqyQdaXxOqeCI4Ag=="/>
             </sparkle:deltas>
         </item>
     </channel>
