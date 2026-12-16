@@ -3,60 +3,60 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.2</title>
-            <pubDate>Wed, 16 Dec 2026 14:58:38 +0100</pubDate>
+            <title>2.3.3</title>
+            <pubDate>Wed, 16 Dec 2026 17:37:14 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>47</sparkle:version>
-            <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
+            <sparkle:version>48</sparkle:version>
+            <sparkle:shortVersionString>2.3.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.2</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.3</h3>
 <ul>
-<li>The speaker test now plays through the device used for calls. If the device is unavailable, Lina lets you know.</li>
-<li>In Sound settings, you can test the ringtone separately on your Mac speakers, your headset or both at once.</li>
+<li>When the ringtone follows the system output and that output uses Bluetooth, your Mac speakers now ring too. You can turn this off in Sound settings.</li>
+<li>Import CSV files in Contacts. Preview names and numbers, check duplicates and choose which number to call when a contact has several. Existing contacts stay unchanged.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.2</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.3</h3>
 <ul>
-<li>Der Lautsprechertest verwendet jetzt die Audioausgabe für Anrufe. Lina informiert dich, wenn sie nicht verfügbar ist.</li>
-<li>In den Toneinstellungen kannst du den Klingelton separat über die Mac-Lautsprecher, das Headset oder beides gleichzeitig testen.</li>
+<li>Wenn der Klingelton die Systemausgabe nutzt und diese über Bluetooth läuft, klingelt auch der Mac. In den Toneinstellungen kannst du das ausschalten.</li>
+<li>Importiere CSV-Dateien in Kontakte. Prüfe vorab Namen, Nummern und Duplikate. Bei mehreren Nummern kannst du auswählen, welche du anrufst. Bestehende Kontakte bleiben unverändert.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.2</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.3</h3>
 <ul>
-<li>La prueba del altavoz ahora usa la salida de audio de las llamadas. Lina te avisa si no está disponible.</li>
-<li>En los ajustes de Sonido puedes probar el tono de llamada por separado en los altavoces del Mac, en los auriculares o en ambos a la vez.</li>
+<li>Si el tono de llamada usa la salida del sistema y esta es Bluetooth, el Mac también suena. Puedes desactivar esta opción en Sonido.</li>
+<li>Importa archivos CSV en Contactos. Revisa nombres, números y duplicados antes de importar y elige a qué número llamar si un contacto tiene varios. Los contactos existentes se mantienen intactos.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.2</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.3</h3>
 <ul>
-<li>Le test du haut-parleur utilise désormais la sortie audio des appels. Lina vous prévient si elle est indisponible.</li>
-<li>Dans les réglages Son, testez la sonnerie séparément sur les haut-parleurs du Mac, dans le casque ou sur les deux à la fois.</li>
+<li>Si la sonnerie suit la sortie système et que celle-ci utilise le Bluetooth, le Mac sonne aussi. Vous pouvez désactiver cette option dans les réglages Son.</li>
+<li>Dans Contacts, importez un fichier CSV après avoir vérifié les noms, les numéros et les doublons. Les fiches existantes restent intactes. Si un contact a plusieurs numéros, choisissez lequel appeler.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.2</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.3</h3>
 <ul>
-<li>Il test dell’altoparlante ora usa l’uscita audio delle chiamate. Lina ti avvisa se non è disponibile.</li>
-<li>Nelle impostazioni audio puoi provare separatamente la suoneria sugli altoparlanti del Mac, in cuffia o su entrambi contemporaneamente.</li>
+<li>Se la suoneria usa l’uscita di sistema e questa è Bluetooth, squilla anche il Mac. Puoi disattivare questa opzione nelle impostazioni audio.</li>
+<li>Importa file CSV in Contatti. Controlla nomi, numeri e duplicati prima di importare. Se un contatto ha più numeri, scegli quale chiamare. I contatti esistenti restano invariati.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.2</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.3</h3>
 <ul>
-<li>De luidsprekertest gebruikt nu de audio-uitgang voor gesprekken. Lina laat het weten als die niet beschikbaar is.</li>
-<li>In de geluidsinstellingen kun je de beltoon apart testen via de Mac-luidsprekers, je headset of beide tegelijk.</li>
+<li>Als de beltoon de systeemuitvoer volgt en die via Bluetooth loopt, gaat ook de Mac over. Je kunt dit uitschakelen in de geluidsinstellingen.</li>
+<li>Importeer CSV-bestanden in Contacten. Controleer vooraf namen, nummers en duplicaten. Heeft een contact meerdere nummers, kies dan welk nummer je wilt bellen. Bestaande contacten blijven ongewijzigd.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades do Lina 2.3.2</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades do Lina 2.3.3</h3>
 <ul>
-<li>O teste do alto-falante agora usa a saída de áudio das chamadas. O Lina avisa se ela estiver indisponível.</li>
-<li>Nos ajustes de som, você pode testar o toque separadamente nos alto-falantes do Mac, nos fones de ouvido ou em ambos ao mesmo tempo.</li>
+<li>Se o toque usa a saída do sistema e ela é Bluetooth, o Mac também toca. Você pode desativar essa opção nos ajustes de som.</li>
+<li>Importe arquivos CSV em Contatos. Confira nomes, números e duplicatas antes de importar. Se um contato tiver vários números, escolha para qual ligar. Os contatos existentes permanecem inalterados.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.2</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.3</h3>
 <ul>
-<li>Для проверки динамика теперь используется аудиовыход для разговоров. Если он недоступен, Lina сообщит об этом.</li>
-<li>В настройках звука можно отдельно проверить мелодию звонка в динамиках Mac, в гарнитуре или на обоих устройствах одновременно.</li>
+<li>Если для звонка выбран системный выход и он работает через Bluetooth, звонок также звучит на Mac. Это можно отключить в настройках звука.</li>
+<li>В разделе «Контакты» можно импортировать файлы CSV. Перед импортом проверьте имена, номера и дубликаты. Если у контакта несколько номеров, можно выбрать, на какой звонить. Существующие контакты не изменятся.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.2 sürümündeki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.3 sürümündeki yenilikler</h3>
 <ul>
-<li>Hoparlör testi artık görüşmelerde kullanılan ses çıkışını kullanıyor. Bu çıkış kullanılamıyorsa Lina sizi uyarır.</li>
-<li>Ses ayarlarında zil sesini Mac hoparlörlerinde, kulaklığınızda veya her ikisinde aynı anda ayrı olarak test edebilirsiniz.</li>
+<li>Zil sesi sistem çıkışını kullanıyorsa ve bu çıkış Bluetooth üzerinden bağlıysa Mac de çalar. Bu seçeneği ses ayarlarından kapatabilirsiniz.</li>
+<li>Kişiler bölümünde CSV dosyalarını içe aktarabilirsiniz. Önce adları, numaraları ve yinelenen kayıtları kontrol edin. Birden çok numarası olan kişileri ararken numara seçebilirsiniz. Mevcut kişiler değişmez.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.2/Lina-2.3.2.dmg" length="11465189" type="application/octet-stream" sparkle:edSignature="63kZdA9oPyhjkArpyaE2v0jbpQqHwviyhLEX2ewBbAODQRI7GeoDBweTT/ojevBERCajquf05BT3huwCLah4CA=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.3/Lina-2.3.3.dmg" length="11545686" type="application/octet-stream" sparkle:edSignature="bdZy/MDRX4Rh/4RTR8z1hX5bdK6w/T/Y3peY57f/f33yASMYjck8NY4OmpVBHuAwKIPDXkMzahKTHfWGBtYLDw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.2/Lina47-46.delta" sparkle:deltaFrom="46" length="755490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JhMsNXR0wO7uy5Y0X0xFsve1WU/bIwKx8FozIfEQyx6yOu+8ct6ML98hgbV8XcMwCG9KeY+FIeEfX8w9e1JnAQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.3/Lina48-47.delta" sparkle:deltaFrom="47" length="922442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Ox2B3JNhhGT3ufxzz9MNpqsGIoc18CSkp1qogJQNKqLKEEyWH9QljfzpLx9nISqxsi3vbo6dFBEGbzyTSPgJDg=="/>
             </sparkle:deltas>
         </item>
     </channel>
