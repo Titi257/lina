@@ -3,69 +3,60 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.1</title>
-            <pubDate>Wed, 16 Dec 2026 12:17:12 +0100</pubDate>
+            <title>2.3.2</title>
+            <pubDate>Wed, 16 Dec 2026 14:58:38 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>46</sparkle:version>
-            <sparkle:shortVersionString>2.3.1</sparkle:shortVersionString>
+            <sparkle:version>47</sparkle:version>
+            <sparkle:shortVersionString>2.3.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.1</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.2</h3>
 <ul>
-<li>The microphone meter can recover after a Bluetooth interruption. If no sound is detected, Lina suggests what to check.</li>
-<li>In Sound settings, choose where incoming calls ring. You can ring your Mac speakers and headset together, then take the call on your headset.</li>
-<li>The device list updates when you connect or disconnect audio equipment.</li>
+<li>The speaker test now plays through the device used for calls. If the device is unavailable, Lina lets you know.</li>
+<li>In Sound settings, you can test the ringtone separately on your Mac speakers, your headset or both at once.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.1</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.2</h3>
 <ul>
-<li>Die Mikrofonanzeige kann nach einer Bluetooth-Unterbrechung wieder anlaufen. Wird kein Ton erkannt, zeigt Lina Hinweise zur Überprüfung an.</li>
-<li>Wähle in den Toneinstellungen, wo eingehende Anrufe klingeln. Mac-Lautsprecher und Headset können gleichzeitig klingeln. Das Gespräch führst du über das Headset.</li>
-<li>Die Liste wird aktualisiert, wenn du Audiogeräte verbindest oder trennst.</li>
+<li>Der Lautsprechertest verwendet jetzt die Audioausgabe für Anrufe. Lina informiert dich, wenn sie nicht verfügbar ist.</li>
+<li>In den Toneinstellungen kannst du den Klingelton separat über die Mac-Lautsprecher, das Headset oder beides gleichzeitig testen.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.1</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.2</h3>
 <ul>
-<li>El indicador del micrófono puede recuperarse tras una interrupción de Bluetooth. Si no se detecta sonido, Lina indica qué comprobar.</li>
-<li>En Sonido, elige dónde suenan las llamadas entrantes. Puedes hacer que suenen a la vez los altavoces del Mac y los auriculares y contestar con los auriculares.</li>
-<li>La lista se actualiza al conectar o desconectar dispositivos de audio.</li>
+<li>La prueba del altavoz ahora usa la salida de audio de las llamadas. Lina te avisa si no está disponible.</li>
+<li>En los ajustes de Sonido puedes probar el tono de llamada por separado en los altavoces del Mac, en los auriculares o en ambos a la vez.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.1</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.2</h3>
 <ul>
-<li>La jauge du micro peut reprendre après une interruption Bluetooth. Si aucun son n’est détecté, Lina indique quoi vérifier.</li>
-<li>Dans Son, choisissez où faire sonner les appels entrants. Vous pouvez faire sonner les haut-parleurs du Mac et le casque ensemble, puis parler dans le casque.</li>
-<li>La liste des appareils se met à jour quand vous branchez ou débranchez un périphérique audio.</li>
+<li>Le test du haut-parleur utilise désormais la sortie audio des appels. Lina vous prévient si elle est indisponible.</li>
+<li>Dans les réglages Son, testez la sonnerie séparément sur les haut-parleurs du Mac, dans le casque ou sur les deux à la fois.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.1</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.2</h3>
 <ul>
-<li>L’indicatore del microfono può riprendere a funzionare dopo un’interruzione Bluetooth. Se non rileva suoni, Lina suggerisce cosa controllare.</li>
-<li>Nelle impostazioni audio puoi far squillare insieme gli altoparlanti del Mac e le cuffie e rispondere con le cuffie.</li>
-<li>L’elenco si aggiorna quando colleghi o scolleghi un dispositivo audio.</li>
+<li>Il test dell’altoparlante ora usa l’uscita audio delle chiamate. Lina ti avvisa se non è disponibile.</li>
+<li>Nelle impostazioni audio puoi provare separatamente la suoneria sugli altoparlanti del Mac, in cuffia o su entrambi contemporaneamente.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.1</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.2</h3>
 <ul>
-<li>De microfoonmeter kan herstellen na een Bluetooth-onderbreking. Als Lina geen geluid detecteert, zie je wat je kunt controleren.</li>
-<li>Kies in de geluidsinstellingen waar de beltoon klinkt. Je kunt de Mac-luidsprekers en de headset tegelijk laten rinkelen en het gesprek via de headset voeren.</li>
-<li>De lijst wordt bijgewerkt zodra je audioapparaten aansluit of loskoppelt.</li>
+<li>De luidsprekertest gebruikt nu de audio-uitgang voor gesprekken. Lina laat het weten als die niet beschikbaar is.</li>
+<li>In de geluidsinstellingen kun je de beltoon apart testen via de Mac-luidsprekers, je headset of beide tegelijk.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades do Lina 2.3.1</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades do Lina 2.3.2</h3>
 <ul>
-<li>O indicador do microfone pode voltar a funcionar após uma interrupção do Bluetooth. Se nenhum som for detectado, o Lina sugere o que verificar.</li>
-<li>Em Som, escolha onde as chamadas recebidas tocam. Você pode ouvir o toque nos alto-falantes do Mac e no fone ao mesmo tempo e atender pelo fone.</li>
-<li>A lista é atualizada quando você conecta ou desconecta um dispositivo de áudio.</li>
+<li>O teste do alto-falante agora usa a saída de áudio das chamadas. O Lina avisa se ela estiver indisponível.</li>
+<li>Nos ajustes de som, você pode testar o toque separadamente nos alto-falantes do Mac, nos fones de ouvido ou em ambos ao mesmo tempo.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.1</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.2</h3>
 <ul>
-<li>Индикатор микрофона может возобновить работу после сбоя Bluetooth. Если звука нет, Lina подскажет, что проверить.</li>
-<li>В настройках звука выберите, где будет звучать звонок. Он может звучать одновременно в динамиках Mac и в гарнитуре, а разговаривать можно через гарнитуру.</li>
-<li>Список обновляется при подключении и отключении аудиоустройств.</li>
+<li>Для проверки динамика теперь используется аудиовыход для разговоров. Если он недоступен, Lina сообщит об этом.</li>
+<li>В настройках звука можно отдельно проверить мелодию звонка в динамиках Mac, в гарнитуре или на обоих устройствах одновременно.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.1 sürümündeki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.2 sürümündeki yenilikler</h3>
 <ul>
-<li>Mikrofon göstergesi Bluetooth kesintisinden sonra yeniden çalışabilir. Ses algılanmazsa Lina neleri kontrol edebileceğinizi gösterir.</li>
-<li>Ses ayarlarında gelen aramaların nerede çalacağını seçin. Zil sesini hem Mac hoparlörlerinden hem kulaklığınızdan duyabilir, aramayı kulaklığınızla yanıtlayabilirsiniz.</li>
-<li>Ses aygıtı bağladığınızda veya bağlantısını kestiğinizde liste güncellenir.</li>
+<li>Hoparlör testi artık görüşmelerde kullanılan ses çıkışını kullanıyor. Bu çıkış kullanılamıyorsa Lina sizi uyarır.</li>
+<li>Ses ayarlarında zil sesini Mac hoparlörlerinde, kulaklığınızda veya her ikisinde aynı anda ayrı olarak test edebilirsiniz.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.1/Lina-2.3.1.dmg" length="11451406" type="application/octet-stream" sparkle:edSignature="TjnPsgRbMfF9AS+gi8v9N6ASW5XEXWtFCj+ZXaqidjwMqG8qQIfxPUXE1MBOleLiXdpwHHO5DCIOLSGBLsCeAQ=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.2/Lina-2.3.2.dmg" length="11465189" type="application/octet-stream" sparkle:edSignature="63kZdA9oPyhjkArpyaE2v0jbpQqHwviyhLEX2ewBbAODQRI7GeoDBweTT/ojevBERCajquf05BT3huwCLah4CA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.1/Lina46-45.delta" sparkle:deltaFrom="45" length="869910" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Dfdrmy6KlfUErI11fq/A6DHvJZky2U/GP+ZUGpOJ4ziWoHW1dfL5UYLgNYSEd9uCkScYOZaq8Mv0E5ROqP+YCQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.2/Lina47-46.delta" sparkle:deltaFrom="46" length="755490" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="JhMsNXR0wO7uy5Y0X0xFsve1WU/bIwKx8FozIfEQyx6yOu+8ct6ML98hgbV8XcMwCG9KeY+FIeEfX8w9e1JnAQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
