@@ -3,51 +3,87 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.4</title>
-            <pubDate>Thu, 17 Dec 2026 09:41:07 +0100</pubDate>
+            <title>2.3.5</title>
+            <pubDate>Thu, 17 Dec 2026 11:59:45 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>49</sparkle:version>
-            <sparkle:shortVersionString>2.3.4</sparkle:shortVersionString>
+            <sparkle:version>50</sparkle:version>
+            <sparkle:shortVersionString>2.3.5</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.4</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.5</h3>
 <ul>
-<li>Call a number that is not a link. Select it in any app (a web page, an e-mail, a document), right-click, then choose Services, “Call with Lina”.</li>
+<li>Block unwanted callers. Use “Block this number” on a ringing call or in the history, or add numbers and prefixes (0899*) in Settings, General, “Blocked numbers”. A blocked call is declined without ringing. You can also block calls with no caller ID, and Lina Pro imports a list from a CSV file.</li>
+<li>Decline the ringing call with a keyboard shortcut, ⌃⌥⌫ by default, without leaving the app you are working in. Change it in Settings, General.</li>
+<li>Know who is calling before you answer. Lina shows “Sales call or call centre” or “Premium-rate number” when the number belongs to a range the regulator reserves for that use (sales calls in France, Spain, Italy, Brazil, Chile and Peru, premium-rate numbers in France, the United Kingdom, Germany, Spain and Italy). Everything is read on your Mac, nothing is sent. An option under “Blocked numbers” declines the sales call ranges.</li>
+<li>Turn on Do Not Disturb in one click with the moon at the top of the keypad.</li>
+<li>Lina Pro can record calls automatically (all, incoming or outgoing), in Settings, General. Remember to tell the other party.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.4</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.5</h3>
 <ul>
-<li>Rufen Sie eine Nummer an, die kein Link ist. Markieren Sie sie in einer beliebigen App (Webseite, E-Mail, Dokument), klicken Sie mit der rechten Maustaste und wählen Sie Dienste, „Mit Lina anrufen“.</li>
+<li>Blockieren Sie unerwünschte Anrufer. Nutzen Sie „Diese Nummer blockieren“ bei einem klingelnden Anruf oder im Verlauf, oder tragen Sie Nummern und Vorwahlen (0899*) unter Einstellungen, Allgemein, „Blockierte Nummern“ ein. Ein blockierter Anruf wird ohne Klingeln abgelehnt. Anrufe mit unterdrückter Nummer lassen sich ebenfalls blockieren, und Lina Pro importiert eine Liste aus einer CSV-Datei.</li>
+<li>Lehnen Sie den klingelnden Anruf mit einem Tastaturkurzbefehl ab, standardmäßig ⌃⌥⌫, ohne die App zu verlassen, in der Sie arbeiten. Er lässt sich unter Einstellungen, Allgemein ändern.</li>
+<li>Wissen Sie, wer anruft, bevor Sie abheben. Lina zeigt „Werbeanruf oder Callcenter“ oder „Kostenpflichtige Sonderrufnummer“, wenn die Nummer zu einem Bereich gehört, den die Regulierungsbehörde dafür reserviert (Werbeanrufe in Frankreich, Spanien, Italien, Brasilien, Chile und Peru, Sonderrufnummern in Deutschland, Frankreich, Großbritannien, Spanien und Italien). Alles wird auf Ihrem Mac gelesen, nichts wird gesendet. Eine Option unter „Blockierte Nummern“ lehnt die Bereiche für Werbeanrufe ab.</li>
+<li>Aktivieren Sie „Nicht stören“ mit einem Klick auf den Mond oben im Tastenfeld.</li>
+<li>Lina Pro kann Anrufe automatisch aufnehmen (alle, eingehende oder ausgehende), unter Einstellungen, Allgemein. Denken Sie daran, Ihren Gesprächspartner darauf hinzuweisen.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.4</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.5</h3>
 <ul>
-<li>Llama a un número que no es un enlace. Selecciónalo en cualquier app (una página web, un correo, un documento), haz clic derecho y elige Servicios, «Llamar con Lina».</li>
+<li>Bloquea las llamadas no deseadas. Usa «Bloquear este número» en una llamada que suena o en el historial, o añade números y prefijos (0899*) en Ajustes, General, «Números bloqueados». Una llamada bloqueada se rechaza sin sonar. También puedes bloquear las llamadas con número oculto, y Lina Pro importa una lista desde un archivo CSV.</li>
+<li>Rechaza la llamada que suena con un atajo de teclado, ⌃⌥⌫ por omisión, sin salir de la app en la que trabajas. Se cambia en Ajustes, General.</li>
+<li>Sabe quién llama antes de contestar. Lina muestra «Llamada comercial» o «Número de tarificación adicional» cuando el número pertenece a un rango que el regulador reserva para ese uso (llamadas comerciales en España, Francia, Italia, Brasil, Chile y Perú, tarificación adicional en España, Francia, Reino Unido, Alemania e Italia). Todo se lee en tu Mac, no se envía nada. Una opción de «Números bloqueados» rechaza los rangos de llamadas comerciales.</li>
+<li>Activa No molestar con un clic, con la luna en la parte superior del teclado.</li>
+<li>Lina Pro puede grabar las llamadas automáticamente (todas, las entrantes o las salientes), en Ajustes, General. Recuerda avisar a tu interlocutor.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.4</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.5</h3>
 <ul>
-<li>Appelez un numéro qui n’est pas un lien. Sélectionnez-le dans n’importe quelle app (une page web, un e-mail, un document), faites un clic droit, puis choisissez Services, « Appeler avec Lina ».</li>
+<li>Bloquez les appels indésirables. Utilisez « Bloquer ce numéro » sur un appel qui sonne ou dans l’historique, ou ajoutez des numéros et des préfixes (0899*) dans Préférences, Général, « Numéros bloqués ». Un appel bloqué est refusé sans sonner. Vous pouvez aussi bloquer les appels en numéro masqué, et Lina Pro importe une liste depuis un fichier CSV.</li>
+<li>Refusez l’appel qui sonne d’un raccourci clavier, ⌃⌥⌫ par défaut, sans quitter l’app où vous travaillez. Il se change dans Préférences, Général.</li>
+<li>Sachez qui appelle avant de décrocher. Lina affiche « Démarchage ou centre d’appels » ou « Numéro surtaxé » quand le numéro appartient à une tranche que le régulateur réserve à cet usage (démarchage en France, Espagne, Italie, Brésil, Chili et Pérou, numéros surtaxés en France, au Royaume-Uni, en Allemagne, en Espagne et en Italie). Tout se lit sur votre Mac, rien n’est envoyé. Une option de « Numéros bloqués » refuse les tranches de démarchage.</li>
+<li>Activez « Ne pas déranger » d’un clic, avec la lune en haut du clavier.</li>
+<li>Lina Pro peut enregistrer les appels automatiquement (tous, les entrants ou les sortants), dans Préférences, Général. Pensez à prévenir votre correspondant.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.4</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.5</h3>
 <ul>
-<li>Chiama un numero che non è un link. Selezionalo in qualsiasi app (una pagina web, un’e-mail, un documento), fai clic con il tasto destro e scegli Servizi, «Chiama con Lina».</li>
+<li>Blocca le chiamate indesiderate. Usa «Blocca questo numero» su una chiamata che squilla o nella cronologia, oppure aggiungi numeri e prefissi (0899*) in Impostazioni, Generali, «Numeri bloccati». Una chiamata bloccata viene rifiutata senza squillare. Puoi anche bloccare le chiamate con numero nascosto, e Lina Pro importa un elenco da un file CSV.</li>
+<li>Rifiuta la chiamata che squilla con una scorciatoia da tastiera, ⌃⌥⌫ per default, senza lasciare l’app in cui lavori. Si cambia in Impostazioni, Generali.</li>
+<li>Scopri chi chiama prima di rispondere. Lina mostra «Chiamata commerciale» o «Numero a sovrapprezzo» quando il numero appartiene a una fascia che l’autorità riserva a quell’uso (chiamate commerciali in Italia, Francia, Spagna, Brasile, Cile e Perù, numeri a sovrapprezzo in Italia, Francia, Regno Unito, Germania e Spagna). Tutto viene letto sul tuo Mac, nulla viene inviato. Un’opzione di «Numeri bloccati» rifiuta le fasce delle chiamate commerciali.</li>
+<li>Attiva Non disturbare con un clic sulla luna in alto nel tastierino.</li>
+<li>Lina Pro può registrare le chiamate automaticamente (tutte, in arrivo o in uscita), in Impostazioni, Generali. Ricorda di avvisare il tuo interlocutore.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.4</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.5</h3>
 <ul>
-<li>Bel een nummer dat geen link is. Selecteer het in een willekeurige app (een webpagina, een e-mail, een document), klik met de rechtermuisknop en kies Voorzieningen, ‘Bellen met Lina’.</li>
+<li>Blokkeer ongewenste bellers. Gebruik ‘Dit nummer blokkeren’ bij een binnenkomende oproep of in de geschiedenis, of voeg nummers en voorvoegsels (0899*) toe in Instellingen, Algemeen, ‘Geblokkeerde nummers’. Een geblokkeerde oproep wordt geweigerd zonder over te gaan. Je kunt ook oproepen met een verborgen nummer blokkeren, en Lina Pro importeert een lijst uit een CSV-bestand.</li>
+<li>Weiger de binnenkomende oproep met een sneltoets, standaard ⌃⌥⌫, zonder de app te verlaten waarin je werkt. Je wijzigt hem in Instellingen, Algemeen.</li>
+<li>Weet wie er belt voordat je opneemt. Lina toont ‘Verkoopgesprek of callcenter’ of ‘Betaald servicenummer’ wanneer het nummer in een reeks valt die de toezichthouder daarvoor reserveert (verkoopgesprekken in Frankrijk, Spanje, Italië, Brazilië, Chili en Peru, betaalde servicenummers in Frankrijk, het Verenigd Koninkrijk, Duitsland, Spanje en Italië). Alles wordt op je Mac gelezen, er wordt niets verzonden. Een optie onder ‘Geblokkeerde nummers’ weigert de reeksen voor verkoopgesprekken.</li>
+<li>Zet Niet storen met één klik aan via de maan boven het toetsenblok.</li>
+<li>Lina Pro kan oproepen automatisch opnemen (alle, inkomende of uitgaande), in Instellingen, Algemeen. Vergeet niet je gesprekspartner in te lichten.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades do Lina 2.3.4</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades do Lina 2.3.5</h3>
 <ul>
-<li>Ligue para um número que não é um link. Selecione-o em qualquer app (uma página web, um e-mail, um documento), clique com o botão direito e escolha Serviços, “Ligar com a Lina”.</li>
+<li>Bloqueie chamadas indesejadas. Use “Bloquear este número” em uma chamada que está tocando ou no histórico, ou adicione números e prefixos (0899*) em Ajustes, Geral, “Números bloqueados”. Uma chamada bloqueada é recusada sem tocar. Você também pode bloquear chamadas de número oculto, e a Lina Pro importa uma lista de um arquivo CSV.</li>
+<li>Recuse a chamada que está tocando com um atalho de teclado, ⌃⌥⌫ por padrão, sem sair do app em que você está trabalhando. Altere-o em Ajustes, Geral.</li>
+<li>Saiba quem está ligando antes de atender. A Lina mostra “Telemarketing” ou “Número de tarifa especial” quando o número pertence a uma faixa que o regulador reserva para esse uso (telemarketing no Brasil, na França, na Espanha, na Itália, no Chile e no Peru, tarifa especial na França, no Reino Unido, na Alemanha, na Espanha e na Itália). Tudo é lido no seu Mac, nada é enviado. Uma opção em “Números bloqueados” recusa as faixas de telemarketing.</li>
+<li>Ative o Não Perturbe com um clique na lua no alto do teclado.</li>
+<li>A Lina Pro pode gravar as chamadas automaticamente (todas, as recebidas ou as efetuadas), em Ajustes, Geral. Lembre-se de avisar a outra pessoa.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.4</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.5</h3>
 <ul>
-<li>Звоните по номеру, который не является ссылкой. Выделите его в любом приложении (веб-страница, письмо, документ), нажмите правой кнопкой мыши и выберите «Службы», «Позвонить через Lina».</li>
+<li>Блокируйте нежелательные вызовы. Используйте «Заблокировать этот номер» во время входящего вызова или в истории либо добавьте номера и префиксы (0899*) в разделе «Настройки», «Основные», «Заблокированные номера». Заблокированный вызов отклоняется без звонка. Можно также блокировать вызовы со скрытым номером, а Lina Pro импортирует список из файла CSV.</li>
+<li>Отклоняйте входящий вызов сочетанием клавиш, по умолчанию ⌃⌥⌫, не покидая приложение, в котором работаете. Оно меняется в разделе «Настройки», «Основные».</li>
+<li>Узнавайте, кто звонит, ещё до ответа. Lina показывает «Рекламный звонок или колл-центр» или «Платный номер», если номер входит в диапазон, который регулятор отвёл для этой цели (рекламные звонки во Франции, Испании, Италии, Бразилии, Чили и Перу, платные номера во Франции, Великобритании, Германии, Испании и Италии). Всё читается на вашем Mac, ничего не отправляется. Параметр в разделе «Заблокированные номера» отклоняет диапазоны рекламных звонков.</li>
+<li>Включайте режим «Не беспокоить» одним нажатием на луну над клавиатурой.</li>
+<li>Lina Pro может записывать вызовы автоматически (все, входящие или исходящие), в разделе «Настройки», «Основные». Не забудьте предупредить собеседника.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.4 sürümündeki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.5 sürümündeki yenilikler</h3>
 <ul>
-<li>Bağlantı olmayan bir numarayı arayın. Numarayı herhangi bir uygulamada (web sayfası, e-posta, belge) seçin, sağ tıklayın ve Servisler, “Lina ile ara” seçeneğini seçin.</li>
+<li>İstenmeyen arayanları engelleyin. Çalan bir aramada veya geçmişte “Bu numarayı engelle” seçeneğini kullanın ya da Ayarlar, Genel, “Engellenen numaralar” bölümünde numara ve ön ek (0899*) ekleyin. Engellenen arama çalmadan reddedilir. Gizli numaralı aramaları da engelleyebilirsiniz; Lina Pro ise bir CSV dosyasından liste içe aktarır.</li>
+<li>Çalan aramayı, çalıştığınız uygulamadan çıkmadan bir klavye kısayoluyla reddedin; varsayılan ⌃⌥⌫. Ayarlar, Genel bölümünden değiştirebilirsiniz.</li>
+<li>Yanıtlamadan önce kimin aradığını bilin. Numara, düzenleyici kurumun bu amaçla ayırdığı bir aralıktaysa Lina “Pazarlama araması veya çağrı merkezi” ya da “Ücretli özel numara” yazar (pazarlama aramaları Fransa, İspanya, İtalya, Brezilya, Şili ve Peru için; ücretli numaralar Fransa, Birleşik Krallık, Almanya, İspanya ve İtalya için). Her şey Mac’inizde okunur, hiçbir şey gönderilmez. “Engellenen numaralar” altındaki bir seçenek pazarlama aralıklarını reddeder.</li>
+<li>Tuş takımının üstündeki ay simgesine tek tıklamayla Rahatsız Etme’yi açın.</li>
+<li>Lina Pro, aramaları otomatik olarak kaydedebilir (tümü, gelenler veya gidenler); Ayarlar, Genel bölümünde. Karşı tarafa haber vermeyi unutmayın.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.4/Lina-2.3.4.dmg" length="11559998" type="application/octet-stream" sparkle:edSignature="U49Y74diXVJtuvCiuYFhGygg3dbIk7PSKxzIAczzsQwDVAIve9XYr+evIAJXfRXoDNuJAoR6QUz0csbLS5ZtDg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.5/Lina-2.3.5.dmg" length="11721605" type="application/octet-stream" sparkle:edSignature="Wkgx1EBce/TUQQuBEx81UYMQ0DO9xRZY8WNeZEGyQeoV8DhmNBqpX3DQYjSkI7h37TQJOz+ZinZb4Nd13a24AA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.4/Lina49-48.delta" sparkle:deltaFrom="48" length="722378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CoRN1pj7it6eeNgjd0NsbFdQkkH2BcS4T5/TkS+YCAzqmu284yogKt3BfOSi7QW1WfQvstG1wSi9rvUGWWoOCA=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.5/Lina50-49.delta" sparkle:deltaFrom="49" length="1139030" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XsQYcr1jq29hRsGlgnsS2DJJgvV9KVOzrEMTxeiRWNJKR9fkROu5rW6zF+HoPx1DRiG1pSUoyWG9U/lyc/x0Aw=="/>
             </sparkle:deltas>
         </item>
     </channel>
