@@ -3,60 +3,51 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.3</title>
-            <pubDate>Wed, 16 Dec 2026 17:37:14 +0100</pubDate>
+            <title>2.3.4</title>
+            <pubDate>Thu, 17 Dec 2026 09:41:07 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>48</sparkle:version>
-            <sparkle:shortVersionString>2.3.3</sparkle:shortVersionString>
+            <sparkle:version>49</sparkle:version>
+            <sparkle:shortVersionString>2.3.4</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.3</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.4</h3>
 <ul>
-<li>When the ringtone follows the system output and that output uses Bluetooth, your Mac speakers now ring too. You can turn this off in Sound settings.</li>
-<li>Import CSV files in Contacts. Preview names and numbers, check duplicates and choose which number to call when a contact has several. Existing contacts stay unchanged.</li>
+<li>Call a number that is not a link. Select it in any app (a web page, an e-mail, a document), right-click, then choose Services, “Call with Lina”.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.3</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.4</h3>
 <ul>
-<li>Wenn der Klingelton die Systemausgabe nutzt und diese über Bluetooth läuft, klingelt auch der Mac. In den Toneinstellungen kannst du das ausschalten.</li>
-<li>Importiere CSV-Dateien in Kontakte. Prüfe vorab Namen, Nummern und Duplikate. Bei mehreren Nummern kannst du auswählen, welche du anrufst. Bestehende Kontakte bleiben unverändert.</li>
+<li>Rufen Sie eine Nummer an, die kein Link ist. Markieren Sie sie in einer beliebigen App (Webseite, E-Mail, Dokument), klicken Sie mit der rechten Maustaste und wählen Sie Dienste, „Mit Lina anrufen“.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.3</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.4</h3>
 <ul>
-<li>Si el tono de llamada usa la salida del sistema y esta es Bluetooth, el Mac también suena. Puedes desactivar esta opción en Sonido.</li>
-<li>Importa archivos CSV en Contactos. Revisa nombres, números y duplicados antes de importar y elige a qué número llamar si un contacto tiene varios. Los contactos existentes se mantienen intactos.</li>
+<li>Llama a un número que no es un enlace. Selecciónalo en cualquier app (una página web, un correo, un documento), haz clic derecho y elige Servicios, «Llamar con Lina».</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.3</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.4</h3>
 <ul>
-<li>Si la sonnerie suit la sortie système et que celle-ci utilise le Bluetooth, le Mac sonne aussi. Vous pouvez désactiver cette option dans les réglages Son.</li>
-<li>Dans Contacts, importez un fichier CSV après avoir vérifié les noms, les numéros et les doublons. Les fiches existantes restent intactes. Si un contact a plusieurs numéros, choisissez lequel appeler.</li>
+<li>Appelez un numéro qui n’est pas un lien. Sélectionnez-le dans n’importe quelle app (une page web, un e-mail, un document), faites un clic droit, puis choisissez Services, « Appeler avec Lina ».</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.3</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.4</h3>
 <ul>
-<li>Se la suoneria usa l’uscita di sistema e questa è Bluetooth, squilla anche il Mac. Puoi disattivare questa opzione nelle impostazioni audio.</li>
-<li>Importa file CSV in Contatti. Controlla nomi, numeri e duplicati prima di importare. Se un contatto ha più numeri, scegli quale chiamare. I contatti esistenti restano invariati.</li>
+<li>Chiama un numero che non è un link. Selezionalo in qualsiasi app (una pagina web, un’e-mail, un documento), fai clic con il tasto destro e scegli Servizi, «Chiama con Lina».</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.3</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.4</h3>
 <ul>
-<li>Als de beltoon de systeemuitvoer volgt en die via Bluetooth loopt, gaat ook de Mac over. Je kunt dit uitschakelen in de geluidsinstellingen.</li>
-<li>Importeer CSV-bestanden in Contacten. Controleer vooraf namen, nummers en duplicaten. Heeft een contact meerdere nummers, kies dan welk nummer je wilt bellen. Bestaande contacten blijven ongewijzigd.</li>
+<li>Bel een nummer dat geen link is. Selecteer het in een willekeurige app (een webpagina, een e-mail, een document), klik met de rechtermuisknop en kies Voorzieningen, ‘Bellen met Lina’.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades do Lina 2.3.3</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades do Lina 2.3.4</h3>
 <ul>
-<li>Se o toque usa a saída do sistema e ela é Bluetooth, o Mac também toca. Você pode desativar essa opção nos ajustes de som.</li>
-<li>Importe arquivos CSV em Contatos. Confira nomes, números e duplicatas antes de importar. Se um contato tiver vários números, escolha para qual ligar. Os contatos existentes permanecem inalterados.</li>
+<li>Ligue para um número que não é um link. Selecione-o em qualquer app (uma página web, um e-mail, um documento), clique com o botão direito e escolha Serviços, “Ligar com a Lina”.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.3</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.4</h3>
 <ul>
-<li>Если для звонка выбран системный выход и он работает через Bluetooth, звонок также звучит на Mac. Это можно отключить в настройках звука.</li>
-<li>В разделе «Контакты» можно импортировать файлы CSV. Перед импортом проверьте имена, номера и дубликаты. Если у контакта несколько номеров, можно выбрать, на какой звонить. Существующие контакты не изменятся.</li>
+<li>Звоните по номеру, который не является ссылкой. Выделите его в любом приложении (веб-страница, письмо, документ), нажмите правой кнопкой мыши и выберите «Службы», «Позвонить через Lina».</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.3 sürümündeki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.4 sürümündeki yenilikler</h3>
 <ul>
-<li>Zil sesi sistem çıkışını kullanıyorsa ve bu çıkış Bluetooth üzerinden bağlıysa Mac de çalar. Bu seçeneği ses ayarlarından kapatabilirsiniz.</li>
-<li>Kişiler bölümünde CSV dosyalarını içe aktarabilirsiniz. Önce adları, numaraları ve yinelenen kayıtları kontrol edin. Birden çok numarası olan kişileri ararken numara seçebilirsiniz. Mevcut kişiler değişmez.</li>
+<li>Bağlantı olmayan bir numarayı arayın. Numarayı herhangi bir uygulamada (web sayfası, e-posta, belge) seçin, sağ tıklayın ve Servisler, “Lina ile ara” seçeneğini seçin.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.3/Lina-2.3.3.dmg" length="11545686" type="application/octet-stream" sparkle:edSignature="bdZy/MDRX4Rh/4RTR8z1hX5bdK6w/T/Y3peY57f/f33yASMYjck8NY4OmpVBHuAwKIPDXkMzahKTHfWGBtYLDw=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.4/Lina-2.3.4.dmg" length="11559998" type="application/octet-stream" sparkle:edSignature="U49Y74diXVJtuvCiuYFhGygg3dbIk7PSKxzIAczzsQwDVAIve9XYr+evIAJXfRXoDNuJAoR6QUz0csbLS5ZtDg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.3/Lina48-47.delta" sparkle:deltaFrom="47" length="922442" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Ox2B3JNhhGT3ufxzz9MNpqsGIoc18CSkp1qogJQNKqLKEEyWH9QljfzpLx9nISqxsi3vbo6dFBEGbzyTSPgJDg=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.4/Lina49-48.delta" sparkle:deltaFrom="48" length="722378" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="CoRN1pj7it6eeNgjd0NsbFdQkkH2BcS4T5/TkS+YCAzqmu284yogKt3BfOSi7QW1WfQvstG1wSi9rvUGWWoOCA=="/>
             </sparkle:deltas>
         </item>
     </channel>
