@@ -19,6 +19,9 @@ Passez et recevez vos appels sur votre Mac avec n'importe quel opérateur SIP ou
 - **Des appels qui fonctionnent :** mise en attente, transfert aveugle et supervisé, conférence à trois, double appel avec bascule en un clic, clavier DTMF, indicateur de messagerie vocale, raison claire quand un appel échoue (occupé, numéro inconnu).
 - **Appel en un clic :** les numéros de votre navigateur, de votre CRM ou de Contacts (liens `tel:`, `callto:`, `sip:`) appellent avec Lina.
 - **Appels sortants maîtrisés :** n'autorisez que certains préfixes, ou interdisez-en (numéros surtaxés, international) ; les numéros d'urgence passent toujours.
+- **Appels indésirables arrêtés :** liste noire de numéros et de préfixes, refus des appels masqués sur demande, numéros de démarchage et surtaxés signalés à partir des plans de numérotation publics, raccourci pour refuser sans quitter votre travail.
+- **Une ligne qui dit pourquoi elle échoue :** l'assistant de connexion vérifie l'adresse du serveur, sa réponse et votre identification, et vous dit quoi changer. Des guides de réglage pour de nombreux opérateurs et standards sont sur le [site](https://lina-softphone.com/fr).
+- **Messages texte** entre utilisateurs SIP du même opérateur ou standard (SIP MESSAGE), et voix HD avec G.722 et Opus.
 - **Une sécurité vérifiable :** signalisation TLS et voix SRTP, avec un badge honnête qui n'affiche « chiffré » que si la voix l'est vraiment.
 - **Pensé pour le Mac :** barre des menus, notifications avec Répondre et Refuser, mode Ne pas déranger, raccourci global (⌃⌥Espace) pour répondre ou raccrocher, mises à jour automatiques.
 - **Confidentiel :** ni compte ni télémétrie. Les mots de passe restent dans le trousseau macOS, tout le reste sur votre Mac.
@@ -27,8 +30,8 @@ Passez et recevez vos appels sur votre Mac avec n'importe quel opérateur SIP ou
 
 La version gratuite n'a pas de limite de durée et gère un compte SIP. Chaque nouvelle installation inclut **14 jours de Lina Pro**.
 
-**Lina Pro, 29 € par utilisateur, achat unique** (mises à jour de la version 1 comprises) :
-enregistrement des appels, noms, photos et listes des Contacts du Mac, comptes SIP multiples, transfert supervisé, conférence à trois, transcription des appels enregistrés sur votre Mac, supervision des postes (BLF) avec interception d'appel, jusqu'à 30 appels simultanés, fiche du CRM à chaque appel, liste de destinations imposée par l'organisation (MDM), historique illimité avec export CSV, statistiques d'appels, horaires de disponibilité, notes d'appel et rappels.
+**Lina Pro, 29 € par utilisateur, achat unique** (mises à jour de la version majeure achetée comprises) :
+enregistrement des appels, noms, photos et listes des Contacts du Mac, comptes SIP multiples, transfert supervisé, conférence à trois, transcription des appels enregistrés sur votre Mac, supervision des postes (BLF) avec interception d'appel, jusqu'à 30 appels simultanés, fiche du CRM à chaque appel, liste de destinations imposée par l'organisation (MDM), historique des 1 000 derniers appels avec export CSV, statistiques d'appels, horaires de disponibilité, notes d'appel et rappels, enregistrement automatique des appels, résumé de chaque appel enregistré rédigé sur votre Mac (macOS 26 ou ultérieur) et annuaire d'équipe partagé depuis un fichier.
 
 [Acheter Lina Pro](https://lina-softphone.com/fr#acheter)
 

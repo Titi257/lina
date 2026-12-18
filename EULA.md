@@ -10,7 +10,7 @@ En installant ou en utilisant le Logiciel, vous (« l'Utilisateur ») acceptez l
 
 - **Version gratuite :** le Logiciel se télécharge et s'utilise gratuitement, sans limite de durée, avec un seul compte SIP actif.
 - **Essai de Lina Pro :** pendant 14 jours à compter de la première ouverture, toutes les fonctions de Lina Pro sont disponibles.
-- **Lina Pro :** une clé de licence achetée débloque l'enregistrement des appels, les noms, photos et listes des Contacts du Mac, les comptes SIP multiples, le transfert supervisé, la conférence à trois, la transcription des appels enregistrés, la supervision des postes avec interception d'appel, jusqu'à 30 appels simultanés, la fiche du CRM à chaque appel, l'historique illimité avec son export, les statistiques d'appels, les horaires de disponibilité, les notes d'appel et les rappels.
+- **Lina Pro :** une clé de licence achetée débloque l'enregistrement des appels, les noms, photos et listes des Contacts du Mac, les comptes SIP multiples, le transfert supervisé, la conférence à trois, la transcription des appels enregistrés, la supervision des postes avec interception d'appel, jusqu'à 30 appels simultanés, la fiche du CRM à chaque appel, l'historique des 1 000 derniers appels avec son export, les statistiques d'appels, les horaires de disponibilité, les notes d'appel et les rappels.
 
 Le Logiciel est **concédé sous licence, non vendu**.
 
@@ -19,7 +19,7 @@ Le Logiciel est **concédé sous licence, non vendu**.
 - **Une licence par utilisateur.** Une licence Lina Pro est attribuée à une personne physique, qui peut l'utiliser sur les Mac dont elle se sert elle-même, dans la limite de trois. La clé s'active en ligne sur chaque Mac ; la retirer d'un Mac (Préférences, À propos, « Retirer la licence de cet appareil ») libère sa place.
 - **Achat pour une équipe.** Une entreprise achète autant de licences que de personnes qui utilisent Lina Pro. La clé indique le nombre d'utilisateurs couverts ; elle s'installe sur le Mac de chacun d'eux.
 - **Réaffectation.** Lorsqu'une personne quitte l'entreprise ou cesse d'utiliser Lina, sa licence peut être attribuée à une autre personne de la même entreprise, après désactivation sur ses Mac (Préférences, À propos, « Retirer la licence de cet appareil »).
-- **Durée.** La licence est perpétuelle pour la version majeure achetée (1.x) et ses mises à jour. Une future version majeure pourra faire l'objet d'une nouvelle licence ; la version achetée reste alors utilisable.
+- **Durée.** La licence est perpétuelle pour la version majeure achetée et ses mises à jour. Une future version majeure pourra faire l'objet d'une nouvelle licence ; la version achetée reste alors utilisable.
 
 ## 3. Achat, facture et remboursement
 
