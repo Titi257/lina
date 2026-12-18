@@ -3,79 +3,61 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.7</title>
-            <pubDate>Fri, 18 Dec 2026 11:02:45 +0100</pubDate>
+            <title>2.3.8</title>
+            <pubDate>Fri, 18 Dec 2026 13:28:09 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>52</sparkle:version>
-            <sparkle:shortVersionString>2.3.7</sparkle:shortVersionString>
+            <sparkle:version>54</sparkle:version>
+            <sparkle:shortVersionString>2.3.8</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.7</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.8</h3>
 <ul>
-<li>Security update, recommended for everyone. The engine that handles your calls and encrypted connections has been updated, with the fixes its authors published over the last months. A call link on a web page can no longer send a call to another server or take an encrypted line’s call out unencrypted.</li>
-<li>Right-click a favorite in the sidebar to call it, edit it or remove it from the favorites. In Contacts, a right-click on a contact edits it or adds it to the favorites.</li>
-<li>A configuration link or file that changes the server of a line you already have now asks for that line’s password again before anything changes.</li>
-<li>The diagnostic you can send from Settings, About now records how each call was hung up, which helps when a call does not end as it should.</li>
+<li>Add to favorites from anywhere: right-click a contact of your Mac, an entry of the team directory, a call in the history, a conversation or an extension, and choose “Add to Favorites”.</li>
+<li>In the compact window, the call button no longer slides under the icon bar when “Do Not Disturb” or “Outside hours” is shown, and that banner is no longer cut.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.7</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.8</h3>
 <ul>
-<li>Sicherheitsupdate, für alle empfohlen. Die Komponente, die Ihre Anrufe und die verschlüsselten Verbindungen abwickelt, wurde aktualisiert und enthält die Korrekturen, die ihre Entwickler in den letzten Monaten veröffentlicht haben. Ein Anruflink auf einer Webseite kann einen Anruf nicht mehr an einen anderen Server leiten oder den Anruf einer verschlüsselten Leitung unverschlüsselt aufbauen.</li>
-<li>Rechtsklick auf einen Favoriten in der Seitenleiste, um ihn anzurufen, zu bearbeiten oder aus den Favoriten zu entfernen. Unter Kontakte bearbeitet ein Rechtsklick einen Kontakt oder fügt ihn den Favoriten hinzu.</li>
-<li>Ein Konfigurationslink oder eine Konfigurationsdatei, die den Server einer vorhandenen Leitung ändert, fragt jetzt erneut nach dem Passwort dieser Leitung, bevor etwas geändert wird.</li>
-<li>Die Diagnose, die Sie unter Einstellungen, Über senden können, hält jetzt fest, wie jeder Anruf beendet wurde. Das hilft, wenn ein Anruf nicht so endet, wie er sollte.</li>
+<li>Favoriten von überall hinzufügen: Rechtsklick auf einen Kontakt Ihres Mac, einen Eintrag des Team-Verzeichnisses, einen Anruf im Verlauf, eine Konversation oder eine Nebenstelle, dann „Zu Favoriten hinzufügen“.</li>
+<li>Im kompakten Fenster rutscht die Anruftaste nicht mehr unter die Symbolleiste, wenn „Nicht stören“ oder „Außerhalb der Zeiten“ angezeigt wird, und dieser Hinweis wird nicht mehr abgeschnitten.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.7</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.8</h3>
 <ul>
-<li>Actualización de seguridad, recomendada para todos. El motor que gestiona tus llamadas y las conexiones cifradas se ha actualizado con las correcciones que sus autores publicaron en los últimos meses. Un enlace de llamada en una página web ya no puede enviar una llamada a otro servidor ni sacar sin cifrar la llamada de una línea cifrada.</li>
-<li>Haz clic derecho en un favorito de la barra lateral para llamarlo, editarlo o quitarlo de favoritos. En Contactos, un clic derecho en un contacto lo edita o lo añade a favoritos.</li>
-<li>Un enlace o un archivo de configuración que cambia el servidor de una línea que ya tienes vuelve a pedir la contraseña de esa línea antes de cambiar nada.</li>
-<li>El diagnóstico que puedes enviar desde Ajustes, Acerca de ahora registra cómo se colgó cada llamada, lo que ayuda cuando una llamada no termina como debería.</li>
+<li>Añade un favorito desde cualquier sitio: clic derecho en un contacto de tu Mac, una entrada del directorio del equipo, una llamada del historial, una conversación o una extensión, y elige «Añadir a favoritos».</li>
+<li>En la ventana compacta, el botón de llamada ya no queda bajo la barra de iconos cuando se muestra «No molestar» o «Fuera de horario», y ese aviso ya no aparece cortado.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.7</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.8</h3>
 <ul>
-<li>Mise à jour de sécurité, recommandée pour tous. Le moteur qui gère vos appels et les connexions chiffrées a été mis à jour, avec les correctifs publiés par ses auteurs ces derniers mois. Un lien d’appel sur une page web ne peut plus envoyer un appel vers un autre serveur ni faire sortir en clair l’appel d’une ligne chiffrée.</li>
-<li>Clic droit sur un favori de la barre latérale pour l’appeler, le modifier ou le retirer des favoris. Dans Contacts, un clic droit sur un contact le modifie ou l’ajoute aux favoris.</li>
-<li>Un lien ou un fichier de configuration qui change le serveur d’une ligne que vous avez déjà redemande le mot de passe de cette ligne avant de changer quoi que ce soit.</li>
-<li>Le diagnostic que vous pouvez envoyer depuis Préférences, À propos note désormais comment chaque appel a été raccroché, ce qui aide quand un appel ne se termine pas comme il devrait.</li>
+<li>Ajoutez un favori depuis n’importe où : clic droit sur un contact de votre Mac, une entrée de l’annuaire de l’équipe, un appel de l’historique, une conversation ou un poste, puis « Ajouter aux favoris ».</li>
+<li>En fenêtre compacte, le bouton d’appel ne glisse plus sous la barre d’icônes quand « Ne pas déranger » ou « Hors horaires » est affiché, et ce bandeau n’est plus coupé.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.7</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.8</h3>
 <ul>
-<li>Aggiornamento di sicurezza, consigliato a tutti. Il motore che gestisce le chiamate e le connessioni cifrate è stato aggiornato con le correzioni pubblicate dai suoi autori negli ultimi mesi. Un link di chiamata su una pagina web non può più inviare una chiamata a un altro server né far uscire in chiaro la chiamata di una linea cifrata.</li>
-<li>Fai clic destro su un preferito nella barra laterale per chiamarlo, modificarlo o rimuoverlo dai preferiti. In Contatti, un clic destro su un contatto lo modifica o lo aggiunge ai preferiti.</li>
-<li>Un link o un file di configurazione che cambia il server di una linea che hai già chiede di nuovo la password di quella linea prima di cambiare qualcosa.</li>
-<li>La diagnostica che puoi inviare da Impostazioni, Informazioni ora registra come è stata chiusa ogni chiamata, utile quando una chiamata non termina come dovrebbe.</li>
+<li>Aggiungi un preferito da qualsiasi punto: clic destro su un contatto del Mac, una voce della rubrica del team, una chiamata della cronologia, una conversazione o un interno, poi «Aggiungi ai preferiti».</li>
+<li>Nella finestra compatta il pulsante di chiamata non finisce più sotto la barra delle icone quando è mostrato «Non disturbare» o «Fuori orario», e l’avviso non viene più tagliato.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.7</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.8</h3>
 <ul>
-<li>Beveiligingsupdate, aanbevolen voor iedereen. Het onderdeel dat je gesprekken en de versleutelde verbindingen afhandelt is bijgewerkt, met de oplossingen die de makers de afgelopen maanden hebben gepubliceerd. Een bellink op een webpagina kan een gesprek niet meer naar een andere server sturen of het gesprek van een versleutelde lijn onversleuteld opzetten.</li>
-<li>Klik met de rechtermuisknop op een favoriet in de zijbalk om te bellen, te bewerken of uit de favorieten te verwijderen. In Contacten bewerk je met een rechtermuisklik een contact of zet je het in de favorieten.</li>
-<li>Een configuratielink of -bestand dat de server van een bestaande lijn wijzigt, vraagt nu opnieuw om het wachtwoord van die lijn voordat er iets verandert.</li>
-<li>De diagnose die je via Instellingen, Over kunt versturen legt nu vast hoe elk gesprek is beëindigd. Dat helpt wanneer een gesprek niet eindigt zoals het hoort.</li>
+<li>Voeg overal een favoriet toe: klik met de rechtermuisknop op een contact van je Mac, een vermelding in de teamgids, een gesprek in de geschiedenis, een conversatie of een toestel, en kies ‘Zet in favorieten’.</li>
+<li>In het compacte venster schuift de belknop niet meer onder de symbolenbalk wanneer ‘Niet storen’ of ‘Buiten werktijd’ wordt getoond, en die melding wordt niet meer afgekapt.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.7</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.8</h3>
 <ul>
-<li>Atualização de segurança, recomendada para todos. O motor que cuida das suas chamadas e das conexões criptografadas foi atualizado com as correções publicadas por seus autores nos últimos meses. Um link de chamada em uma página web não pode mais enviar uma chamada para outro servidor nem fazer sair sem criptografia a chamada de uma linha criptografada.</li>
-<li>Clique com o botão direito em um favorito na barra lateral para ligar, editar ou remover dos favoritos. Em Contatos, um clique com o botão direito em um contato permite editar ou adicionar aos favoritos.</li>
-<li>Um link ou arquivo de configuração que muda o servidor de uma linha que você já tem volta a pedir a senha dessa linha antes de mudar qualquer coisa.</li>
-<li>O diagnóstico que você pode enviar em Ajustes, Sobre agora registra como cada chamada foi encerrada, o que ajuda quando uma chamada não termina como deveria.</li>
+<li>Adicione um favorito de qualquer lugar: clique com o botão direito em um contato do Mac, uma entrada do diretório da equipe, uma ligação do histórico, uma conversa ou um ramal, e escolha “Adicionar aos favoritos”.</li>
+<li>Na janela compacta, o botão de ligar não fica mais sob a barra de ícones quando “Não Perturbe” ou “Fora do horário” aparece, e esse aviso não é mais cortado.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.7</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.8</h3>
 <ul>
-<li>Обновление безопасности, рекомендуется всем. Движок, который обрабатывает ваши звонки и зашифрованные соединения, обновлён и включает исправления, опубликованные его авторами за последние месяцы. Ссылка для звонка на веб-странице больше не может направить звонок на другой сервер или отправить звонок с зашифрованной линии без шифрования.</li>
-<li>Щёлкните правой кнопкой по избранному контакту в боковой панели, чтобы позвонить ему, изменить его или удалить из избранного. В разделе «Контакты» щелчок правой кнопкой позволяет изменить контакт или добавить его в избранное.</li>
-<li>Ссылка или файл конфигурации, меняющие сервер уже существующей линии, теперь снова запрашивают пароль этой линии, прежде чем что-либо изменить.</li>
-<li>Диагностика, которую можно отправить из раздела «Настройки», «О программе», теперь записывает, как был завершён каждый звонок. Это помогает, когда звонок завершается не так, как должен.</li>
+<li>Добавляйте в избранное откуда угодно: щёлкните правой кнопкой по контакту Mac, записи справочника команды, вызову в истории, переписке или внутреннему номеру и выберите «Добавить в избранное».</li>
+<li>В компактном окне кнопка вызова больше не уходит под панель значков, когда показано «Не беспокоить» или «Нерабочее время», и эта надпись больше не обрезается.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.7 ile gelen yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.8’deki yenilikler</h3>
 <ul>
-<li>Güvenlik güncellemesi, herkese önerilir. Aramalarınızı ve şifreli bağlantıları yöneten motor, geliştiricilerinin son aylarda yayımladığı düzeltmelerle güncellendi. Bir web sayfasındaki arama bağlantısı artık bir aramayı başka bir sunucuya yönlendiremez ve şifreli bir hattın aramasını şifresiz başlatamaz.</li>
-<li>Kenar çubuğundaki bir favoriye sağ tıklayarak onu arayın, düzenleyin veya favorilerden çıkarın. Kişiler bölümünde bir kişiye sağ tıklayarak onu düzenleyebilir veya favorilere ekleyebilirsiniz.</li>
-<li>Mevcut bir hattın sunucusunu değiştiren bir yapılandırma bağlantısı veya dosyası, herhangi bir şey değişmeden önce o hattın parolasını yeniden ister.</li>
-<li>Ayarlar, Hakkında bölümünden gönderebileceğiniz tanılama artık her aramanın nasıl kapatıldığını kaydediyor. Bu, bir arama gerektiği gibi sonlanmadığında yardımcı olur.</li>
+<li>Her yerden favori ekleyin: Mac’inizdeki bir kişiye, ekip rehberindeki bir kayda, geçmişteki bir aramaya, bir yazışmaya veya bir dahiliye sağ tıklayın ve “Favorilere ekle”yi seçin.</li>
+<li>Küçük pencerede “Rahatsız Etme” veya “Mesai dışı” gösterildiğinde arama düğmesi artık simge çubuğunun altına kaymıyor ve bu uyarı artık kesilmiyor.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.7/Lina-2.3.7.dmg" length="11771955" type="application/octet-stream" sparkle:edSignature="HhsmxvCQwWrwlHrI5n2l5ndpnFVqTQ5+nYwrz7zOTQVkau7uPXADhz6WAeUT4NV4iiXx59wUKfvE70efcpPdBg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.8/Lina-2.3.8.dmg" length="11789890" type="application/octet-stream" sparkle:edSignature="ufP3HyklKlA6x/fYFdZiJLxJnaj/hZZLMnderylOBbkF6aYcyAwlo+FH7CWwu0pAw0j0K6iO5z+sGi0UMe9IAg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.7/Lina52-51.delta" sparkle:deltaFrom="51" length="1155458" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="kSGDlFDIXHLI2gQda3k1kwt8jsI+S0aDgFykYFjcHTvFG8gA2BhGkkKkqV3fvHrJYCqbdaXjrOC7rLMPjQuPDA=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.8/Lina54-52.delta" sparkle:deltaFrom="52" length="774362" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="O8NFv23OxsJ4bM5EJ6KzeGOQhC/M88iQ+TDWITkVs+IYJnMVsFzjvesWQpkAOhm2oyWvkdlPPu+oDBeQPgN5AQ=="/>
             </sparkle:deltas>
         </item>
-    </channel>
+        </channel>
 </rss>
