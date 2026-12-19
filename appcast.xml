@@ -3,61 +3,70 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.8</title>
-            <pubDate>Fri, 18 Dec 2026 13:28:09 +0100</pubDate>
+            <title>2.3.9</title>
+            <pubDate>Sat, 19 Dec 2026 02:42:07 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>54</sparkle:version>
-            <sparkle:shortVersionString>2.3.8</sparkle:shortVersionString>
+            <sparkle:version>55</sparkle:version>
+            <sparkle:shortVersionString>2.3.9</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.8</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.9</h3>
 <ul>
-<li>Add to favorites from anywhere: right-click a contact of your Mac, an entry of the team directory, a call in the history, a conversation or an extension, and choose “Add to Favorites”.</li>
-<li>In the compact window, the call button no longer slides under the icon bar when “Do Not Disturb” or “Outside hours” is shown, and that banner is no longer cut.</li>
+<li>Declining a call now declines it for your whole line: a desk phone or another app ringing on the same account stops too, when your provider’s server allows it. “Do Not Disturb” still silences this Mac only, so your other phones keep ringing.</li>
+<li>A recorded call is now recorded to the end. Until now the recording stopped when a call came back from hold, while the call screen still showed it.</li>
+<li>The diagnostic you can send from Settings, About now tells a call you declined or hung up in Lina from one the other side ended, and notes each hold.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.8</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.9</h3>
 <ul>
-<li>Favoriten von überall hinzufügen: Rechtsklick auf einen Kontakt Ihres Mac, einen Eintrag des Team-Verzeichnisses, einen Anruf im Verlauf, eine Konversation oder eine Nebenstelle, dann „Zu Favoriten hinzufügen“.</li>
-<li>Im kompakten Fenster rutscht die Anruftaste nicht mehr unter die Symbolleiste, wenn „Nicht stören“ oder „Außerhalb der Zeiten“ angezeigt wird, und dieser Hinweis wird nicht mehr abgeschnitten.</li>
+<li>Ein abgelehnter Anruf wird jetzt für Ihre gesamte Leitung abgelehnt: Ein Tischtelefon oder eine andere App, die mit demselben Konto klingelt, hört ebenfalls auf, sofern der Server Ihres Anbieters das zulässt. „Nicht stören“ schaltet weiterhin nur diesen Mac stumm, Ihre anderen Telefone klingeln weiter.</li>
+<li>Ein aufgezeichneter Anruf wird jetzt bis zum Ende aufgezeichnet. Bisher endete die Aufzeichnung, sobald ein gehaltener Anruf fortgesetzt wurde, obwohl der Anrufbildschirm sie weiter anzeigte.</li>
+<li>Die Diagnose, die Sie unter Einstellungen, Über senden können, unterscheidet jetzt einen in Lina abgelehnten oder beendeten Anruf von einem, den die Gegenseite beendet hat, und vermerkt jedes Halten.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.8</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.9</h3>
 <ul>
-<li>Añade un favorito desde cualquier sitio: clic derecho en un contacto de tu Mac, una entrada del directorio del equipo, una llamada del historial, una conversación o una extensión, y elige «Añadir a favoritos».</li>
-<li>En la ventana compacta, el botón de llamada ya no queda bajo la barra de iconos cuando se muestra «No molestar» o «Fuera de horario», y ese aviso ya no aparece cortado.</li>
+<li>Rechazar una llamada ahora la rechaza para toda tu línea: un teléfono de escritorio u otra aplicación que suene con la misma cuenta también deja de sonar, cuando el servidor de tu operador lo permite. «No molestar» sigue silenciando solo este Mac, y tus otros teléfonos siguen sonando.</li>
+<li>Una llamada grabada ahora se graba hasta el final. Hasta ahora la grabación se detenía al reanudar una llamada en espera, aunque la pantalla de llamada seguía mostrándola.</li>
+<li>El diagnóstico que puedes enviar desde Ajustes, Acerca de ahora distingue una llamada que rechazaste o colgaste en Lina de una que terminó el otro lado, y anota cada puesta en espera.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.8</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.9</h3>
 <ul>
-<li>Ajoutez un favori depuis n’importe où : clic droit sur un contact de votre Mac, une entrée de l’annuaire de l’équipe, un appel de l’historique, une conversation ou un poste, puis « Ajouter aux favoris ».</li>
-<li>En fenêtre compacte, le bouton d’appel ne glisse plus sous la barre d’icônes quand « Ne pas déranger » ou « Hors horaires » est affiché, et ce bandeau n’est plus coupé.</li>
+<li>Refuser un appel le refuse désormais pour toute votre ligne : un téléphone de bureau ou une autre application qui sonne sur le même compte s’arrête aussi, quand le serveur de votre opérateur le permet. « Ne pas déranger » ne coupe toujours que ce Mac, vos autres téléphones continuent de sonner.</li>
+<li>Un appel enregistré l’est maintenant jusqu’au bout. Jusqu’ici, l’enregistrement s’arrêtait à la reprise d’un appel mis en attente, alors que l’écran d’appel l’affichait encore.</li>
+<li>Le diagnostic que vous pouvez envoyer depuis Réglages, À propos distingue un appel refusé ou raccroché dans Lina d’un appel terminé par l’autre côté, et note chaque mise en attente.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.8</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.9</h3>
 <ul>
-<li>Aggiungi un preferito da qualsiasi punto: clic destro su un contatto del Mac, una voce della rubrica del team, una chiamata della cronologia, una conversazione o un interno, poi «Aggiungi ai preferiti».</li>
-<li>Nella finestra compatta il pulsante di chiamata non finisce più sotto la barra delle icone quando è mostrato «Non disturbare» o «Fuori orario», e l’avviso non viene più tagliato.</li>
+<li>Rifiutare una chiamata ora la rifiuta per tutta la tua linea: un telefono da scrivania o un’altra app che squilla con lo stesso account smette di squillare, quando il server del tuo operatore lo consente. «Non disturbare» continua a silenziare solo questo Mac, gli altri telefoni continuano a squillare.</li>
+<li>Una chiamata registrata ora viene registrata fino alla fine. Finora la registrazione si interrompeva alla ripresa di una chiamata messa in attesa, anche se la schermata di chiamata continuava a mostrarla.</li>
+<li>La diagnostica che puoi inviare da Impostazioni, Informazioni ora distingue una chiamata rifiutata o chiusa in Lina da una terminata dall’altra parte, e annota ogni messa in attesa.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.8</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.9</h3>
 <ul>
-<li>Voeg overal een favoriet toe: klik met de rechtermuisknop op een contact van je Mac, een vermelding in de teamgids, een gesprek in de geschiedenis, een conversatie of een toestel, en kies ‘Zet in favorieten’.</li>
-<li>In het compacte venster schuift de belknop niet meer onder de symbolenbalk wanneer ‘Niet storen’ of ‘Buiten werktijd’ wordt getoond, en die melding wordt niet meer afgekapt.</li>
+<li>Een gesprek weigeren weigert het nu voor je hele lijn: een bureautelefoon of een andere app die op hetzelfde account overgaat, stopt ook, als de server van je provider dat toelaat. ‘Niet storen’ dempt nog steeds alleen deze Mac, je andere telefoons blijven overgaan.</li>
+<li>Een opgenomen gesprek wordt nu tot het einde opgenomen. Tot nu toe stopte de opname zodra een gesprek uit de wacht werd gehaald, terwijl het gespreksscherm de opname nog toonde.</li>
+<li>De diagnose die je via Instellingen, Over kunt versturen onderscheidt nu een gesprek dat je in Lina hebt geweigerd of beëindigd van een gesprek dat de andere kant heeft beëindigd, en noteert elke keer dat een gesprek in de wacht gaat.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.8</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.9</h3>
 <ul>
-<li>Adicione um favorito de qualquer lugar: clique com o botão direito em um contato do Mac, uma entrada do diretório da equipe, uma ligação do histórico, uma conversa ou um ramal, e escolha “Adicionar aos favoritos”.</li>
-<li>Na janela compacta, o botão de ligar não fica mais sob a barra de ícones quando “Não Perturbe” ou “Fora do horário” aparece, e esse aviso não é mais cortado.</li>
+<li>Recusar uma chamada agora a recusa para toda a sua linha: um telefone de mesa ou outro app que toque na mesma conta também para de tocar, quando o servidor da sua operadora permite. “Não Perturbe” continua silenciando só este Mac, e seus outros telefones continuam tocando.</li>
+<li>Uma chamada gravada agora é gravada até o fim. Até aqui a gravação parava quando uma chamada em espera era retomada, embora a tela de chamada continuasse mostrando a gravação.</li>
+<li>O diagnóstico que você pode enviar em Ajustes, Sobre agora diferencia uma chamada que você recusou ou encerrou na Lina de uma encerrada pelo outro lado, e anota cada vez que a chamada fica em espera.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.8</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.9</h3>
 <ul>
-<li>Добавляйте в избранное откуда угодно: щёлкните правой кнопкой по контакту Mac, записи справочника команды, вызову в истории, переписке или внутреннему номеру и выберите «Добавить в избранное».</li>
-<li>В компактном окне кнопка вызова больше не уходит под панель значков, когда показано «Не беспокоить» или «Нерабочее время», и эта надпись больше не обрезается.</li>
+<li>Отклонённый звонок теперь отклоняется для всей вашей линии: настольный телефон или другое приложение, которые звонят с той же учётной записью, тоже замолкают, если это позволяет сервер вашего оператора. «Не беспокоить» по-прежнему отключает звонки только на этом Mac, остальные телефоны продолжают звонить.</li>
+<li>Записываемый звонок теперь записывается до конца. Раньше запись останавливалась, когда звонок снимали с удержания, хотя экран звонка продолжал её показывать.</li>
+<li>Диагностика, которую можно отправить из раздела «Настройки», «О программе», теперь отличает звонок, отклонённый или завершённый в Lina, от звонка, завершённого другой стороной, и отмечает каждое удержание.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.8’deki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.9 ile gelen yenilikler</h3>
 <ul>
-<li>Her yerden favori ekleyin: Mac’inizdeki bir kişiye, ekip rehberindeki bir kayda, geçmişteki bir aramaya, bir yazışmaya veya bir dahiliye sağ tıklayın ve “Favorilere ekle”yi seçin.</li>
-<li>Küçük pencerede “Rahatsız Etme” veya “Mesai dışı” gösterildiğinde arama düğmesi artık simge çubuğunun altına kaymıyor ve bu uyarı artık kesilmiyor.</li>
+<li>Bir aramayı reddetmek artık onu tüm hattınız için reddediyor: aynı hesapta çalan bir masa telefonu veya başka bir uygulama da, operatörünüzün sunucusu izin veriyorsa, çalmayı bırakıyor. “Rahatsız Etme” yine yalnızca bu Mac’i susturur, diğer telefonlarınız çalmaya devam eder.</li>
+<li>Kaydedilen bir arama artık sonuna kadar kaydediliyor. Şimdiye kadar, beklemeye alınan bir arama sürdürüldüğünde kayıt duruyor, arama ekranı ise kaydı göstermeye devam ediyordu.</li>
+<li>Ayarlar, Hakkında bölümünden gönderebileceğiniz tanılama artık Lina’da reddettiğiniz veya kapattığınız bir aramayı karşı tarafın sonlandırdığı aramadan ayırıyor ve her beklemeye almayı not ediyor.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.8/Lina-2.3.8.dmg" length="11789890" type="application/octet-stream" sparkle:edSignature="ufP3HyklKlA6x/fYFdZiJLxJnaj/hZZLMnderylOBbkF6aYcyAwlo+FH7CWwu0pAw0j0K6iO5z+sGi0UMe9IAg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.9/Lina-2.3.9.dmg" length="11792995" type="application/octet-stream" sparkle:edSignature="f/bArdQJOy/vi8H2OKBcTDRYVojBFkG+nTIDhYAStZbRAwe/WARPI/E/XbSxjFPNL0VEZg2FywYOVC/phSwsBg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.8/Lina54-52.delta" sparkle:deltaFrom="52" length="774362" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="O8NFv23OxsJ4bM5EJ6KzeGOQhC/M88iQ+TDWITkVs+IYJnMVsFzjvesWQpkAOhm2oyWvkdlPPu+oDBeQPgN5AQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.9/Lina55-54.delta" sparkle:deltaFrom="54" length="767102" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="IlTJtxx7eCL+neWpZFG5xVusHfvIhnUFij6ZyRNKaYplCSAjVJr4oxhVr0YRV6XKaK1PtBRRohVSkJkZ2Kb/DQ=="/>
             </sparkle:deltas>
         </item>
-        </channel>
+    </channel>
 </rss>
