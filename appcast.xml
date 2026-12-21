@@ -3,60 +3,51 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.11</title>
-            <pubDate>Mon, 21 Dec 2026 13:45:15 +0100</pubDate>
+            <title>2.3.12</title>
+            <pubDate>Mon, 21 Dec 2026 19:30:54 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>57</sparkle:version>
-            <sparkle:shortVersionString>2.3.11</sparkle:shortVersionString>
+            <sparkle:version>58</sparkle:version>
+            <sparkle:shortVersionString>2.3.12</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.11</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.12</h3>
 <ul>
-<li>An incoming call now always shows on screen. When Lina’s window was minimised in the Dock, it came back behind the app you were using; it now comes in front. And when another app is in full screen, a small panel appears at the top of the screen with the caller’s name and the Answer and Decline buttons, without taking the keyboard away from what you are doing.</li>
-<li>When you make a call and the network sends no sound while the other phone rings, Lina now plays the ringing tone of your Mac’s country: the double ring in the United Kingdom and Ireland, the North American tone in the United States and Canada, the European tone elsewhere. It used to be the French tone everywhere.</li>
+<li>Your blocked numbers are now in Contacts. They appear at the bottom of the list, after all your contacts, with how many calls each one has stopped. The minus button or a right-click unblocks a number, and the search finds them too.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.11</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.12</h3>
 <ul>
-<li>Ein eingehender Anruf wird jetzt immer auf dem Bildschirm angezeigt. War das Fenster von Lina im Dock abgelegt, erschien es hinter der App, die Sie gerade verwendeten; jetzt kommt es nach vorn. Und wenn eine andere App im Vollbildmodus läuft, erscheint oben auf dem Bildschirm ein kleines Fenster mit dem Namen des Anrufers und den Tasten „Annehmen“ und „Ablehnen“, ohne Ihrer aktuellen Arbeit die Tastatur zu nehmen.</li>
-<li>Wenn Sie anrufen und das Netz keinen Ton sendet, während das andere Telefon klingelt, spielt Lina jetzt den Freiton des Landes Ihres Mac: den europäischen Freiton in Deutschland, Österreich und der Schweiz, den Doppelton im Vereinigten Königreich und in Irland, den nordamerikanischen Ton in den USA und Kanada. Bisher war es überall der französische Ton.</li>
+<li>Ihre blockierten Nummern stehen jetzt in den Kontakten. Sie erscheinen am Ende der Liste, nach allen Ihren Kontakten, mit der Zahl der Anrufe, die jede von ihnen abgewehrt hat. Die Minus-Taste oder ein Rechtsklick hebt die Blockierung einer Nummer auf, und die Suche findet sie ebenfalls.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.11</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.12</h3>
 <ul>
-<li>Una llamada entrante ahora siempre aparece en pantalla. Cuando la ventana de Lina estaba minimizada en el Dock, volvía detrás de la app que estabas usando; ahora pasa delante. Y cuando otra app está en pantalla completa, aparece un pequeño panel en la parte superior de la pantalla con el nombre de quien llama y los botones Contestar y Rechazar, sin quitarle el teclado a lo que estás haciendo.</li>
-<li>Cuando llamas y la red no envía ningún sonido mientras suena el otro teléfono, Lina reproduce ahora el tono de llamada del país de tu Mac: el tono español en España, el doble timbre en el Reino Unido e Irlanda, el tono norteamericano en Estados Unidos y Canadá, el tono europeo en los demás países. Antes era el tono francés en todas partes.</li>
+<li>Tus números bloqueados ahora están en Contactos. Aparecen al final de la lista, después de todos tus contactos, con el número de llamadas que ha detenido cada uno. El botón menos o un clic derecho desbloquea un número, y la búsqueda también los encuentra.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.11</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.12</h3>
 <ul>
-<li>Un appel entrant s’affiche maintenant toujours à l’écran. Quand la fenêtre de Lina était réduite dans le Dock, elle ressortait derrière l’app en cours d’utilisation ; elle passe désormais devant. Et quand une autre app est en plein écran, un petit panneau apparaît en haut de l’écran avec le nom de l’appelant et les boutons Répondre et Refuser, sans prendre le clavier à ce que vous faites.</li>
-<li>Quand vous appelez et que le réseau n’envoie aucun son pendant que l’autre téléphone sonne, Lina joue maintenant la tonalité de sonnerie du pays de votre Mac : la double sonnerie au Royaume-Uni et en Irlande, la tonalité nord-américaine aux États-Unis et au Canada, la tonalité européenne ailleurs. En France, rien ne change.</li>
+<li>Vos numéros bloqués sont maintenant dans Contacts. Ils apparaissent en bas de la liste, après tous vos contacts, avec le nombre d’appels que chacun a arrêtés. Le bouton moins ou un clic droit débloque un numéro, et la recherche les trouve aussi.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.11</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.12</h3>
 <ul>
-<li>Una chiamata in arrivo ora compare sempre sullo schermo. Quando la finestra di Lina era ridotta nel Dock, tornava dietro l’app che stavi usando; ora passa davanti. E quando un’altra app è a tutto schermo, in alto compare un piccolo pannello con il nome di chi chiama e i pulsanti Rispondi e Rifiuta, senza togliere la tastiera a quello che stai facendo.</li>
-<li>Quando chiami e la rete non invia alcun suono mentre l’altro telefono squilla, Lina ora riproduce il tono di chiamata del paese del tuo Mac: il tono europeo in Italia, il doppio squillo nel Regno Unito e in Irlanda, il tono nordamericano negli Stati Uniti e in Canada. Prima era il tono francese ovunque.</li>
+<li>I numeri bloccati ora sono in Contatti. Compaiono in fondo all’elenco, dopo tutti i tuoi contatti, con il numero di chiamate che ciascuno ha fermato. Il pulsante meno o un clic destro sblocca un numero, e anche la ricerca li trova.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.11</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.12</h3>
 <ul>
-<li>Een inkomend gesprek verschijnt nu altijd op het scherm. Als het venster van Lina in het Dock was geminimaliseerd, kwam het terug achter de app die je gebruikte; nu komt het naar voren. En als een andere app in volledig scherm staat, verschijnt bovenaan het scherm een klein paneel met de naam van de beller en de knoppen Beantwoord en Weiger, zonder het toetsenbord af te pakken van wat je aan het doen bent.</li>
-<li>Als je belt en het netwerk geen geluid stuurt terwijl de andere telefoon overgaat, speelt Lina nu de wektoon van het land van je Mac: de Europese toon in Nederland en België, de dubbele toon in het Verenigd Koninkrijk en Ierland, de Noord-Amerikaanse toon in de Verenigde Staten en Canada. Voorheen was het overal de Franse toon.</li>
+<li>Je geblokkeerde nummers staan nu in Contacten. Ze verschijnen onderaan de lijst, na al je contacten, met het aantal gesprekken dat elk nummer heeft tegengehouden. De minknop of een klik met de rechtermuisknop deblokkeert een nummer, en de zoekfunctie vindt ze ook.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.11</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.12</h3>
 <ul>
-<li>Uma chamada recebida agora sempre aparece na tela. Quando a janela da Lina estava minimizada no Dock, ela voltava atrás do app que você estava usando; agora ela vem para a frente. E quando outro app está em tela cheia, um pequeno painel aparece no alto da tela com o nome de quem liga e os botões Atender e Recusar, sem tirar o teclado do que você está fazendo.</li>
-<li>Quando você liga e a rede não envia nenhum som enquanto o outro telefone toca, a Lina agora reproduz o tom de chamada do país do seu Mac: o tom europeu no Brasil e em Portugal, o toque duplo no Reino Unido e na Irlanda, o tom norte-americano nos Estados Unidos e no Canadá. Antes era o tom francês em todo lugar.</li>
+<li>Seus números bloqueados agora estão em Contatos. Eles aparecem no fim da lista, depois de todos os seus contatos, com quantas chamadas cada um barrou. O botão de menos ou um clique com o botão direito desbloqueia um número, e a busca também os encontra.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.11</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.12</h3>
 <ul>
-<li>Входящий вызов теперь всегда появляется на экране. Если окно Lina было свёрнуто в Dock, оно открывалось позади программы, с которой вы работали; теперь оно выходит вперёд. А когда другая программа открыта на весь экран, вверху экрана появляется небольшая панель с именем звонящего и кнопками «Ответить» и «Отклонить», не отбирая клавиатуру у того, чем вы заняты.</li>
-<li>Когда вы звоните и сеть не передаёт звук, пока телефон собеседника звонит, Lina теперь воспроизводит гудок страны вашего Mac: европейский гудок в России, двойной гудок в Великобритании и Ирландии, североамериканский в США и Канаде. Раньше везде звучал французский гудок.</li>
+<li>Заблокированные номера теперь видны в «Контактах». Они показаны внизу списка, после всех ваших контактов, вместе с числом вызовов, которые остановил каждый из них. Кнопка «минус» или правый щелчок снимает блокировку, а поиск находит и их.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.11’deki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.12’deki yenilikler</h3>
 <ul>
-<li>Gelen arama artık her zaman ekranda görünür. Lina’nın penceresi Dock’a küçültülmüşken, kullandığınız uygulamanın arkasında açılıyordu; artık öne geliyor. Başka bir uygulama tam ekrandayken de ekranın üst kısmında arayanın adını ve Yanıtla ile Reddet düğmelerini gösteren küçük bir panel beliriyor; yaptığınız işten klavyeyi almıyor.</li>
-<li>Bir arama yaptığınızda ve karşı telefon çalarken ağ hiç ses göndermediğinde, Lina artık Mac’inizin ülkesinin çalma tonunu çalıyor: Türkiye’de Avrupa tonu, Birleşik Krallık ve İrlanda’da çift zil, Amerika Birleşik Devletleri ve Kanada’da Kuzey Amerika tonu. Önceden her yerde Fransız tonuydu.</li>
+<li>Engellediğiniz numaralar artık Kişiler’de. Listenin en altında, tüm kişilerinizden sonra, her birinin kaç aramayı durdurduğuyla birlikte görünürler. Eksi düğmesi ya da sağ tıklama bir numaranın engelini kaldırır; arama da onları bulur.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.11/Lina-2.3.11.dmg" length="11867535" type="application/octet-stream" sparkle:edSignature="PQ7J4T6M6n4ChVPCj7TozwAcS7VQi8jQO7/d0F5DMZrj0FvhJV7WPasG8HOXgsI2/tBfdI87coTID9FDfIDQAQ=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.12/Lina-2.3.12.dmg" length="11883983" type="application/octet-stream" sparkle:edSignature="G93a4yJcoV8hz+mVezsFCPcOEmjMbQMjWtdXDI8knS1I41pdCnvZH5kBjjXzkuMyNiXStBiCyw8dLmVba0MWDA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.11/Lina57-56.delta" sparkle:deltaFrom="56" length="849174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qQJCIV/LuIbxm4a+vL/x7OJRypBwIOWZhzfnNDLJbo4ctF4FoeoPhaljJwbfXT1iFIkBkBZCL5xXsSPh6rPhAQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.12/Lina58-57.delta" sparkle:deltaFrom="57" length="703010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nRbwMaXzkMTUtgUHsb+x5JwGTHYHnr81YifRxm6XXoQnNmFchTE4PTX2GPcv+xjIDwNzUY6rAd7PEfk5PWCCAA=="/>
             </sparkle:deltas>
         </item>
     </channel>
