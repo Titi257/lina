@@ -3,69 +3,60 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.10</title>
-            <pubDate>Mon, 21 Dec 2026 10:39:49 +0100</pubDate>
+            <title>2.3.11</title>
+            <pubDate>Mon, 21 Dec 2026 13:45:15 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>56</sparkle:version>
-            <sparkle:shortVersionString>2.3.10</sparkle:shortVersionString>
+            <sparkle:version>57</sparkle:version>
+            <sparkle:shortVersionString>2.3.11</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.10</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.11</h3>
 <ul>
-<li>A new setting for a line you share with a desk phone: if another phone on the same account keeps ringing after you decline a call in Lina, open Accounts, edit the account, Advanced, and turn on “Declining a call stops it on all my phones”. Lina then answers and hangs up at once, which ends the call everywhere. The caller hears a brief pick-up and is not sent to voicemail.</li>
-<li>The call screen now shows the quality of the call as signal bars, green, orange or red, next to the codec. A click still opens the figures.</li>
-<li>“Send diagnostics” now tells you first when a newer Lina is out, so you do not report a problem that is already fixed.</li>
+<li>An incoming call now always shows on screen. When Lina’s window was minimised in the Dock, it came back behind the app you were using; it now comes in front. And when another app is in full screen, a small panel appears at the top of the screen with the caller’s name and the Answer and Decline buttons, without taking the keyboard away from what you are doing.</li>
+<li>When you make a call and the network sends no sound while the other phone rings, Lina now plays the ringing tone of your Mac’s country: the double ring in the United Kingdom and Ireland, the North American tone in the United States and Canada, the European tone elsewhere. It used to be the French tone everywhere.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.10</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.11</h3>
 <ul>
-<li>Eine neue Einstellung für eine Leitung, die Sie mit einem Tischtelefon teilen: Wenn ein anderes Telefon desselben Kontos nach dem Ablehnen in Lina weiterklingelt, öffnen Sie Accounts, bearbeiten Sie den Account, Erweitert, und aktivieren Sie „Abgelehnte Anrufe auf allen meinen Telefonen beenden“. Lina nimmt den Anruf dann an und legt sofort wieder auf, wodurch er überall endet. Der Anrufer hört ein kurzes Abheben und wird nicht an die Mailbox weitergeleitet.</li>
-<li>Der Anrufbildschirm zeigt die Qualität des Anrufs jetzt als Balken in Grün, Orange oder Rot neben dem Codec. Ein Klick öffnet weiterhin die Werte.</li>
-<li>„Diagnose senden“ weist Sie jetzt zuerst darauf hin, wenn eine neuere Version von Lina verfügbar ist, damit Sie kein bereits behobenes Problem melden.</li>
+<li>Ein eingehender Anruf wird jetzt immer auf dem Bildschirm angezeigt. War das Fenster von Lina im Dock abgelegt, erschien es hinter der App, die Sie gerade verwendeten; jetzt kommt es nach vorn. Und wenn eine andere App im Vollbildmodus läuft, erscheint oben auf dem Bildschirm ein kleines Fenster mit dem Namen des Anrufers und den Tasten „Annehmen“ und „Ablehnen“, ohne Ihrer aktuellen Arbeit die Tastatur zu nehmen.</li>
+<li>Wenn Sie anrufen und das Netz keinen Ton sendet, während das andere Telefon klingelt, spielt Lina jetzt den Freiton des Landes Ihres Mac: den europäischen Freiton in Deutschland, Österreich und der Schweiz, den Doppelton im Vereinigten Königreich und in Irland, den nordamerikanischen Ton in den USA und Kanada. Bisher war es überall der französische Ton.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.10</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.11</h3>
 <ul>
-<li>Un nuevo ajuste para una línea que compartes con un teléfono de escritorio: si otro teléfono de la misma cuenta sigue sonando después de rechazar una llamada en Lina, abre Cuentas, edita la cuenta, Avanzado, y activa «Rechazar una llamada la detiene en todos mis teléfonos». Lina descuelga y cuelga de inmediato, lo que termina la llamada en todas partes. Quien llama oye un breve descuelgue y no pasa al buzón de voz.</li>
-<li>La pantalla de llamada muestra ahora la calidad de la llamada con barras verdes, naranjas o rojas, junto al códec. Un clic sigue abriendo las cifras.</li>
-<li>«Enviar el diagnóstico» te avisa primero cuando hay una versión más reciente de Lina, para no comunicar un problema ya corregido.</li>
+<li>Una llamada entrante ahora siempre aparece en pantalla. Cuando la ventana de Lina estaba minimizada en el Dock, volvía detrás de la app que estabas usando; ahora pasa delante. Y cuando otra app está en pantalla completa, aparece un pequeño panel en la parte superior de la pantalla con el nombre de quien llama y los botones Contestar y Rechazar, sin quitarle el teclado a lo que estás haciendo.</li>
+<li>Cuando llamas y la red no envía ningún sonido mientras suena el otro teléfono, Lina reproduce ahora el tono de llamada del país de tu Mac: el tono español en España, el doble timbre en el Reino Unido e Irlanda, el tono norteamericano en Estados Unidos y Canadá, el tono europeo en los demás países. Antes era el tono francés en todas partes.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.10</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.11</h3>
 <ul>
-<li>Un nouveau réglage pour une ligne partagée avec un téléphone de bureau : si un autre téléphone du même compte continue de sonner après un refus dans Lina, ouvrez Comptes, modifiez le compte, Avancé, et activez « Refuser un appel l’arrête sur tous mes téléphones ». Lina décroche alors puis raccroche aussitôt, ce qui termine l’appel partout. L’appelant entend un bref décroché et n’est pas renvoyé vers la messagerie.</li>
-<li>L’écran d’appel affiche maintenant la qualité de l’appel sous forme de barres, vertes, orange ou rouges, à côté du codec. Un clic ouvre toujours les chiffres.</li>
-<li>« Envoyer le diagnostic » vous prévient d’abord quand une version plus récente de Lina est sortie, pour ne pas signaler un problème déjà corrigé.</li>
+<li>Un appel entrant s’affiche maintenant toujours à l’écran. Quand la fenêtre de Lina était réduite dans le Dock, elle ressortait derrière l’app en cours d’utilisation ; elle passe désormais devant. Et quand une autre app est en plein écran, un petit panneau apparaît en haut de l’écran avec le nom de l’appelant et les boutons Répondre et Refuser, sans prendre le clavier à ce que vous faites.</li>
+<li>Quand vous appelez et que le réseau n’envoie aucun son pendant que l’autre téléphone sonne, Lina joue maintenant la tonalité de sonnerie du pays de votre Mac : la double sonnerie au Royaume-Uni et en Irlande, la tonalité nord-américaine aux États-Unis et au Canada, la tonalité européenne ailleurs. En France, rien ne change.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.10</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.11</h3>
 <ul>
-<li>Una nuova impostazione per una linea condivisa con un telefono da scrivania: se un altro telefono dello stesso account continua a squillare dopo un rifiuto in Lina, apri Account, modifica l’account, Avanzate, e attiva «Rifiutare una chiamata la ferma su tutti i miei telefoni». Lina risponde e riaggancia subito, e la chiamata termina ovunque. Chi chiama sente una breve risposta e non viene inviato alla segreteria.</li>
-<li>La schermata di chiamata mostra ora la qualità della chiamata con barre verdi, arancioni o rosse, accanto al codec. Un clic apre sempre i valori.</li>
-<li>«Invia la diagnosi» ti avvisa prima quando è disponibile una versione più recente di Lina, per non segnalare un problema già risolto.</li>
+<li>Una chiamata in arrivo ora compare sempre sullo schermo. Quando la finestra di Lina era ridotta nel Dock, tornava dietro l’app che stavi usando; ora passa davanti. E quando un’altra app è a tutto schermo, in alto compare un piccolo pannello con il nome di chi chiama e i pulsanti Rispondi e Rifiuta, senza togliere la tastiera a quello che stai facendo.</li>
+<li>Quando chiami e la rete non invia alcun suono mentre l’altro telefono squilla, Lina ora riproduce il tono di chiamata del paese del tuo Mac: il tono europeo in Italia, il doppio squillo nel Regno Unito e in Irlanda, il tono nordamericano negli Stati Uniti e in Canada. Prima era il tono francese ovunque.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.10</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.11</h3>
 <ul>
-<li>Een nieuwe instelling voor een lijn die je deelt met een bureautelefoon: als een andere telefoon op hetzelfde account blijft overgaan nadat je een gesprek in Lina weigert, open je Accounts, bewerk je het account, Geavanceerd, en zet je ‘Een oproep weigeren stopt hem op al mijn telefoons’ aan. Lina neemt dan op en hangt meteen weer op, waardoor het gesprek overal eindigt. De beller hoort kort dat er wordt opgenomen en komt niet in de voicemail terecht.</li>
-<li>Het gespreksscherm toont de kwaliteit van het gesprek nu als balkjes in groen, oranje of rood, naast de codec. Een klik opent nog steeds de cijfers.</li>
-<li>‘Verstuur diagnose’ meldt nu eerst wanneer er een nieuwere versie van Lina is, zodat je geen probleem meldt dat al is opgelost.</li>
+<li>Een inkomend gesprek verschijnt nu altijd op het scherm. Als het venster van Lina in het Dock was geminimaliseerd, kwam het terug achter de app die je gebruikte; nu komt het naar voren. En als een andere app in volledig scherm staat, verschijnt bovenaan het scherm een klein paneel met de naam van de beller en de knoppen Beantwoord en Weiger, zonder het toetsenbord af te pakken van wat je aan het doen bent.</li>
+<li>Als je belt en het netwerk geen geluid stuurt terwijl de andere telefoon overgaat, speelt Lina nu de wektoon van het land van je Mac: de Europese toon in Nederland en België, de dubbele toon in het Verenigd Koninkrijk en Ierland, de Noord-Amerikaanse toon in de Verenigde Staten en Canada. Voorheen was het overal de Franse toon.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.10</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.11</h3>
 <ul>
-<li>Um novo ajuste para uma linha compartilhada com um telefone de mesa: se outro telefone da mesma conta continuar tocando depois de você recusar uma chamada na Lina, abra Contas, edite a conta, Avançado, e ative “Recusar uma chamada a encerra em todos os meus telefones”. A Lina atende e desliga em seguida, o que encerra a chamada em todos os aparelhos. Quem liga ouve um breve atendimento e não é enviado para o correio de voz.</li>
-<li>A tela de chamada agora mostra a qualidade da chamada em barras verdes, laranja ou vermelhas, ao lado do codec. Um clique continua abrindo os números.</li>
-<li>“Enviar diagnóstico” agora avisa primeiro quando há uma versão mais recente da Lina, para você não relatar um problema já corrigido.</li>
+<li>Uma chamada recebida agora sempre aparece na tela. Quando a janela da Lina estava minimizada no Dock, ela voltava atrás do app que você estava usando; agora ela vem para a frente. E quando outro app está em tela cheia, um pequeno painel aparece no alto da tela com o nome de quem liga e os botões Atender e Recusar, sem tirar o teclado do que você está fazendo.</li>
+<li>Quando você liga e a rede não envia nenhum som enquanto o outro telefone toca, a Lina agora reproduz o tom de chamada do país do seu Mac: o tom europeu no Brasil e em Portugal, o toque duplo no Reino Unido e na Irlanda, o tom norte-americano nos Estados Unidos e no Canadá. Antes era o tom francês em todo lugar.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.10</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.11</h3>
 <ul>
-<li>Новая настройка для линии, которую вы делите с настольным телефоном: если после отклонения вызова в Lina другой телефон той же учётной записи продолжает звонить, откройте «Учётные записи», измените учётную запись, раздел «Дополнительно», и включите «Отклонённый вызов завершается на всех моих телефонах». Lina отвечает на вызов и сразу кладёт трубку, и вызов завершается везде. Звонящий слышит короткое соединение и не попадает на голосовую почту.</li>
-<li>Экран вызова теперь показывает качество связи полосками зелёного, оранжевого или красного цвета рядом с кодеком. По щелчку по-прежнему открываются цифры.</li>
-<li>«Отправить диагностику» теперь сначала сообщает, если вышла более новая версия Lina, чтобы вы не сообщали об уже исправленной проблеме.</li>
+<li>Входящий вызов теперь всегда появляется на экране. Если окно Lina было свёрнуто в Dock, оно открывалось позади программы, с которой вы работали; теперь оно выходит вперёд. А когда другая программа открыта на весь экран, вверху экрана появляется небольшая панель с именем звонящего и кнопками «Ответить» и «Отклонить», не отбирая клавиатуру у того, чем вы заняты.</li>
+<li>Когда вы звоните и сеть не передаёт звук, пока телефон собеседника звонит, Lina теперь воспроизводит гудок страны вашего Mac: европейский гудок в России, двойной гудок в Великобритании и Ирландии, североамериканский в США и Канаде. Раньше везде звучал французский гудок.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.10 ile gelen yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.11’deki yenilikler</h3>
 <ul>
-<li>Masa telefonuyla paylaştığınız bir hat için yeni bir ayar: Lina’da bir aramayı reddettikten sonra aynı hesaptaki başka bir telefon çalmaya devam ediyorsa Hesaplar’ı açın, hesabı düzenleyin, İleri Düzey bölümünde “Bir aramayı reddetmek onu tüm telefonlarımda sonlandırır” seçeneğini açın. Lina aramayı yanıtlar ve hemen kapatır, böylece arama her yerde sona erer. Arayan kişi kısa bir açılma duyar ve sesli mesaja yönlendirilmez.</li>
-<li>Arama ekranı artık aramanın kalitesini codec’in yanında yeşil, turuncu veya kırmızı çubuklarla gösteriyor. Tıklayınca yine rakamlar açılır.</li>
-<li>“Tanılamayı Gönder” artık Lina’nın daha yeni bir sürümü çıktığında önce sizi uyarıyor, böylece zaten düzeltilmiş bir sorunu bildirmezsiniz.</li>
+<li>Gelen arama artık her zaman ekranda görünür. Lina’nın penceresi Dock’a küçültülmüşken, kullandığınız uygulamanın arkasında açılıyordu; artık öne geliyor. Başka bir uygulama tam ekrandayken de ekranın üst kısmında arayanın adını ve Yanıtla ile Reddet düğmelerini gösteren küçük bir panel beliriyor; yaptığınız işten klavyeyi almıyor.</li>
+<li>Bir arama yaptığınızda ve karşı telefon çalarken ağ hiç ses göndermediğinde, Lina artık Mac’inizin ülkesinin çalma tonunu çalıyor: Türkiye’de Avrupa tonu, Birleşik Krallık ve İrlanda’da çift zil, Amerika Birleşik Devletleri ve Kanada’da Kuzey Amerika tonu. Önceden her yerde Fransız tonuydu.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.10/Lina-2.3.10.dmg" length="11829183" type="application/octet-stream" sparkle:edSignature="tZKjNV2eWc6yRBbVW3ixWG8pym13E0p+uQQcr/vMMaQyZEdO2+shCqgbkdiK6WbLPJe3sSZantIkio/ssozcAw=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.11/Lina-2.3.11.dmg" length="11867535" type="application/octet-stream" sparkle:edSignature="PQ7J4T6M6n4ChVPCj7TozwAcS7VQi8jQO7/d0F5DMZrj0FvhJV7WPasG8HOXgsI2/tBfdI87coTID9FDfIDQAQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.10/Lina56-55.delta" sparkle:deltaFrom="55" length="975510" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4qRixaMHtsdNM99d5o4PaeuFOcwDMtJtATcUQ61CETDd9kS3VwO3BZExBgZ1B7pM4ZmbhBp5KKp0WI4IVuehCA=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.11/Lina57-56.delta" sparkle:deltaFrom="56" length="849174" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="qQJCIV/LuIbxm4a+vL/x7OJRypBwIOWZhzfnNDLJbo4ctF4FoeoPhaljJwbfXT1iFIkBkBZCL5xXsSPh6rPhAQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
