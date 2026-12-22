@@ -3,69 +3,51 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.15</title>
-            <pubDate>Tue, 22 Dec 2026 12:42:27 +0100</pubDate>
+            <title>2.3.16</title>
+            <pubDate>Tue, 22 Dec 2026 14:40:31 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>61</sparkle:version>
-            <sparkle:shortVersionString>2.3.15</sparkle:shortVersionString>
+            <sparkle:version>62</sparkle:version>
+            <sparkle:shortVersionString>2.3.16</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.15</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.16</h3>
 <ul>
-<li><b>Keep the Mac awake to receive calls.</b> A sleeping Mac receives no calls. Turn on this new setting in Settings, General, and your Mac no longer goes to sleep by itself while a line is on. The display still turns off as usual. A laptop has to be plugged in.</li>
-<li><b>The display lights up when a call rings.</b> If it was off, you now see that someone is calling.</li>
-<li><b>Delete a contact with a right-click.</b> Lina asks you to confirm first.</li>
+<li><b>The compact window gets some air.</b> The green call button no longer touches the bar at the bottom, and the compact window is a little taller. If yours is already compact, click the double arrow at the bottom right twice to get the new size.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.15</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.16</h3>
 <ul>
-<li><b>Mac wach halten, um Anrufe zu empfangen.</b> Ein Mac im Ruhezustand empfängt keine Anrufe. Aktivieren Sie diese neue Einstellung unter Einstellungen, Allgemein, und Ihr Mac geht nicht mehr von selbst in den Ruhezustand, solange eine Leitung aktiv ist. Der Bildschirm schaltet sich weiterhin wie gewohnt aus. Ein Laptop muss am Netzteil hängen.</li>
-<li><b>Der Bildschirm geht an, wenn ein Anruf klingelt.</b> War er ausgeschaltet, sehen Sie jetzt, dass jemand anruft.</li>
-<li><b>Löschen Sie einen Kontakt per Rechtsklick.</b> Lina bittet Sie vorher um eine Bestätigung.</li>
+<li><b>Mehr Luft im kompakten Fenster.</b> Die grüne Anruftaste berührt die untere Leiste nicht mehr, und das kompakte Fenster ist etwas höher. Ist Ihr Fenster bereits kompakt, klicken Sie zweimal auf den Doppelpfeil unten rechts, um die neue Größe zu erhalten.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.15</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.16</h3>
 <ul>
-<li><b>Mantén el Mac activo para recibir llamadas.</b> Un Mac en reposo no recibe llamadas. Activa este nuevo ajuste en Ajustes, General, y tu Mac ya no entrará en reposo por sí solo mientras haya una línea activa. La pantalla se sigue apagando como siempre. Un portátil debe estar enchufado.</li>
-<li><b>La pantalla se enciende cuando suena una llamada.</b> Si estaba apagada, ahora ves que alguien te llama.</li>
-<li><b>Elimina un contacto con un clic derecho.</b> Lina te pide antes que lo confirmes.</li>
+<li><b>La ventana compacta respira.</b> El botón verde de llamada ya no toca la barra inferior, y la ventana compacta es un poco más alta. Si la tuya ya es compacta, haz clic dos veces en la doble flecha de abajo a la derecha para obtener el nuevo tamaño.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.15</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.16</h3>
 <ul>
-<li><b>Gardez le Mac éveillé pour recevoir les appels.</b> Un Mac en veille ne reçoit aucun appel. Activez ce nouveau réglage dans Préférences, Général, et votre Mac ne s’endort plus tout seul tant qu’une ligne est active. L’écran s’éteint toujours comme d’habitude. Un portable doit être branché.</li>
-<li><b>L’écran se rallume quand un appel sonne.</b> S’il était éteint, vous voyez maintenant qu’on vous appelle.</li>
-<li><b>Supprimez un contact d’un clic droit.</b> Lina demande d’abord une confirmation.</li>
+<li><b>La fenêtre compacte respire.</b> Le bouton vert d’appel ne touche plus la barre du bas, et la fenêtre compacte est un peu plus haute. Si la vôtre est déjà compacte, cliquez deux fois sur la double flèche en bas à droite pour obtenir la nouvelle taille.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.15</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.16</h3>
 <ul>
-<li><b>Tieni attivo il Mac per ricevere le chiamate.</b> Un Mac in stop non riceve chiamate. Attiva questa nuova opzione in Impostazioni, Generali, e il tuo Mac non andrà più in stop da solo finché una linea è attiva. Lo schermo si spegne come al solito. Un portatile deve essere collegato all’alimentazione.</li>
-<li><b>Lo schermo si accende quando squilla una chiamata.</b> Se era spento, ora vedi che qualcuno ti chiama.</li>
-<li><b>Elimina un contatto con un clic destro.</b> Lina ti chiede prima una conferma.</li>
+<li><b>La finestra compatta respira.</b> Il pulsante verde di chiamata non tocca più la barra in basso, e la finestra compatta è un po’ più alta. Se la tua è già compatta, fai clic due volte sulla doppia freccia in basso a destra per ottenere la nuova dimensione.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.15</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.16</h3>
 <ul>
-<li><b>Houd de Mac wakker om gesprekken te ontvangen.</b> Een Mac in de sluimerstand ontvangt geen gesprekken. Zet deze nieuwe instelling aan bij Instellingen, Algemeen, en je Mac gaat niet meer vanzelf in de sluimerstand zolang er een lijn actief is. Het scherm gaat nog steeds gewoon uit. Een laptop moet aan de stroom liggen.</li>
-<li><b>Het scherm gaat aan als er een oproep binnenkomt.</b> Was het uit, dan zie je nu dat iemand belt.</li>
-<li><b>Verwijder een contact met een rechtermuisklik.</b> Lina vraagt je eerst om een bevestiging.</li>
+<li><b>Het compacte venster krijgt lucht.</b> De groene belknop raakt de balk onderaan niet meer, en het compacte venster is iets hoger. Is je venster al compact, klik dan twee keer op de dubbele pijl rechtsonder om de nieuwe grootte te krijgen.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.15</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.16</h3>
 <ul>
-<li><b>Mantenha o Mac ativo para receber ligações.</b> Um Mac em repouso não recebe ligações. Ative este novo ajuste em Ajustes, Geral, e o seu Mac não entra mais em repouso sozinho enquanto houver uma linha ativa. A tela continua se apagando como sempre. Um notebook precisa estar na tomada.</li>
-<li><b>A tela se acende quando uma ligação toca.</b> Se estava apagada, agora você vê que alguém está ligando.</li>
-<li><b>Apague um contato com o botão direito.</b> A Lina pede uma confirmação antes.</li>
+<li><b>A janela compacta ganhou espaço.</b> O botão verde de ligar não encosta mais na barra inferior, e a janela compacta está um pouco mais alta. Se a sua já está compacta, clique duas vezes na seta dupla no canto inferior direito para obter o novo tamanho.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.15</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.16</h3>
 <ul>
-<li><b>Не давайте Mac засыпать, чтобы принимать вызовы.</b> Mac в режиме сна не принимает вызовы. Включите эту новую настройку в разделе «Настройки», «Основные», и Mac больше не будет засыпать сам, пока включена хотя бы одна линия. Экран по-прежнему гаснет как обычно. Ноутбук должен быть подключён к питанию.</li>
-<li><b>Экран загорается, когда поступает вызов.</b> Если он был выключен, теперь вы видите, что вам звонят.</li>
-<li><b>Удаляйте контакт щелчком правой кнопки.</b> Lina сначала попросит подтверждение.</li>
+<li><b>В компактном окне стало просторнее.</b> Зелёная кнопка вызова больше не касается нижней панели, а компактное окно стало немного выше. Если ваше окно уже компактное, дважды нажмите двойную стрелку справа внизу, чтобы получить новый размер.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.15 yenilikleri</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.16’daki yenilikler</h3>
 <ul>
-<li><b>Aramaları almak için Mac’i uyanık tutun.</b> Uyku durumundaki bir Mac arama almaz. Ayarlar, Genel bölümünde bu yeni ayarı açın; bir hat etkin olduğu sürece Mac’iniz kendiliğinden uykuya geçmez. Ekran yine her zamanki gibi kapanır. Dizüstü bilgisayarın prize takılı olması gerekir.</li>
-<li><b>Arama çaldığında ekran açılır.</b> Ekran kapalıysa artık birinin aradığını görürsünüz.</li>
-<li><b>Bir kişiyi sağ tıklayarak silin.</b> Lina önce onayınızı ister.</li>
+<li><b>Kompakt pencere ferahladı.</b> Yeşil arama düğmesi artık alttaki çubuğa değmiyor ve kompakt pencere biraz daha yüksek. Pencereniz zaten kompaktsa yeni boyut için sağ alttaki çift oka iki kez tıklayın.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.15/Lina-2.3.15.dmg" length="11942869" type="application/octet-stream" sparkle:edSignature="d7QOpEJldOZg7HfSVnCyKoFZF6SZsHeq2qtEYH5Nm5iFZVJyqeBBsNdleIQDa03k4oAjOsuZIBsQyWyyZZ/vDA=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.16/Lina-2.3.16.dmg" length="11942945" type="application/octet-stream" sparkle:edSignature="47KB0wPP4kiexgXj0I/jYIGphFtE7tUuSS/hcWgxDOE6MaUIESbFwl+0cAJ1Np5w6fSgGccsDuyWt33e/iudDQ=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.15/Lina61-60.delta" sparkle:deltaFrom="60" length="878670" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="QjdpWg67Xpuon2/LBz0e/98lYAdZZ49ggT4V/qD6yhl5pJf92ZeBFzuBnQjhEMzFsbQ79DcOnUn2F5G1UtwQDw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.16/Lina62-61.delta" sparkle:deltaFrom="61" length="208250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dt3wwqWUa1RQfu3XzNYxUzjHUqa7sFkIyXAxcSh4et0vEK2FHoWl1gvdlLNoFpTKBEBEdDvCjV19sE1PremtDA=="/>
             </sparkle:deltas>
         </item>
     </channel>
