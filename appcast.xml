@@ -3,51 +3,60 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.13</title>
-            <pubDate>Tue, 22 Dec 2026 06:14:46 +0100</pubDate>
+            <title>2.3.14</title>
+            <pubDate>Tue, 22 Dec 2026 10:31:21 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>59</sparkle:version>
-            <sparkle:shortVersionString>2.3.13</sparkle:shortVersionString>
+            <sparkle:version>60</sparkle:version>
+            <sparkle:shortVersionString>2.3.14</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.13</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.14</h3>
 <ul>
-<li>Block a contact with a right-click. In Contacts, right-click anyone and choose “Block this contact”: all of their numbers are declined without ringing and join your blocked numbers at the bottom of the list. The same menu unblocks them. It works for Lina contacts, your Mac’s contacts and the team directory.</li>
+<li>Import contacts whose numbers lost their first 0. Excel and some phone systems drop it from their CSV files, and the numbers could not be called. Lina now puts it back and shows you the result before importing. Contacts you had already imported without it are corrected when you import the same file again.</li>
+<li>Several numbers in the same cell are now all imported, and contacts without a readable number are listed by name.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.13</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.14</h3>
 <ul>
-<li>Blockieren Sie einen Kontakt per Rechtsklick. Klicken Sie in den Kontakten mit der rechten Maustaste auf eine Person und wählen Sie „Diesen Kontakt blockieren“: Alle ihre Nummern werden ohne Klingeln abgelehnt und stehen am Ende der Liste bei Ihren blockierten Nummern. Dasselbe Menü hebt die Blockierung wieder auf. Das gilt für Lina-Kontakte, die Kontakte Ihres Mac und das Teamverzeichnis.</li>
+<li>Importieren Sie Kontakte, deren Nummern die führende 0 verloren haben. Excel und manche Telefonanlagen entfernen sie aus ihren CSV-Dateien, und diese Nummern ließen sich nicht anrufen. Lina ergänzt sie und zeigt Ihnen das Ergebnis vor dem Import. Bereits ohne die 0 importierte Kontakte werden korrigiert, wenn Sie dieselbe Datei erneut importieren.</li>
+<li>Mehrere Nummern in einer Zelle werden jetzt alle importiert, und Kontakte ohne lesbare Nummer werden namentlich aufgeführt.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.13</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.14</h3>
 <ul>
-<li>Bloquea un contacto con un clic derecho. En Contactos, haz clic derecho en una persona y elige «Bloquear este contacto»: todos sus números se rechazan sin sonar y pasan a tus números bloqueados, al final de la lista. El mismo menú los desbloquea. Funciona con los contactos de Lina, los del Mac y el directorio del equipo.</li>
+<li>Importa contactos cuyos números perdieron su primer 0. Excel y algunas centralitas lo quitan de sus archivos CSV, y no se podía llamar a esos números. Lina lo restituye y te muestra el resultado antes de importar. Los contactos que ya habías importado sin él se corrigen al importar de nuevo el mismo archivo.</li>
+<li>Si una celda contiene varios números, ahora se importan todos, y los contactos sin número legible se indican por su nombre.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.13</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.14</h3>
 <ul>
-<li>Bloquez un contact d’un clic droit. Dans Contacts, faites un clic droit sur une personne et choisissez « Bloquer ce contact » : tous ses numéros sont refusés sans sonner et rejoignent vos numéros bloqués en bas de la liste. Le même menu les débloque. Cela marche pour les contacts de Lina, ceux du Mac et l’annuaire de l’équipe.</li>
+<li>Importez des contacts dont les numéros ont perdu leur premier 0. Excel et certains standards téléphoniques le retirent de leurs fichiers CSV, et ces numéros étaient impossibles à appeler. Lina le remet et vous montre le résultat avant l’import. Les contacts déjà importés sans lui sont corrigés quand vous importez de nouveau le même fichier.</li>
+<li>Plusieurs numéros dans une même case sont maintenant tous importés, et les contacts sans numéro lisible sont cités par leur nom.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.13</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.14</h3>
 <ul>
-<li>Blocca un contatto con un clic destro. In Contatti, fai clic destro su una persona e scegli «Blocca questo contatto»: tutti i suoi numeri vengono rifiutati senza squillare e si aggiungono ai numeri bloccati in fondo all’elenco. Lo stesso menu li sblocca. Funziona con i contatti di Lina, quelli del Mac e la rubrica del team.</li>
+<li>Importa contatti i cui numeri hanno perso lo 0 iniziale. Excel e alcuni centralini lo tolgono dai file CSV, e quei numeri non si potevano chiamare. Lina lo ripristina e ti mostra il risultato prima dell’importazione. I contatti già importati senza lo 0 vengono corretti quando importi di nuovo lo stesso file.</li>
+<li>Se una cella contiene più numeri, ora vengono importati tutti, e i contatti senza un numero leggibile sono indicati per nome.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.13</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.14</h3>
 <ul>
-<li>Blokkeer een contact met een rechtermuisklik. Klik in Contacten met de rechtermuisknop op iemand en kies ‘Dit contact blokkeren’: alle nummers van die persoon worden geweigerd zonder over te gaan en komen onderaan de lijst bij je geblokkeerde nummers. Met hetzelfde menu hef je de blokkering op. Het werkt voor contacten van Lina, die van je Mac en de teamlijst.</li>
+<li>Importeer contacten waarvan de nummers hun eerste 0 kwijt zijn. Excel en sommige telefooncentrales laten die weg uit hun CSV-bestanden, en die nummers waren niet te bellen. Lina zet de 0 terug en toont je het resultaat vóór het importeren. Contacten die je al zonder de 0 had geïmporteerd, worden gecorrigeerd als je hetzelfde bestand opnieuw importeert.</li>
+<li>Staan er meerdere nummers in één cel, dan worden ze nu allemaal geïmporteerd, en contacten zonder leesbaar nummer worden bij naam genoemd.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.13</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.14</h3>
 <ul>
-<li>Bloqueie um contato com o botão direito. Em Contatos, clique com o botão direito em uma pessoa e escolha “Bloquear este contato”: todos os números dela são recusados sem tocar e vão para os números bloqueados, no fim da lista. O mesmo menu os desbloqueia. Funciona com os contatos da Lina, os do Mac e a lista da equipe.</li>
+<li>Importe contatos cujos números perderam o primeiro 0. O Excel e alguns sistemas telefônicos o removem dos arquivos CSV, e não era possível ligar para esses números. A Lina recoloca o 0 e mostra o resultado antes de importar. Os contatos já importados sem ele são corrigidos quando você importa o mesmo arquivo de novo.</li>
+<li>Se uma célula contém vários números, agora todos são importados, e os contatos sem número legível são listados pelo nome.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.13</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.14</h3>
 <ul>
-<li>Блокируйте контакт правым щелчком. В «Контактах» щёлкните человека правой кнопкой и выберите «Заблокировать этот контакт»: вызовы со всех его номеров отклоняются без звонка, а сами номера попадают в список заблокированных внизу. То же меню снимает блокировку. Это работает для контактов Lina, контактов Mac и справочника команды.</li>
+<li>Импортируйте контакты, номера которых потеряли первый 0. Excel и некоторые АТС убирают его из файлов CSV, и на такие номера нельзя было позвонить. Lina возвращает 0 и показывает результат до импорта. Контакты, уже импортированные без него, исправляются при повторном импорте того же файла.</li>
+<li>Если в одной ячейке несколько номеров, теперь импортируются все, а контакты без читаемого номера перечисляются по именам.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.13’deki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.14’teki yenilikler</h3>
 <ul>
-<li>Bir kişiyi sağ tıklayarak engelleyin. Kişiler’de birine sağ tıklayıp “Bu kişiyi engelle” seçeneğini seçin: tüm numaraları çalmadan reddedilir ve listenin altındaki engellenen numaralarınıza eklenir. Aynı menü engeli kaldırır. Lina kişilerinde, Mac’inizin kişilerinde ve ekip rehberinde çalışır.</li>
+<li>Numaraları baştaki 0’ı kaybetmiş kişileri içe aktarın. Excel ve bazı santraller bu 0’ı CSV dosyalarından siler ve bu numaralar aranamıyordu. Lina 0’ı geri koyar ve içe aktarmadan önce sonucu gösterir. Daha önce 0 olmadan içe aktardığınız kişiler, aynı dosyayı yeniden içe aktardığınızda düzeltilir.</li>
+<li>Aynı hücredeki birden fazla numaranın artık hepsi içe aktarılır ve okunabilir numarası olmayan kişiler adlarıyla listelenir.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.13/Lina-2.3.13.dmg" length="11893887" type="application/octet-stream" sparkle:edSignature="qi+cmfjFHdZzpILpgYpViZsbPvE0RRok1z4qBWHD5xEVu6Wq9dl+Jv7MT4BzZtFqy7d7GD7xc6lRFiFUb5P3Cg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.14/Lina-2.3.14.dmg" length="11919690" type="application/octet-stream" sparkle:edSignature="lC7KnfAFuM30dUFFHeR4TtGnK4HQ6hV7Zgy6bi+9wTtU+HLJClHhLh20gjhAvySzARslwxghD7hlJyFK/5eDAw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.13/Lina59-58.delta" sparkle:deltaFrom="58" length="730094" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hXlK2OaZTK//q14zZ0d+ftM7lzcEr1pVuwOUWU4XwofbJIWXK9vHWwx2+RgChs+u7+0QChhYBLveHCGmToBJAg=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.14/Lina60-59.delta" sparkle:deltaFrom="59" length="840082" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="FnOYKLD0Ann5+lAYtDs4SAmC44b5n00jHzne4pWhgLuznii41joiTeeLYBISz1F7snqxP5OgncXzbs5UQsV8Bw=="/>
             </sparkle:deltas>
         </item>
     </channel>
