@@ -3,51 +3,51 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.12</title>
-            <pubDate>Mon, 21 Dec 2026 19:30:54 +0100</pubDate>
+            <title>2.3.13</title>
+            <pubDate>Tue, 22 Dec 2026 06:14:46 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>58</sparkle:version>
-            <sparkle:shortVersionString>2.3.12</sparkle:shortVersionString>
+            <sparkle:version>59</sparkle:version>
+            <sparkle:shortVersionString>2.3.13</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.12</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.13</h3>
 <ul>
-<li>Your blocked numbers are now in Contacts. They appear at the bottom of the list, after all your contacts, with how many calls each one has stopped. The minus button or a right-click unblocks a number, and the search finds them too.</li>
+<li>Block a contact with a right-click. In Contacts, right-click anyone and choose “Block this contact”: all of their numbers are declined without ringing and join your blocked numbers at the bottom of the list. The same menu unblocks them. It works for Lina contacts, your Mac’s contacts and the team directory.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.12</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.13</h3>
 <ul>
-<li>Ihre blockierten Nummern stehen jetzt in den Kontakten. Sie erscheinen am Ende der Liste, nach allen Ihren Kontakten, mit der Zahl der Anrufe, die jede von ihnen abgewehrt hat. Die Minus-Taste oder ein Rechtsklick hebt die Blockierung einer Nummer auf, und die Suche findet sie ebenfalls.</li>
+<li>Blockieren Sie einen Kontakt per Rechtsklick. Klicken Sie in den Kontakten mit der rechten Maustaste auf eine Person und wählen Sie „Diesen Kontakt blockieren“: Alle ihre Nummern werden ohne Klingeln abgelehnt und stehen am Ende der Liste bei Ihren blockierten Nummern. Dasselbe Menü hebt die Blockierung wieder auf. Das gilt für Lina-Kontakte, die Kontakte Ihres Mac und das Teamverzeichnis.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.12</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.13</h3>
 <ul>
-<li>Tus números bloqueados ahora están en Contactos. Aparecen al final de la lista, después de todos tus contactos, con el número de llamadas que ha detenido cada uno. El botón menos o un clic derecho desbloquea un número, y la búsqueda también los encuentra.</li>
+<li>Bloquea un contacto con un clic derecho. En Contactos, haz clic derecho en una persona y elige «Bloquear este contacto»: todos sus números se rechazan sin sonar y pasan a tus números bloqueados, al final de la lista. El mismo menú los desbloquea. Funciona con los contactos de Lina, los del Mac y el directorio del equipo.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.12</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.13</h3>
 <ul>
-<li>Vos numéros bloqués sont maintenant dans Contacts. Ils apparaissent en bas de la liste, après tous vos contacts, avec le nombre d’appels que chacun a arrêtés. Le bouton moins ou un clic droit débloque un numéro, et la recherche les trouve aussi.</li>
+<li>Bloquez un contact d’un clic droit. Dans Contacts, faites un clic droit sur une personne et choisissez « Bloquer ce contact » : tous ses numéros sont refusés sans sonner et rejoignent vos numéros bloqués en bas de la liste. Le même menu les débloque. Cela marche pour les contacts de Lina, ceux du Mac et l’annuaire de l’équipe.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.12</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.13</h3>
 <ul>
-<li>I numeri bloccati ora sono in Contatti. Compaiono in fondo all’elenco, dopo tutti i tuoi contatti, con il numero di chiamate che ciascuno ha fermato. Il pulsante meno o un clic destro sblocca un numero, e anche la ricerca li trova.</li>
+<li>Blocca un contatto con un clic destro. In Contatti, fai clic destro su una persona e scegli «Blocca questo contatto»: tutti i suoi numeri vengono rifiutati senza squillare e si aggiungono ai numeri bloccati in fondo all’elenco. Lo stesso menu li sblocca. Funziona con i contatti di Lina, quelli del Mac e la rubrica del team.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.12</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.13</h3>
 <ul>
-<li>Je geblokkeerde nummers staan nu in Contacten. Ze verschijnen onderaan de lijst, na al je contacten, met het aantal gesprekken dat elk nummer heeft tegengehouden. De minknop of een klik met de rechtermuisknop deblokkeert een nummer, en de zoekfunctie vindt ze ook.</li>
+<li>Blokkeer een contact met een rechtermuisklik. Klik in Contacten met de rechtermuisknop op iemand en kies ‘Dit contact blokkeren’: alle nummers van die persoon worden geweigerd zonder over te gaan en komen onderaan de lijst bij je geblokkeerde nummers. Met hetzelfde menu hef je de blokkering op. Het werkt voor contacten van Lina, die van je Mac en de teamlijst.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.12</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.13</h3>
 <ul>
-<li>Seus números bloqueados agora estão em Contatos. Eles aparecem no fim da lista, depois de todos os seus contatos, com quantas chamadas cada um barrou. O botão de menos ou um clique com o botão direito desbloqueia um número, e a busca também os encontra.</li>
+<li>Bloqueie um contato com o botão direito. Em Contatos, clique com o botão direito em uma pessoa e escolha “Bloquear este contato”: todos os números dela são recusados sem tocar e vão para os números bloqueados, no fim da lista. O mesmo menu os desbloqueia. Funciona com os contatos da Lina, os do Mac e a lista da equipe.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.12</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.13</h3>
 <ul>
-<li>Заблокированные номера теперь видны в «Контактах». Они показаны внизу списка, после всех ваших контактов, вместе с числом вызовов, которые остановил каждый из них. Кнопка «минус» или правый щелчок снимает блокировку, а поиск находит и их.</li>
+<li>Блокируйте контакт правым щелчком. В «Контактах» щёлкните человека правой кнопкой и выберите «Заблокировать этот контакт»: вызовы со всех его номеров отклоняются без звонка, а сами номера попадают в список заблокированных внизу. То же меню снимает блокировку. Это работает для контактов Lina, контактов Mac и справочника команды.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.12’deki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.13’deki yenilikler</h3>
 <ul>
-<li>Engellediğiniz numaralar artık Kişiler’de. Listenin en altında, tüm kişilerinizden sonra, her birinin kaç aramayı durdurduğuyla birlikte görünürler. Eksi düğmesi ya da sağ tıklama bir numaranın engelini kaldırır; arama da onları bulur.</li>
+<li>Bir kişiyi sağ tıklayarak engelleyin. Kişiler’de birine sağ tıklayıp “Bu kişiyi engelle” seçeneğini seçin: tüm numaraları çalmadan reddedilir ve listenin altındaki engellenen numaralarınıza eklenir. Aynı menü engeli kaldırır. Lina kişilerinde, Mac’inizin kişilerinde ve ekip rehberinde çalışır.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.12/Lina-2.3.12.dmg" length="11883983" type="application/octet-stream" sparkle:edSignature="G93a4yJcoV8hz+mVezsFCPcOEmjMbQMjWtdXDI8knS1I41pdCnvZH5kBjjXzkuMyNiXStBiCyw8dLmVba0MWDA=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.13/Lina-2.3.13.dmg" length="11893887" type="application/octet-stream" sparkle:edSignature="qi+cmfjFHdZzpILpgYpViZsbPvE0RRok1z4qBWHD5xEVu6Wq9dl+Jv7MT4BzZtFqy7d7GD7xc6lRFiFUb5P3Cg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.12/Lina58-57.delta" sparkle:deltaFrom="57" length="703010" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="nRbwMaXzkMTUtgUHsb+x5JwGTHYHnr81YifRxm6XXoQnNmFchTE4PTX2GPcv+xjIDwNzUY6rAd7PEfk5PWCCAA=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.13/Lina59-58.delta" sparkle:deltaFrom="58" length="730094" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="hXlK2OaZTK//q14zZ0d+ftM7lzcEr1pVuwOUWU4XwofbJIWXK9vHWwx2+RgChs+u7+0QChhYBLveHCGmToBJAg=="/>
             </sparkle:deltas>
         </item>
     </channel>
