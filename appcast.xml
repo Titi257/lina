@@ -3,51 +3,51 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.16</title>
-            <pubDate>Tue, 22 Dec 2026 14:40:31 +0100</pubDate>
+            <title>2.3.17</title>
+            <pubDate>Wed, 23 Dec 2026 10:20:15 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>62</sparkle:version>
-            <sparkle:shortVersionString>2.3.16</sparkle:shortVersionString>
+            <sparkle:version>63</sparkle:version>
+            <sparkle:shortVersionString>2.3.17</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.16</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.3.17</h3>
 <ul>
-<li><b>The compact window gets some air.</b> The green call button no longer touches the bar at the bottom, and the compact window is a little taller. If yours is already compact, click the double arrow at the bottom right twice to get the new size.</li>
+<li><b>The lists in Contacts can be collapsed.</b> Click the title of a list to collapse it, and click it again to open it. The number of entries stays visible next to the title, and Lina remembers what you collapsed. A search still looks through every list.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.16</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.17</h3>
 <ul>
-<li><b>Mehr Luft im kompakten Fenster.</b> Die grüne Anruftaste berührt die untere Leiste nicht mehr, und das kompakte Fenster ist etwas höher. Ist Ihr Fenster bereits kompakt, klicken Sie zweimal auf den Doppelpfeil unten rechts, um die neue Größe zu erhalten.</li>
+<li><b>Die Listen in den Kontakten lassen sich einklappen.</b> Klicken Sie auf den Titel einer Liste, um sie einzuklappen, und erneut, um sie wieder auszuklappen. Die Anzahl der Einträge bleibt neben dem Titel sichtbar, und Lina merkt sich die eingeklappten Listen. Die Suche durchsucht weiterhin alle Listen.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.16</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.17</h3>
 <ul>
-<li><b>La ventana compacta respira.</b> El botón verde de llamada ya no toca la barra inferior, y la ventana compacta es un poco más alta. Si la tuya ya es compacta, haz clic dos veces en la doble flecha de abajo a la derecha para obtener el nuevo tamaño.</li>
+<li><b>Las listas de Contactos se pueden contraer.</b> Haz clic en el título de una lista para contraerla y vuelve a hacer clic para desplegarla. El número de entradas sigue visible junto al título, y Lina recuerda las listas contraídas. La búsqueda sigue recorriendo todas las listas.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.16</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.17</h3>
 <ul>
-<li><b>La fenêtre compacte respire.</b> Le bouton vert d’appel ne touche plus la barre du bas, et la fenêtre compacte est un peu plus haute. Si la vôtre est déjà compacte, cliquez deux fois sur la double flèche en bas à droite pour obtenir la nouvelle taille.</li>
+<li><b>Les listes de Contacts se replient.</b> Cliquez sur le titre d’une liste pour la replier, puis de nouveau pour la rouvrir. Le nombre de fiches reste affiché à côté du titre, et Lina retient les listes repliées. La recherche parcourt toujours toutes les listes.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.16</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.17</h3>
 <ul>
-<li><b>La finestra compatta respira.</b> Il pulsante verde di chiamata non tocca più la barra in basso, e la finestra compatta è un po’ più alta. Se la tua è già compatta, fai clic due volte sulla doppia freccia in basso a destra per ottenere la nuova dimensione.</li>
+<li><b>Gli elenchi dei Contatti si possono comprimere.</b> Fai clic sul titolo di un elenco per comprimerlo e fai di nuovo clic per espanderlo. Il numero di voci resta visibile accanto al titolo, e Lina ricorda gli elenchi compressi. La ricerca continua a esaminare tutti gli elenchi.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.16</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.17</h3>
 <ul>
-<li><b>Het compacte venster krijgt lucht.</b> De groene belknop raakt de balk onderaan niet meer, en het compacte venster is iets hoger. Is je venster al compact, klik dan twee keer op de dubbele pijl rechtsonder om de nieuwe grootte te krijgen.</li>
+<li><b>De lijsten in Contacten kunnen worden ingeklapt.</b> Klik op de titel van een lijst om die in te klappen, en klik opnieuw om die weer uit te klappen. Het aantal items blijft zichtbaar naast de titel, en Lina onthoudt welke lijsten je hebt ingeklapt. Zoeken doorzoekt nog steeds alle lijsten.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.16</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.17</h3>
 <ul>
-<li><b>A janela compacta ganhou espaço.</b> O botão verde de ligar não encosta mais na barra inferior, e a janela compacta está um pouco mais alta. Se a sua já está compacta, clique duas vezes na seta dupla no canto inferior direito para obter o novo tamanho.</li>
+<li><b>As listas de Contatos podem ser recolhidas.</b> Clique no título de uma lista para recolhê-la e clique de novo para expandi-la. O número de itens continua visível ao lado do título, e a Lina lembra as listas recolhidas. A busca continua percorrendo todas as listas.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.16</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.17</h3>
 <ul>
-<li><b>В компактном окне стало просторнее.</b> Зелёная кнопка вызова больше не касается нижней панели, а компактное окно стало немного выше. Если ваше окно уже компактное, дважды нажмите двойную стрелку справа внизу, чтобы получить новый размер.</li>
+<li><b>Списки в контактах можно сворачивать.</b> Нажмите на заголовок списка, чтобы свернуть его, и нажмите ещё раз, чтобы развернуть. Количество записей остаётся видимым рядом с заголовком, а Lina запоминает свёрнутые списки. Поиск по-прежнему охватывает все списки.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.16’daki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.17’deki yenilikler</h3>
 <ul>
-<li><b>Kompakt pencere ferahladı.</b> Yeşil arama düğmesi artık alttaki çubuğa değmiyor ve kompakt pencere biraz daha yüksek. Pencereniz zaten kompaktsa yeni boyut için sağ alttaki çift oka iki kez tıklayın.</li>
+<li><b>Kişiler’deki listeler daraltılabiliyor.</b> Bir listeyi daraltmak için başlığına tıklayın, yeniden açmak için bir kez daha tıklayın. Kayıt sayısı başlığın yanında görünmeye devam eder ve Lina daralttığınız listeleri hatırlar. Arama yine tüm listelerde yapılır.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.16/Lina-2.3.16.dmg" length="11942945" type="application/octet-stream" sparkle:edSignature="47KB0wPP4kiexgXj0I/jYIGphFtE7tUuSS/hcWgxDOE6MaUIESbFwl+0cAJ1Np5w6fSgGccsDuyWt33e/iudDQ=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.17/Lina-2.3.17.dmg" length="11959186" type="application/octet-stream" sparkle:edSignature="Goi0wNfyHZp0QxEN/eH83F2xK0tAffMzn8ykOeULJrrWEYpedhUWCvU7AIihm05qanMT2AOEiikwwr26BRXRAw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.16/Lina62-61.delta" sparkle:deltaFrom="61" length="208250" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="dt3wwqWUa1RQfu3XzNYxUzjHUqa7sFkIyXAxcSh4et0vEK2FHoWl1gvdlLNoFpTKBEBEdDvCjV19sE1PremtDA=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.17/Lina63-62.delta" sparkle:deltaFrom="62" length="785290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="H/KqPgSTZS9I7wifUFQBGSZBpFcKzqZBdgp9AlVG/ML4BFI9W7GfG7n7Rh7AiHHqSzkHeaYry+3YX3/0tWnpDA=="/>
             </sparkle:deltas>
         </item>
     </channel>
