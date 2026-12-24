@@ -3,51 +3,105 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.3.17</title>
-            <pubDate>Wed, 23 Dec 2026 10:20:15 +0100</pubDate>
+            <title>2.4.0</title>
+            <pubDate>Thu, 24 Dec 2026 16:00:11 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>63</sparkle:version>
-            <sparkle:shortVersionString>2.3.17</sparkle:shortVersionString>
+            <sparkle:version>64</sparkle:version>
+            <sparkle:shortVersionString>2.4.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.3.17</h3>
+            <description><![CDATA[<h3>What’s new in Lina 2.4</h3>
 <ul>
-<li><b>The lists in Contacts can be collapsed.</b> Click the title of a list to collapse it, and click it again to open it. The number of entries stays visible next to the title, and Lina remembers what you collapsed. A search still looks through every list.</li>
-</ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.3.17</h3>
+<li><b>Lina asks who is calling (Lina Pro).</b> An unknown number calls? Lina answers, asks for the name and the reason for the call, then your Mac rings with the answer on screen. A robot that says nothing no longer disturbs you. Turn it on in Settings, Answering.</li>
+<li><b>She takes messages too (Lina Pro).</b> When you do not answer, or in Do Not Disturb, Lina takes the message. You find it in the history, with its text.</li>
+<li><b>Live transcription (Lina Pro).</b> During the call, the conversation is written on screen, each speaker on their own side. You can keep it in the history.</li>
+<li><b>Your company directory (Lina Pro).</b> Connect Lina to an LDAP or Active Directory server: type a name to find a colleague, and their name shows when they call.</li>
+<li><b>No more echo on loudspeakers.</b> Without a headset, the other person no longer hears their own voice. Lina does it by herself, and the setting is in Settings, Sound.</li>
+<li><b>Every sound in the right place.</b> A message you play and the tone of an outgoing call now go to the headset or speakers chosen for your calls.</li>
+</ul>
+<p>Everything happens on your Mac, nothing is sent online. The question to unknown callers and the texts need macOS 26 and a Mac with Apple silicon. Taking messages works on every Mac.</p>]]></description>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.4</h3>
 <ul>
-<li><b>Die Listen in den Kontakten lassen sich einklappen.</b> Klicken Sie auf den Titel einer Liste, um sie einzuklappen, und erneut, um sie wieder auszuklappen. Die Anzahl der Einträge bleibt neben dem Titel sichtbar, und Lina merkt sich die eingeklappten Listen. Die Suche durchsucht weiterhin alle Listen.</li>
-</ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.3.17</h3>
+<li><b>Lina fragt, wer anruft (Lina Pro).</b> Eine unbekannte Nummer ruft an? Lina nimmt ab, fragt nach dem Namen und dem Grund des Anrufs, dann klingelt Ihr Mac mit der Antwort auf dem Bildschirm. Ein Automat, der nichts sagt, stört Sie nicht mehr. Einzuschalten unter Einstellungen, Anrufbeantworter.</li>
+<li><b>Sie nimmt auch Nachrichten entgegen (Lina Pro).</b> Wenn Sie nicht abnehmen oder „Nicht stören“ eingeschaltet ist, nimmt Lina die Nachricht entgegen. Sie finden sie im Verlauf, mit ihrem Text.</li>
+<li><b>Live-Transkription (Lina Pro).</b> Während des Anrufs erscheint das Gespräch als Text auf dem Bildschirm, jede Person auf ihrer Seite. Sie können ihn im Verlauf behalten.</li>
+<li><b>Das Verzeichnis Ihres Unternehmens (Lina Pro).</b> Verbinden Sie Lina mit einem LDAP- oder Active-Directory-Server: Geben Sie einen Namen ein, um jemanden aus dem Kollegium zu finden. Der Name erscheint auch bei einem Anruf.</li>
+<li><b>Kein Echo mehr über Lautsprecher.</b> Ohne Headset hört sich die andere Person nicht mehr selbst. Lina erledigt das von allein, die Einstellung finden Sie unter Einstellungen, Ton.</li>
+<li><b>Jeder Ton am richtigen Ort.</b> Eine abgespielte Nachricht und der Freiton eines ausgehenden Anrufs kommen jetzt aus dem Headset oder den Lautsprechern, die Sie für Anrufe gewählt haben.</li>
+</ul>
+<p>Alles geschieht auf Ihrem Mac, nichts wird ins Internet gesendet. Die Frage an unbekannte Anrufer und die Texte benötigen macOS 26 und einen Mac mit Apple Chip. Nachrichten nimmt Lina auf jedem Mac entgegen.</p>]]></description>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.4</h3>
 <ul>
-<li><b>Las listas de Contactos se pueden contraer.</b> Haz clic en el título de una lista para contraerla y vuelve a hacer clic para desplegarla. El número de entradas sigue visible junto al título, y Lina recuerda las listas contraídas. La búsqueda sigue recorriendo todas las listas.</li>
-</ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.3.17</h3>
+<li><b>Lina pregunta quién llama (Lina Pro).</b> ¿Te llama un número desconocido? Lina contesta, pregunta el nombre y el motivo de la llamada, y después tu Mac suena con la respuesta en pantalla. Un robot que no dice nada ya no te molesta. Actívalo en Ajustes, Contestador.</li>
+<li><b>También toma los mensajes (Lina Pro).</b> Cuando no contestas, o en modo «No molestar», Lina toma el mensaje. Lo encuentras en el historial, con su texto.</li>
+<li><b>Transcripción en directo (Lina Pro).</b> Durante la llamada, la conversación se escribe en pantalla, cada uno en su lado. Puedes guardarla en el historial.</li>
+<li><b>El directorio de tu empresa (Lina Pro).</b> Conecta Lina a un servidor LDAP o Active Directory: escribe un nombre para encontrar a un compañero, y su nombre aparece cuando te llama.</li>
+<li><b>Sin eco en los altavoces.</b> Sin auriculares, la otra persona ya no se oye a sí misma. Lina se encarga sola, y el ajuste está en Ajustes, Sonido.</li>
+<li><b>Cada sonido en su sitio.</b> Un mensaje que escuchas y el tono de una llamada saliente salen ahora por los auriculares o los altavoces elegidos para tus llamadas.</li>
+</ul>
+<p>Todo ocurre en tu Mac, no se envía nada a internet. La pregunta a los desconocidos y los textos requieren macOS 26 y un Mac con chip de Apple. Tomar mensajes funciona en todos los Mac.</p>]]></description>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.4</h3>
 <ul>
-<li><b>Les listes de Contacts se replient.</b> Cliquez sur le titre d’une liste pour la replier, puis de nouveau pour la rouvrir. Le nombre de fiches reste affiché à côté du titre, et Lina retient les listes repliées. La recherche parcourt toujours toutes les listes.</li>
-</ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.3.17</h3>
+<li><b>Lina demande qui appelle (Lina Pro).</b> Un numéro inconnu vous appelle ? Lina décroche, demande le nom et la raison de l’appel, puis votre Mac sonne avec la réponse à l’écran. Un robot qui ne dit rien ne vous dérange plus. À activer dans Préférences, Répondeur.</li>
+<li><b>Elle prend aussi vos messages (Lina Pro).</b> Quand vous ne répondez pas, ou en mode « Ne pas déranger », Lina prend le message. Vous le retrouvez dans l’historique, avec son texte.</li>
+<li><b>Transcription en direct (Lina Pro).</b> Pendant l’appel, la conversation s’écrit à l’écran, ce que dit chacun de son côté. Vous pouvez la garder dans l’historique.</li>
+<li><b>L’annuaire de votre entreprise (Lina Pro).</b> Reliez Lina à un serveur LDAP ou Active Directory : tapez un nom pour trouver un collègue, et son nom s’affiche quand il vous appelle.</li>
+<li><b>Plus d’écho sur les haut-parleurs.</b> Sans casque, votre correspondant ne s’entend plus parler. Lina s’en charge d’elle-même, et le réglage est dans Préférences, Son.</li>
+<li><b>Chaque son au bon endroit.</b> Un message écouté et la tonalité d’un appel sortant passent désormais par le casque ou les haut-parleurs choisis pour vos appels.</li>
+</ul>
+<p>Tout se passe sur votre Mac, rien n’est envoyé en ligne. La question posée aux inconnus et les textes demandent macOS 26 et un Mac à puce Apple. La prise de message fonctionne sur tous les Mac.</p>]]></description>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.4</h3>
 <ul>
-<li><b>Gli elenchi dei Contatti si possono comprimere.</b> Fai clic sul titolo di un elenco per comprimerlo e fai di nuovo clic per espanderlo. Il numero di voci resta visibile accanto al titolo, e Lina ricorda gli elenchi compressi. La ricerca continua a esaminare tutti gli elenchi.</li>
-</ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.3.17</h3>
+<li><b>Lina chiede chi chiama (Lina Pro).</b> Ti chiama un numero sconosciuto? Lina risponde, chiede il nome e il motivo della chiamata, poi il tuo Mac squilla con la risposta sullo schermo. Un robot che non dice nulla non ti disturba più. Si attiva in Impostazioni, Segreteria.</li>
+<li><b>Prende anche i messaggi (Lina Pro).</b> Quando non rispondi, o in modalità “Non disturbare”, Lina prende il messaggio. Lo ritrovi nella cronologia, con il suo testo.</li>
+<li><b>Trascrizione in diretta (Lina Pro).</b> Durante la chiamata, la conversazione si scrive sullo schermo, ciascuno dalla propria parte. Puoi conservarla nella cronologia.</li>
+<li><b>La rubrica della tua azienda (Lina Pro).</b> Collega Lina a un server LDAP o Active Directory: scrivi un nome per trovare un collega, e il suo nome compare quando ti chiama.</li>
+<li><b>Niente più eco con gli altoparlanti.</b> Senza cuffie, l’altra persona non sente più la propria voce. Lina se ne occupa da sola, e l’opzione è in Impostazioni, Suono.</li>
+<li><b>Ogni suono al posto giusto.</b> Un messaggio che ascolti e il tono di una chiamata in uscita passano ora dalle cuffie o dagli altoparlanti scelti per le chiamate.</li>
+</ul>
+<p>Tutto avviene sul tuo Mac, nulla viene inviato online. La domanda agli sconosciuti e i testi richiedono macOS 26 e un Mac con chip Apple. I messaggi si possono prendere su tutti i Mac.</p>]]></description>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.4</h3>
 <ul>
-<li><b>De lijsten in Contacten kunnen worden ingeklapt.</b> Klik op de titel van een lijst om die in te klappen, en klik opnieuw om die weer uit te klappen. Het aantal items blijft zichtbaar naast de titel, en Lina onthoudt welke lijsten je hebt ingeklapt. Zoeken doorzoekt nog steeds alle lijsten.</li>
-</ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.3.17</h3>
+<li><b>Lina neemt berichten aan (Lina Pro).</b> Als je niet opneemt, of in de modus ‘Niet storen’, neemt Lina het bericht aan. Je vindt het terug in de geschiedenis. Zet het aan in Instellingen, Antwoordapparaat.</li>
+<li><b>De adreslijst van je bedrijf (Lina Pro).</b> Verbind Lina met een LDAP- of Active Directory-server: typ een naam om een collega te vinden, en de naam verschijnt als die collega je belt.</li>
+<li><b>Geen echo meer via de luidsprekers.</b> Zonder headset hoort de ander zichzelf niet meer. Lina doet het vanzelf, en de instelling staat in Instellingen, Geluid.</li>
+<li><b>Lina vraagt wie er belt (Lina Pro).</b> Bij een onbekend nummer neemt Lina op, vraagt naar de naam en de reden van het gesprek, en laat daarna je Mac overgaan met het antwoord op het scherm.</li>
+<li><b>Live transcriptie (Lina Pro).</b> Tijdens het gesprek verschijnt de tekst op het scherm, ieder aan een eigen kant.</li>
+<li><b>Elk geluid op de juiste plek.</b> Een bericht dat je afspeelt en de kiestoon van een uitgaand gesprek komen nu uit de headset of luidsprekers die je voor gesprekken hebt gekozen.</li>
+</ul>
+<p>Alles gebeurt op je Mac, er wordt niets online verstuurd. De vraag aan onbekende bellers en de teksten vragen macOS 26 en een Mac met Apple-chip. macOS herkent nog geen Nederlands: deze twee functies werken voor gesprekken in onder andere het Engels, Duits of Frans. Berichten aannemen werkt op elke Mac, in elke taal.</p>]]></description>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.4</h3>
 <ul>
-<li><b>As listas de Contatos podem ser recolhidas.</b> Clique no título de uma lista para recolhê-la e clique de novo para expandi-la. O número de itens continua visível ao lado do título, e a Lina lembra as listas recolhidas. A busca continua percorrendo todas as listas.</li>
-</ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.3.17</h3>
+<li><b>A Lina pergunta quem está ligando (Lina Pro).</b> Um número desconhecido liga? A Lina atende, pergunta o nome e o motivo da ligação, e então o seu Mac toca com a resposta na tela. Um robô que não diz nada não incomoda mais. Ative em Ajustes, Secretária.</li>
+<li><b>Ela também anota mensagens (Lina Pro).</b> Quando você não atende, ou no modo “Não Perturbe”, a Lina anota a mensagem. Você a encontra no histórico, com o texto.</li>
+<li><b>Transcrição ao vivo (Lina Pro).</b> Durante a ligação, a conversa é escrita na tela, cada pessoa do seu lado. Você pode guardá-la no histórico.</li>
+<li><b>O diretório da sua empresa (Lina Pro).</b> Conecte a Lina a um servidor LDAP ou Active Directory: digite um nome para encontrar um colega, e o nome dele aparece quando ele liga.</li>
+<li><b>Sem eco nos alto-falantes.</b> Sem fones, a outra pessoa não ouve mais a própria voz. A Lina cuida disso sozinha, e a opção fica em Ajustes, Som.</li>
+<li><b>Cada som no lugar certo.</b> Uma mensagem reproduzida e o tom de uma ligação feita agora saem nos fones ou alto-falantes escolhidos para as suas ligações.</li>
+</ul>
+<p>Tudo acontece no seu Mac, nada é enviado pela internet. A pergunta aos desconhecidos e os textos exigem o macOS 26 e um Mac com chip da Apple. Anotar mensagens funciona em todos os Macs.</p>]]></description>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.4</h3>
 <ul>
-<li><b>Списки в контактах можно сворачивать.</b> Нажмите на заголовок списка, чтобы свернуть его, и нажмите ещё раз, чтобы развернуть. Количество записей остаётся видимым рядом с заголовком, а Lina запоминает свёрнутые списки. Поиск по-прежнему охватывает все списки.</li>
-</ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.3.17’deki yenilikler</h3>
+<li><b>Lina принимает сообщения (Lina Pro).</b> Если вы не отвечаете или включён режим «Не беспокоить», Lina примет сообщение. Вы найдёте его в истории. Включается в разделе «Настройки», «Автоответчик».</li>
+<li><b>Справочник вашей компании (Lina Pro).</b> Подключите Lina к серверу LDAP или Active Directory: введите имя, чтобы найти коллегу, а при его звонке имя появится на экране.</li>
+<li><b>Никакого эха на динамиках.</b> Без гарнитуры собеседник больше не слышит самого себя. Lina делает это сама, а параметр находится в разделе «Настройки», «Звук».</li>
+<li><b>Lina спрашивает, кто звонит (Lina Pro).</b> При звонке с незнакомого номера Lina отвечает, спрашивает имя и причину звонка, а затем Mac звонит с ответом на экране.</li>
+<li><b>Расшифровка в реальном времени (Lina Pro).</b> Во время разговора его текст появляется на экране, реплики каждого собеседника на своей стороне.</li>
+<li><b>Каждый звук на своём месте.</b> Прослушиваемое сообщение и гудки исходящего вызова теперь звучат в гарнитуре или динамиках, выбранных для звонков.</li>
+</ul>
+<p>Всё происходит на вашем Mac, в интернет ничего не отправляется. Вопрос незнакомым абонентам и тексты требуют macOS 26 и Mac с чипом Apple. macOS пока не распознаёт русскую речь: эти две функции работают для разговоров, например, на английском, немецком или французском. Приём сообщений работает на любом Mac и на любом языке.</p>]]></description>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.4’teki yenilikler</h3>
 <ul>
-<li><b>Kişiler’deki listeler daraltılabiliyor.</b> Bir listeyi daraltmak için başlığına tıklayın, yeniden açmak için bir kez daha tıklayın. Kayıt sayısı başlığın yanında görünmeye devam eder ve Lina daralttığınız listeleri hatırlar. Arama yine tüm listelerde yapılır.</li>
-</ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.17/Lina-2.3.17.dmg" length="11959186" type="application/octet-stream" sparkle:edSignature="Goi0wNfyHZp0QxEN/eH83F2xK0tAffMzn8ykOeULJrrWEYpedhUWCvU7AIihm05qanMT2AOEiikwwr26BRXRAw=="/>
+<li><b>Lina mesaj alıyor (Lina Pro).</b> Yanıtlamadığınızda veya “Rahatsız Etme” açıkken Lina mesajı alır. Mesajı geçmişte bulursunuz. Ayarlar, Telesekreter bölümünden açabilirsiniz.</li>
+<li><b>Şirketinizin rehberi (Lina Pro).</b> Lina’yı bir LDAP veya Active Directory sunucusuna bağlayın: Bir iş arkadaşınızı bulmak için adını yazın; sizi aradığında adı ekranda görünür.</li>
+<li><b>Hoparlörde yankı yok.</b> Kulaklık kullanmadığınızda karşınızdaki kişi artık kendi sesini duymaz. Lina bunu kendiliğinden yapar; ayarı Ayarlar, Ses bölümündedir.</li>
+<li><b>Lina kimin aradığını soruyor (Lina Pro).</b> Bilinmeyen bir numara aradığında Lina yanıtlar, adını ve arama nedenini sorar, ardından Mac’iniz yanıt ekranda görünerek çalar.</li>
+<li><b>Canlı döküm (Lina Pro).</b> Görüşme sırasında konuşma, herkes kendi tarafında olacak şekilde ekrana yazılır.</li>
+<li><b>Her ses doğru yerde.</b> Dinlediğiniz mesaj ve giden aramanın çalma tonu artık aramalarınız için seçtiğiniz kulaklıktan veya hoparlörden gelir.</li>
+</ul>
+<p>Her şey Mac’inizde olur, internete hiçbir şey gönderilmez. Bilinmeyen arayanlara sorulan soru ve metinler macOS 26 ile Apple çipli bir Mac gerektirir. macOS henüz Türkçeyi tanımıyor: Bu iki özellik İngilizce, Almanca veya Fransızca gibi dillerdeki görüşmelerde çalışır. Mesaj alma her Mac’te ve her dilde çalışır.</p>]]></description>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.4.0/Lina-2.4.0.dmg" length="12929872" type="application/octet-stream" sparkle:edSignature="U8zX2cT7jwm4u3T4Ws1oF8PvYFc2F/OcTQcmJmK3sUOITluoogXSQP2hn7Ldoe2yKe4sDsc0q3+vKKwSdlV4Cg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.3.17/Lina63-62.delta" sparkle:deltaFrom="62" length="785290" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="H/KqPgSTZS9I7wifUFQBGSZBpFcKzqZBdgp9AlVG/ML4BFI9W7GfG7n7Rh7AiHHqSzkHeaYry+3YX3/0tWnpDA=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.4.0/Lina64-63.delta" sparkle:deltaFrom="63" length="2276994" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="g1iQjfEvqUbWSMNXK6NIf+qC2+QF1YNo3GAY3aDfdjha3xZ5WX9yC1UAEjJkPI7joK2X23ryWfwJQGArzh54Ag=="/>
             </sparkle:deltas>
         </item>
     </channel>
