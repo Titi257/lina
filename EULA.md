@@ -2,7 +2,7 @@
 
 **Éditeur :** KB Digital Services LLC, société immatriculée dans l'État du Wyoming (États-Unis) sous le numéro 2026-002040292, siège : 30 N Gould St, Ste R, Sheridan, WY 82801, contact@kevin-boileux.com (« l'Éditeur »).
 **Logiciel :** Lina, softphone SIP pour macOS (« le Logiciel »).
-**Version du contrat :** 1.2 du 28 novembre 2026 (Lina Pro se met en pause après 14 jours sans connexion, au lieu de 30 ; fonctions de la version 1.8 du Logiciel).
+**Version du contrat :** 1.3 du 24 décembre 2026 (fonctions de la version 2.4 du Logiciel ; le reste est inchangé).
 
 En installant ou en utilisant le Logiciel, vous (« l'Utilisateur ») acceptez le présent contrat. Si vous ne l'acceptez pas, n'installez pas et n'utilisez pas le Logiciel.
 
@@ -10,7 +10,7 @@ En installant ou en utilisant le Logiciel, vous (« l'Utilisateur ») acceptez l
 
 - **Version gratuite :** le Logiciel se télécharge et s'utilise gratuitement, sans limite de durée, avec un seul compte SIP actif.
 - **Essai de Lina Pro :** pendant 14 jours à compter de la première ouverture, toutes les fonctions de Lina Pro sont disponibles.
-- **Lina Pro :** une clé de licence achetée débloque l'enregistrement des appels, les noms, photos et listes des Contacts du Mac, les comptes SIP multiples, le transfert supervisé, la conférence à trois, la transcription des appels enregistrés, la supervision des postes avec interception d'appel, jusqu'à 30 appels simultanés, la fiche du CRM à chaque appel, l'historique des 1 000 derniers appels avec son export, les statistiques d'appels, les horaires de disponibilité, les notes d'appel et les rappels.
+- **Lina Pro :** une clé de licence achetée débloque l'enregistrement des appels, les noms, photos et listes des Contacts du Mac, les comptes SIP multiples, le transfert supervisé, la conférence à trois, la transcription des appels enregistrés, la supervision des postes avec interception d'appel, jusqu'à 30 appels simultanés, la fiche du CRM à chaque appel, l'historique des 1 000 derniers appels avec son export, les statistiques d'appels, les horaires de disponibilité, les notes d'appel, les rappels, la question posée aux inconnus et la prise de message, la transcription en direct, l'annuaire d'équipe et l'annuaire de l'entreprise.
 
 Le Logiciel est **concédé sous licence, non vendu**.
 
