@@ -3,60 +3,69 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.4.1</title>
-            <pubDate>Fri, 25 Dec 2026 04:13:48 +0100</pubDate>
+            <title>2.5.0</title>
+            <pubDate>Fri, 25 Dec 2026 08:43:31 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>65</sparkle:version>
-            <sparkle:shortVersionString>2.4.1</sparkle:shortVersionString>
+            <sparkle:version>66</sparkle:version>
+            <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What’s new in Lina 2.4.1</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.5.0</h3>
 <ul>
-<li><b>Your contacts’ photos, everywhere.</b> When someone has a photo in your Mac’s Contacts, Lina now also shows it in the history, on voice messages and in the names suggested on the keypad (Lina Pro).</li>
-<li><b>The name you type stays visible.</b> The list of people found now opens below the field instead of covering it.</li>
+<li><b>Dutch, Turkish and Russian, written and understood.</b> Lina now asks strangers who they are, writes the call live and transcribes messages and recordings in these three languages, and in some twenty others such as Polish, Swedish, Danish or Ukrainian. As before, everything happens on your Mac (macOS 26, Apple silicon, Lina Pro).</li>
+<li><b>The question always gets asked.</b> macOS lends each app five recognition languages at a time. If you use more, Lina keeps the one she asks callers in.</li>
+<li><b>A tidier sidebar.</b> With many lines and favorites, their names no longer show through at the bottom.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.4.1</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.5.0</h3>
 <ul>
-<li><b>Die Fotos Ihrer Kontakte, überall.</b> Hat eine Person ein Foto in den Kontakten Ihres Mac, zeigt Lina es jetzt auch im Verlauf, bei Sprachnachrichten und bei den Namensvorschlägen auf dem Tastenfeld (Lina Pro).</li>
-<li><b>Der eingetippte Name bleibt sichtbar.</b> Die Liste der gefundenen Personen öffnet sich jetzt unter dem Feld, statt es zu verdecken.</li>
+<li><b>Niederländisch, Türkisch und Russisch, verstanden und geschrieben.</b> Lina fragt Unbekannte jetzt auch in diesen drei Sprachen, wer sie sind, schreibt das Gespräch live mit und transkribiert Nachrichten und Aufzeichnungen, ebenso in rund zwanzig weiteren wie Polnisch, Schwedisch, Dänisch oder Ukrainisch. Wie bisher geschieht alles auf Ihrem Mac (macOS 26, Apple Chip, Lina Pro).</li>
+<li><b>Die Frage wird immer gestellt.</b> macOS leiht jeder App fünf Erkennungssprachen gleichzeitig. Wenn Sie mehr nutzen, behält Lina die Sprache, in der sie Anrufer fragt.</li>
+<li><b>Eine aufgeräumtere Seitenleiste.</b> Bei vielen Leitungen und Favoriten scheinen deren Namen unten nicht mehr hinter „Lina“ durch.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.4.1</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.5.0</h3>
 <ul>
-<li><b>Las fotos de tus contactos, en todas partes.</b> Cuando una persona tiene foto en los Contactos de tu Mac, Lina la muestra también en el historial, en los mensajes de voz y en los nombres sugeridos en el teclado (Lina Pro).</li>
-<li><b>El nombre que escribes sigue visible.</b> La lista de personas encontradas se abre ahora debajo del campo, en lugar de taparlo.</li>
+<li><b>Neerlandés, turco y ruso, comprendidos y escritos.</b> Lina pregunta ahora a los desconocidos quiénes son, escribe la llamada en directo y transcribe mensajes y grabaciones en estos tres idiomas, y en una veintena más, como el polaco, el sueco, el danés o el ucraniano. Como siempre, todo ocurre en tu Mac (macOS 26, chip de Apple, Lina Pro).</li>
+<li><b>La pregunta siempre se hace.</b> macOS presta a cada app cinco idiomas de reconocimiento a la vez. Si usas más, Lina conserva el idioma en el que pregunta a quien llama.</li>
+<li><b>Una barra lateral más limpia.</b> Con muchas líneas y favoritos, sus nombres ya no se ven por detrás de «Lina» al pie de la barra.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.4.1</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.5.0</h3>
 <ul>
-<li><b>Les photos de vos contacts, partout.</b> Quand une personne a une photo dans les Contacts de votre Mac, Lina la montre aussi dans l’historique, sur les messages vocaux et dans les noms proposés au clavier (Lina Pro).</li>
-<li><b>Le nom que vous tapez reste visible.</b> La liste des personnes trouvées s’ouvre maintenant sous le champ, au lieu de le recouvrir.</li>
+<li><b>Le néerlandais, le turc et le russe, compris et écrits.</b> Lina demande maintenant aux inconnus qui ils sont, écrit l’appel en direct et transcrit messages et enregistrements dans ces trois langues, et dans une vingtaine d’autres comme le polonais, le suédois, le danois ou l’ukrainien. Comme avant, tout se passe sur votre Mac (macOS 26, puce Apple, Lina Pro).</li>
+<li><b>La question est toujours posée.</b> macOS prête à chaque app cinq langues de reconnaissance à la fois. Si vous en utilisez davantage, Lina garde celle dans laquelle elle interroge les appelants.</li>
+<li><b>Une barre latérale plus nette.</b> Avec beaucoup de lignes et de favoris, leurs noms ne passent plus derrière « Lina » en bas de la barre.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.4.1</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.5.0</h3>
 <ul>
-<li><b>Le foto dei tuoi contatti, ovunque.</b> Quando una persona ha una foto nei Contatti del Mac, Lina la mostra anche nella cronologia, nei messaggi vocali e nei nomi suggeriti sul tastierino (Lina Pro).</li>
-<li><b>Il nome che scrivi resta visibile.</b> L’elenco delle persone trovate si apre ora sotto il campo, invece di coprirlo.</li>
+<li><b>Olandese, turco e russo, capiti e scritti.</b> Ora Lina chiede agli sconosciuti chi sono, scrive la chiamata in diretta e trascrive messaggi e registrazioni in queste tre lingue, e in una ventina di altre come polacco, svedese, danese o ucraino. Come prima, tutto avviene sul tuo Mac (macOS 26, chip Apple, Lina Pro).</li>
+<li><b>La domanda viene sempre fatta.</b> macOS presta a ogni app cinque lingue di riconoscimento alla volta. Se ne usi di più, Lina conserva quella in cui interroga chi chiama.</li>
+<li><b>Una barra laterale più ordinata.</b> Con molte linee e molti preferiti, i loro nomi non si vedono più dietro «Lina» in fondo alla barra.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.4.1</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.5.0</h3>
 <ul>
-<li><b>De foto’s van je contacten, overal.</b> Heeft iemand een foto in Contacten op je Mac, dan toont Lina die nu ook in de geschiedenis, bij spraakberichten en bij de namen die het toetsenblok voorstelt (Lina Pro).</li>
-<li><b>De naam die je typt blijft zichtbaar.</b> De lijst met gevonden personen opent nu onder het veld in plaats van eroverheen.</li>
+<li><b>Nederlands, Turks en Russisch, begrepen en uitgeschreven.</b> Lina vraagt onbekenden nu ook in deze drie talen wie ze zijn, schrijft het gesprek live mee en zet berichten en opnames om in tekst, net als in zo’n twintig andere talen, zoals Pools, Zweeds, Deens en Oekraïens. Zoals altijd gebeurt alles op je Mac (macOS 26, Apple-chip, Lina Pro).</li>
+<li><b>De vraag wordt altijd gesteld.</b> macOS leent elke app vijf herkenningstalen tegelijk. Gebruik je er meer, dan houdt Lina de taal waarin ze bellers iets vraagt.</li>
+<li><b>Een nettere navigatiekolom.</b> Met veel lijnen en favorieten schijnen hun namen onderaan niet meer door achter ‘Lina’.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.4.1</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.5.0</h3>
 <ul>
-<li><b>As fotos dos seus contatos, em todo lugar.</b> Quando uma pessoa tem foto nos Contatos do Mac, a Lina também a mostra no histórico, nas mensagens de voz e nos nomes sugeridos no teclado (Lina Pro).</li>
-<li><b>O nome que você digita continua visível.</b> A lista de pessoas encontradas agora abre abaixo do campo, em vez de cobri-lo.</li>
+<li><b>Holandês, turco e russo, entendidos e escritos.</b> Agora a Lina pergunta aos desconhecidos quem são, escreve a ligação ao vivo e transcreve mensagens e gravações nesses três idiomas, e em cerca de vinte outros, como polonês, sueco, dinamarquês ou ucraniano. Como antes, tudo acontece no seu Mac (macOS 26, chip da Apple, Lina Pro).</li>
+<li><b>A pergunta é sempre feita.</b> O macOS empresta a cada app cinco idiomas de reconhecimento por vez. Se você usa mais, a Lina mantém aquele em que pergunta a quem liga.</li>
+<li><b>Uma barra lateral mais limpa.</b> Com muitas linhas e favoritos, os nomes não aparecem mais por trás de “Lina” no pé da barra.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.4.1</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.5.0</h3>
 <ul>
-<li><b>Фотографии контактов теперь повсюду.</b> Если у человека есть фото в Контактах вашего Mac, Lina теперь показывает его и в истории, и в голосовых сообщениях, и среди имён, предлагаемых при наборе (Lina Pro).</li>
-<li><b>Набираемое имя остаётся видимым.</b> Список найденных людей теперь открывается под полем, а не поверх него.</li>
+<li><b>Русский, нидерландский и турецкий: понимает и записывает.</b> Теперь Lina спрашивает незнакомых абонентов, кто они, записывает разговор текстом в реальном времени и расшифровывает сообщения и записи на этих трёх языках и ещё примерно на двадцати, включая польский, шведский, датский и украинский. Как и раньше, всё происходит на вашем Mac (macOS 26, чип Apple, Lina Pro).</li>
+<li><b>Вопрос звучит всегда.</b> macOS выделяет каждому приложению пять языков распознавания одновременно. Если вы используете больше, Lina сохраняет тот, на котором обращается к звонящим.</li>
+<li><b>Аккуратнее боковая панель.</b> Если линий и избранных много, их имена больше не просвечивают внизу за надписью «Lina».</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.4.1’teki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.5.0’daki yenilikler</h3>
 <ul>
-<li><b>Kişilerinizin fotoğrafları her yerde.</b> Bir kişinin Mac’inizdeki Kişiler uygulamasında fotoğrafı varsa Lina onu artık geçmişte, sesli mesajlarda ve tuş takımında önerilen adlarda da gösterir (Lina Pro).</li>
-<li><b>Yazdığınız ad görünür kalır.</b> Bulunan kişilerin listesi artık alanın üstünü kapatmak yerine altında açılır.</li>
+<li><b>Türkçe, Felemenkçe ve Rusça: anlaşılır ve yazıya dökülür.</b> Lina artık tanımadığınız kişilere kim olduklarını bu üç dilde de soruyor, görüşmeyi canlı olarak yazıyor, mesajları ve kayıtları yazıya döküyor. Lehçe, İsveççe, Danca ve Ukraynaca gibi yirmi kadar dil daha eklendi. Her zamanki gibi her şey Mac’inizde gerçekleşir (macOS 26, Apple çip, Lina Pro).</li>
+<li><b>Soru her zaman sorulur.</b> macOS her uygulamaya aynı anda beş tanıma dili verir. Daha fazlasını kullanırsanız Lina, arayanlara soru sorduğu dili korur.</li>
+<li><b>Daha düzenli bir kenar çubuğu.</b> Çok sayıda hat ve favoriniz varsa adları artık en altta “Lina” yazısının arkasından görünmüyor.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.4.1/Lina-2.4.1.dmg" length="12937888" type="application/octet-stream" sparkle:edSignature="R6fNn/BeuBKqaoXmjffBikOaUoD9ezycM9yMIxeqxUs/HcVSddyVa6wU5oFN1R0EBtIgwD5QI3FHG38q2bn4CA=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.5.0/Lina-2.5.0.dmg" length="12994587" type="application/octet-stream" sparkle:edSignature="sdTKbJo9ufLz14jpuoPlx2G+of6DzVeEjXDSUr5RpM2SCmycBcMNflgvQUIuNnrJLaY2MgCHOjiYTfcAomxLDg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.4.1/Lina65-64.delta" sparkle:deltaFrom="64" length="724182" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="C06D3xsh6Ez2rpKBpexGTjRkrjgvxJIS7aFPcmuwoFjxVZdRFXSEb0DJaQOJfOIQwyhJzwzwyVtMastk8+KiAQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.5.0/Lina66-65.delta" sparkle:deltaFrom="65" length="1063398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vUksTB8ctYBj04tQoS/oN3Rm3FYW1USwtFQRtFkL+q6qwCpAHDZgVpCbkibMkXhCtzN9EoOwvsxYolOZELHxBQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
