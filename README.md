@@ -14,7 +14,7 @@ A native SIP softphone for macOS: clear, fast, private.
 
 ---
 
-Make and receive calls on your Mac with any SIP provider or PBX (Asterisk, FreePBX, 3CX, OVH, and others). Universal app (Intel and Apple Silicon). The interface is in nine languages (English, French, Spanish, German, Italian, Brazilian Portuguese, Dutch, Turkish and Russian), following your Mac's language or the one you pick in Lina's Settings.
+Make and receive calls on your Mac with any SIP provider or PBX (Asterisk, FreePBX, 3CX, OVH, and others). Universal app (Intel and Apple Silicon). The interface is in eleven languages (English, French, Spanish, German, Italian, Brazilian Portuguese, Dutch, Turkish, Russian, Polish and Ukrainian), following your Mac's language or the one you pick in Lina's Settings.
 
 - **Calls that just work:** hold, blind and attended transfer, three-way conference, call waiting with one click to switch lines, DTMF keypad, voicemail indicator, clear reasons when a call fails (busy, unknown number).
 - **Lina answers for you (Lina Pro):** she asks unknown callers for their name and the reason for their call, then your Mac rings with the answer on screen (macOS 26, Apple silicon). She also takes a message when you do not answer.

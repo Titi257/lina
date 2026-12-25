@@ -3,69 +3,70 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.5.0</title>
-            <pubDate>Fri, 25 Dec 2026 08:43:31 +0100</pubDate>
+            <title>2.6.0</title>
+            <pubDate>Fri, 25 Dec 2026 10:45:30 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>66</sparkle:version>
-            <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
+            <sparkle:version>67</sparkle:version>
+            <sparkle:shortVersionString>2.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.5.0</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.6.0</h3>
 <ul>
-<li><b>Dutch, Turkish and Russian, written and understood.</b> Lina now asks strangers who they are, writes the call live and transcribes messages and recordings in these three languages, and in some twenty others such as Polish, Swedish, Danish or Ukrainian. As before, everything happens on your Mac (macOS 26, Apple silicon, Lina Pro).</li>
-<li><b>The question always gets asked.</b> macOS lends each app five recognition languages at a time. If you use more, Lina keeps the one she asks callers in.</li>
-<li><b>A tidier sidebar.</b> With many lines and favorites, their names no longer show through at the bottom.</li>
+<li><b>Lina speaks Polish and Ukrainian.</b> Menus, settings, notifications and the sentences read to callers: Lina now comes in eleven languages. She follows your Mac's language, or the one you pick in Settings, General.</li>
+<li><b>Questions read like questions.</b> In Polish and Ukrainian, a sentence that starts with “czy” or “чи” ends with a question mark in the live text. When a caller asks you to call back at a given time, Lina offers the reminder in these two languages as well (macOS 26, Apple silicon, Lina Pro).</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.5.0</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.6.0</h3>
 <ul>
-<li><b>Niederländisch, Türkisch und Russisch, verstanden und geschrieben.</b> Lina fragt Unbekannte jetzt auch in diesen drei Sprachen, wer sie sind, schreibt das Gespräch live mit und transkribiert Nachrichten und Aufzeichnungen, ebenso in rund zwanzig weiteren wie Polnisch, Schwedisch, Dänisch oder Ukrainisch. Wie bisher geschieht alles auf Ihrem Mac (macOS 26, Apple Chip, Lina Pro).</li>
-<li><b>Die Frage wird immer gestellt.</b> macOS leiht jeder App fünf Erkennungssprachen gleichzeitig. Wenn Sie mehr nutzen, behält Lina die Sprache, in der sie Anrufer fragt.</li>
-<li><b>Eine aufgeräumtere Seitenleiste.</b> Bei vielen Leitungen und Favoriten scheinen deren Namen unten nicht mehr hinter „Lina“ durch.</li>
+<li><b>Lina spricht Polnisch und Ukrainisch.</b> Menüs, Einstellungen, Mitteilungen und die Sätze, die Anrufer hören: Lina gibt es jetzt in elf Sprachen. Sie folgt der Sprache Ihres Mac oder der Sprache, die Sie unter Einstellungen, Allgemein wählen.</li>
+<li><b>Eine Frage liest sich wie eine Frage.</b> Auf Polnisch und Ukrainisch endet ein Satz, der mit „czy“ oder „чи“ beginnt, im Live-Text mit einem Fragezeichen. Bittet jemand um Rückruf zu einer bestimmten Uhrzeit, schlägt Lina die Erinnerung auch in diesen beiden Sprachen vor (macOS 26, Apple Chip, Lina Pro).</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.5.0</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.6.0</h3>
 <ul>
-<li><b>Neerlandés, turco y ruso, comprendidos y escritos.</b> Lina pregunta ahora a los desconocidos quiénes son, escribe la llamada en directo y transcribe mensajes y grabaciones en estos tres idiomas, y en una veintena más, como el polaco, el sueco, el danés o el ucraniano. Como siempre, todo ocurre en tu Mac (macOS 26, chip de Apple, Lina Pro).</li>
-<li><b>La pregunta siempre se hace.</b> macOS presta a cada app cinco idiomas de reconocimiento a la vez. Si usas más, Lina conserva el idioma en el que pregunta a quien llama.</li>
-<li><b>Una barra lateral más limpia.</b> Con muchas líneas y favoritos, sus nombres ya no se ven por detrás de «Lina» al pie de la barra.</li>
+<li><b>Lina habla polaco y ucraniano.</b> Menús, ajustes, notificaciones y frases que oyen quienes llaman: Lina ya está en once idiomas. Sigue el idioma de tu Mac, o el que elijas en Ajustes, General.</li>
+<li><b>Una pregunta se lee como una pregunta.</b> En polaco y ucraniano, una frase que empieza por «czy» o «чи» termina con un signo de interrogación en el texto en directo. Cuando alguien pide que le llames a una hora concreta, Lina también propone el recordatorio en estos dos idiomas (macOS 26, chip de Apple, Lina Pro).</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.5.0</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.6.0</h3>
 <ul>
-<li><b>Le néerlandais, le turc et le russe, compris et écrits.</b> Lina demande maintenant aux inconnus qui ils sont, écrit l’appel en direct et transcrit messages et enregistrements dans ces trois langues, et dans une vingtaine d’autres comme le polonais, le suédois, le danois ou l’ukrainien. Comme avant, tout se passe sur votre Mac (macOS 26, puce Apple, Lina Pro).</li>
-<li><b>La question est toujours posée.</b> macOS prête à chaque app cinq langues de reconnaissance à la fois. Si vous en utilisez davantage, Lina garde celle dans laquelle elle interroge les appelants.</li>
-<li><b>Une barre latérale plus nette.</b> Avec beaucoup de lignes et de favoris, leurs noms ne passent plus derrière « Lina » en bas de la barre.</li>
+<li><b>Lina parle polonais et ukrainien.</b> Menus, réglages, notifications et phrases dites aux appelants : Lina existe maintenant en onze langues. Elle suit la langue de votre Mac, ou celle que vous choisissez dans Préférences, Général.</li>
+<li><b>Une question se lit comme une question.</b> En polonais et en ukrainien, une phrase qui commence par « czy » ou « чи » se termine par un point d’interrogation dans le texte en direct. Quand un correspondant demande à être rappelé à une heure précise, Lina propose le rappel dans ces deux langues aussi (macOS 26, puce Apple, Lina Pro).</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.5.0</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.6.0</h3>
 <ul>
-<li><b>Olandese, turco e russo, capiti e scritti.</b> Ora Lina chiede agli sconosciuti chi sono, scrive la chiamata in diretta e trascrive messaggi e registrazioni in queste tre lingue, e in una ventina di altre come polacco, svedese, danese o ucraino. Come prima, tutto avviene sul tuo Mac (macOS 26, chip Apple, Lina Pro).</li>
-<li><b>La domanda viene sempre fatta.</b> macOS presta a ogni app cinque lingue di riconoscimento alla volta. Se ne usi di più, Lina conserva quella in cui interroga chi chiama.</li>
-<li><b>Una barra laterale più ordinata.</b> Con molte linee e molti preferiti, i loro nomi non si vedono più dietro «Lina» in fondo alla barra.</li>
+<li><b>Lina parla polacco e ucraino.</b> Menu, impostazioni, notifiche e frasi dette a chi chiama: Lina esiste ora in undici lingue. Segue la lingua del tuo Mac, oppure quella che scegli in Impostazioni, Generali.</li>
+<li><b>Una domanda si legge come una domanda.</b> In polacco e in ucraino, una frase che inizia con “czy” o “чи” termina con un punto interrogativo nel testo in diretta. Quando qualcuno chiede di essere richiamato a un’ora precisa, Lina propone il promemoria anche in queste due lingue (macOS 26, chip Apple, Lina Pro).</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.5.0</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.6.0</h3>
 <ul>
-<li><b>Nederlands, Turks en Russisch, begrepen en uitgeschreven.</b> Lina vraagt onbekenden nu ook in deze drie talen wie ze zijn, schrijft het gesprek live mee en zet berichten en opnames om in tekst, net als in zo’n twintig andere talen, zoals Pools, Zweeds, Deens en Oekraïens. Zoals altijd gebeurt alles op je Mac (macOS 26, Apple-chip, Lina Pro).</li>
-<li><b>De vraag wordt altijd gesteld.</b> macOS leent elke app vijf herkenningstalen tegelijk. Gebruik je er meer, dan houdt Lina de taal waarin ze bellers iets vraagt.</li>
-<li><b>Een nettere navigatiekolom.</b> Met veel lijnen en favorieten schijnen hun namen onderaan niet meer door achter ‘Lina’.</li>
+<li><b>Lina spreekt Pools en Oekraïens.</b> Menu’s, instellingen, meldingen en de zinnen die bellers horen: Lina is er nu in elf talen. Ze volgt de taal van je Mac, of de taal die je kiest bij Instellingen, Algemeen.</li>
+<li><b>Een vraag leest als een vraag.</b> In het Pools en Oekraïens eindigt een zin die met “czy” of “чи” begint met een vraagteken in de live tekst. Vraagt iemand om op een bepaald uur teruggebeld te worden, dan stelt Lina de herinnering ook in deze twee talen voor (macOS 26, Apple-chip, Lina Pro).</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.5.0</h3>
+            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.6.0</h3>
 <ul>
-<li><b>Holandês, turco e russo, entendidos e escritos.</b> Agora a Lina pergunta aos desconhecidos quem são, escreve a ligação ao vivo e transcreve mensagens e gravações nesses três idiomas, e em cerca de vinte outros, como polonês, sueco, dinamarquês ou ucraniano. Como antes, tudo acontece no seu Mac (macOS 26, chip da Apple, Lina Pro).</li>
-<li><b>A pergunta é sempre feita.</b> O macOS empresta a cada app cinco idiomas de reconhecimento por vez. Se você usa mais, a Lina mantém aquele em que pergunta a quem liga.</li>
-<li><b>Uma barra lateral mais limpa.</b> Com muitas linhas e favoritos, os nomes não aparecem mais por trás de “Lina” no pé da barra.</li>
+<li><b>Lina mówi po polsku i po ukraińsku.</b> Menu, ustawienia, powiadomienia i zdania, które słyszą dzwoniący: Lina jest teraz dostępna w jedenastu językach. Używa języka Twojego Maca albo tego, który wybierzesz w Ustawieniach, Ogólne.</li>
+<li><b>Pytanie wygląda jak pytanie.</b> W tekście na żywo zdanie, które zaczyna się od „czy” lub „чи”, kończy się znakiem zapytania. Gdy rozmówca prosi o oddzwonienie o konkretnej godzinie, Lina proponuje przypomnienie także po polsku i po ukraińsku (macOS 26, układ Apple, Lina Pro).</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.5.0</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.6.0</h3>
 <ul>
-<li><b>Русский, нидерландский и турецкий: понимает и записывает.</b> Теперь Lina спрашивает незнакомых абонентов, кто они, записывает разговор текстом в реальном времени и расшифровывает сообщения и записи на этих трёх языках и ещё примерно на двадцати, включая польский, шведский, датский и украинский. Как и раньше, всё происходит на вашем Mac (macOS 26, чип Apple, Lina Pro).</li>
-<li><b>Вопрос звучит всегда.</b> macOS выделяет каждому приложению пять языков распознавания одновременно. Если вы используете больше, Lina сохраняет тот, на котором обращается к звонящим.</li>
-<li><b>Аккуратнее боковая панель.</b> Если линий и избранных много, их имена больше не просвечивают внизу за надписью «Lina».</li>
+<li><b>A Lina fala polonês e ucraniano.</b> Menus, ajustes, notificações e frases ditas a quem liga: a Lina agora existe em onze idiomas. Ela segue o idioma do seu Mac, ou o que você escolher em Ajustes, Geral.</li>
+<li><b>Uma pergunta se lê como uma pergunta.</b> Em polonês e ucraniano, uma frase que começa com “czy” ou “чи” termina com um ponto de interrogação no texto ao vivo. Quando alguém pede para você ligar de volta em um horário, a Lina propõe o lembrete também nesses dois idiomas (macOS 26, chip da Apple, Lina Pro).</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.5.0’daki yenilikler</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.6.0</h3>
 <ul>
-<li><b>Türkçe, Felemenkçe ve Rusça: anlaşılır ve yazıya dökülür.</b> Lina artık tanımadığınız kişilere kim olduklarını bu üç dilde de soruyor, görüşmeyi canlı olarak yazıyor, mesajları ve kayıtları yazıya döküyor. Lehçe, İsveççe, Danca ve Ukraynaca gibi yirmi kadar dil daha eklendi. Her zamanki gibi her şey Mac’inizde gerçekleşir (macOS 26, Apple çip, Lina Pro).</li>
-<li><b>Soru her zaman sorulur.</b> macOS her uygulamaya aynı anda beş tanıma dili verir. Daha fazlasını kullanırsanız Lina, arayanlara soru sorduğu dili korur.</li>
-<li><b>Daha düzenli bir kenar çubuğu.</b> Çok sayıda hat ve favoriniz varsa adları artık en altta “Lina” yazısının arkasından görünmüyor.</li>
+<li><b>Lina говорит по-польски и по-украински.</b> Меню, настройки, уведомления и фразы для звонящих: теперь Lina доступна на одиннадцати языках. Она следует языку вашего Mac или языку, который вы выберете в Настройках, «Основные».</li>
+<li><b>Вопрос выглядит как вопрос.</b> В польском и украинском предложение, которое начинается с «czy» или «чи», в живом тексте заканчивается вопросительным знаком. Если собеседник просит перезвонить в определённое время, Lina предложит напоминание и на этих двух языках (macOS 26, чип Apple, Lina Pro).</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.5.0/Lina-2.5.0.dmg" length="12994587" type="application/octet-stream" sparkle:edSignature="sdTKbJo9ufLz14jpuoPlx2G+of6DzVeEjXDSUr5RpM2SCmycBcMNflgvQUIuNnrJLaY2MgCHOjiYTfcAomxLDg=="/>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.6.0 ile gelen yenilikler</h3>
+<ul>
+<li><b>Lina artık Lehçe ve Ukraynaca konuşuyor.</b> Menüler, ayarlar, bildirimler ve arayanlara söylenen cümleler: Lina artık on bir dilde. Mac’inizin dilini ya da Ayarlar, Genel bölümünde seçtiğiniz dili izler.</li>
+<li><b>Soru, soru gibi okunuyor.</b> Lehçe ve Ukraynacada “czy” ya da “чи” ile başlayan bir cümle canlı metinde soru işaretiyle biter. Arayan kişi belirli bir saatte geri aranmak istediğinde Lina bu iki dilde de hatırlatma önerir (macOS 26, Apple çip, Lina Pro).</li>
+</ul>]]></description>
+            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.6.0</h3>
+<ul>
+<li><b>Lina розмовляє українською та польською.</b> Меню, параметри, сповіщення та фрази для тих, хто телефонує: тепер Lina доступна одинадцятьма мовами. Вона використовує мову вашого Mac або ту, яку ви виберете в Параметрах, «Загальні».</li>
+<li><b>Запитання має вигляд запитання.</b> У тексті наживо речення, що починається з «чи» або «czy», закінчується знаком питання. Коли співрозмовник просить передзвонити о певній годині, Lina пропонує нагадування також українською та польською (macOS 26, чип Apple, Lina Pro).</li>
+</ul>]]></description>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.6.0/Lina-2.6.0.dmg" length="13113662" type="application/octet-stream" sparkle:edSignature="vTLI0Z2GcWxNYu7kzB5wUpXGaWEMeO9q7jKbVaDsMCbubfit7i2kywr3YqVLOmEYOFd176f5Xfr1bWJDpG/vAg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.5.0/Lina66-65.delta" sparkle:deltaFrom="65" length="1063398" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="vUksTB8ctYBj04tQoS/oN3Rm3FYW1USwtFQRtFkL+q6qwCpAHDZgVpCbkibMkXhCtzN9EoOwvsxYolOZELHxBQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.6.0/Lina67-66.delta" sparkle:deltaFrom="66" length="950038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OLLV8lKp7JwANcjweGyxBP0mHVvAsdvAPNsUmHp+p65X3WMEV/OG9sjXOf5PUbwkz9UiD1+FCoIbpN8WHKKKAQ=="/>
             </sparkle:deltas>
         </item>
     </channel>
