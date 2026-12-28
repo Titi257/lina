@@ -3,81 +3,81 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.8.0</title>
-            <pubDate>Mon, 28 Dec 2026 14:53:31 +0100</pubDate>
+            <title>2.9.0</title>
+            <pubDate>Mon, 28 Dec 2026 19:41:25 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>72</sparkle:version>
-            <sparkle:shortVersionString>2.8.0</sparkle:shortVersionString>
+            <sparkle:version>73</sparkle:version>
+            <sparkle:shortVersionString>2.9.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.8.0</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.9.0</h3>
 <ul>
-<li><b>Your own voice on the answering machine.</b> Record the invitation to leave a message, and the question put to unknown callers, in Settings, Answering. Lina adds the tone after the invitation. The recording stays on your Mac.</li>
-<li><b>More natural voices, one click away.</b> “Download more voices…” opens the right page of System Settings. Apple's voices are free, and a new one appears in Lina as soon as it is downloaded.</li>
-<li><b>The sentences you can change now look like it.</b> They could already be edited, but nothing showed it. They now have a frame.</li>
+<li><b>Export your contacts.</b> A new button beside the import saves Lina's contacts to a CSV file that any address book can read, and that Lina can import again.</li>
+<li><b>A backup of everything.</b> Settings, General, “Back Up…”: your settings, accounts, contacts, blocked numbers, extensions and recorded announcements in a single file. “Restore…” puts them back, on this Mac or on a new one, without deleting anything. Passwords are never in the file: Lina asks for them when you restore.</li>
+<li><b>Fixed: backing up the accounts.</b> “Back up accounts…” failed when a line had “Declining a call stops it on all my phones” switched on.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.8.0</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.9.0</h3>
 <ul>
-<li><b>Ihre eigene Stimme auf dem Anrufbeantworter.</b> Nehmen Sie die Bitte um eine Nachricht und die Frage an unbekannte Anrufer in den Einstellungen unter „Anrufbeantworter“ auf. Lina fügt danach den Signalton hinzu. Die Aufnahme bleibt auf Ihrem Mac.</li>
-<li><b>Natürlichere Stimmen mit einem Klick.</b> „Weitere Stimmen laden …“ öffnet die richtige Seite der Systemeinstellungen. Die Stimmen von Apple sind kostenlos, und eine neue Stimme erscheint in Lina, sobald sie geladen ist.</li>
-<li><b>Änderbare Sätze sind jetzt als solche zu erkennen.</b> Sie ließen sich schon bearbeiten, aber nichts wies darauf hin. Jetzt haben sie einen Rahmen.</li>
+<li><b>Kontakte exportieren.</b> Eine neue Taste neben dem Import sichert die Kontakte von Lina in einer CSV-Datei, die jedes Adressbuch lesen und Lina wieder importieren kann.</li>
+<li><b>Eine Sicherung für alles.</b> Einstellungen, Allgemein, „Sichern…“: Einstellungen, Accounts, Kontakte, blockierte Nummern, Nebenstellen und aufgenommene Ansagen in einer einzigen Datei. „Wiederherstellen…“ bringt sie zurück, auf diesem oder einem neuen Mac, ohne etwas zu löschen. Passwörter stehen nie in der Datei: Lina fragt beim Wiederherstellen danach.</li>
+<li><b>Behoben: Sicherung der Accounts.</b> „Konten sichern…“ schlug fehl, wenn bei einer Leitung „Abgelehnte Anrufe auf allen meinen Telefonen beenden“ eingeschaltet war.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.8.0</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.9.0</h3>
 <ul>
-<li><b>Tu propia voz en el contestador.</b> Graba la invitación a dejar un mensaje, y la pregunta a los desconocidos, en Ajustes, Contestador. Lina añade la señal después de la invitación. La grabación se queda en tu Mac.</li>
-<li><b>Voces más naturales, a un clic.</b> «Descargar más voces…» abre la página correcta de Ajustes del Sistema. Las voces de Apple son gratuitas, y una voz nueva aparece en Lina en cuanto se descarga.</li>
-<li><b>Las frases que puedes cambiar ahora se notan.</b> Ya se podían editar, pero nada lo indicaba. Ahora tienen un marco.</li>
+<li><b>Exporta tus contactos.</b> Un nuevo botón junto a la importación guarda los contactos de Lina en un archivo CSV que cualquier agenda puede leer y que Lina puede volver a importar.</li>
+<li><b>Una copia de seguridad completa.</b> Ajustes, General, «Guardar copia…»: tus ajustes, cuentas, contactos, números bloqueados, extensiones y locuciones grabadas en un solo archivo. «Restaurar…» los recupera, en este Mac o en otro, sin eliminar nada. Las contraseñas nunca están en el archivo: Lina las pide al restaurar.</li>
+<li><b>Corregido: la copia de las cuentas.</b> «Guardar copia de las cuentas…» fallaba cuando una línea tenía activado «Rechazar una llamada la detiene en todos mis teléfonos».</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.8.0</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.9.0</h3>
 <ul>
-<li><b>Votre propre voix sur le répondeur.</b> Enregistrez l'invitation à laisser un message, et la question posée aux inconnus, dans Préférences, Répondeur. Lina ajoute le bip après l'invitation. L'enregistrement reste sur votre Mac.</li>
-<li><b>Des voix plus naturelles, en un clic.</b> « Télécharger d'autres voix… » ouvre la bonne page des Réglages Système. Les voix d'Apple sont gratuites, et une nouvelle voix apparaît dans Lina dès qu'elle est téléchargée.</li>
-<li><b>Les phrases modifiables se voient enfin.</b> Elles pouvaient déjà être changées, mais rien ne le montrait. Elles ont maintenant un cadre.</li>
+<li><b>Exportez vos contacts.</b> Un nouveau bouton, à côté de l'import, enregistre les contacts de Lina dans un fichier CSV que tout carnet d'adresses sait lire, et que Lina sait reprendre.</li>
+<li><b>Une sauvegarde complète.</b> Préférences, Général, « Sauvegarder… » : vos réglages, comptes, contacts, numéros bloqués, postes et annonces enregistrées dans un seul fichier. « Restaurer… » les remet en place, sur ce Mac ou sur un autre, sans rien supprimer. Les mots de passe ne sont jamais dans le fichier : Lina les demande à la restauration.</li>
+<li><b>Corrigé : la sauvegarde des comptes.</b> « Sauvegarder les comptes… » échouait quand « Refuser un appel l'arrête sur tous mes téléphones » était activé sur une ligne.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.8.0</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.9.0</h3>
 <ul>
-<li><b>La tua voce in segreteria.</b> Registra l'invito a lasciare un messaggio, e la domanda agli sconosciuti, in Impostazioni, Segreteria. Lina aggiunge il segnale acustico dopo l'invito. La registrazione resta sul tuo Mac.</li>
-<li><b>Voci più naturali, con un clic.</b> «Scarica altre voci…» apre la pagina giusta di Impostazioni di Sistema. Le voci di Apple sono gratuite, e una nuova voce compare in Lina appena scaricata.</li>
-<li><b>Le frasi modificabili ora si riconoscono.</b> Si potevano già cambiare, ma niente lo indicava. Ora hanno una cornice.</li>
+<li><b>Esporta i tuoi contatti.</b> Un nuovo pulsante accanto all'importazione salva i contatti di Lina in un file CSV che qualsiasi rubrica può leggere e che Lina può importare di nuovo.</li>
+<li><b>Un backup di tutto.</b> Impostazioni, Generali, «Salva copia…»: impostazioni, account, contatti, numeri bloccati, interni e annunci registrati in un solo file. «Ripristina…» li rimette a posto, su questo Mac o su un altro, senza eliminare nulla. Le password non sono mai nel file: Lina le chiede al momento del ripristino.</li>
+<li><b>Corretto: il backup degli account.</b> «Salva copia degli account…» non riusciva quando su una linea era attivo «Rifiutare una chiamata la ferma su tutti i miei telefoni».</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.8.0</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.9.0</h3>
 <ul>
-<li><b>Je eigen stem op het antwoordapparaat.</b> Spreek de uitnodiging om een bericht achter te laten, en de vraag aan onbekende bellers, in bij Instellingen, Antwoordapparaat. Lina voegt de pieptoon na de uitnodiging toe. De opname blijft op je Mac.</li>
-<li><b>Natuurlijkere stemmen, met één klik.</b> ‘Download meer stemmen…’ opent de juiste pagina van Systeeminstellingen. De stemmen van Apple zijn gratis, en een nieuwe stem verschijnt in Lina zodra die is gedownload.</li>
-<li><b>Zinnen die je kunt aanpassen, zijn nu herkenbaar.</b> Je kon ze al wijzigen, maar niets liet dat zien. Nu hebben ze een kader.</li>
+<li><b>Exporteer je contacten.</b> Een nieuwe knop naast het importeren bewaart de contacten van Lina in een CSV-bestand dat elk adresboek kan lezen en dat Lina weer kan importeren.</li>
+<li><b>Een reservekopie van alles.</b> Instellingen, Algemeen, ‘Reservekopie maken…’: je instellingen, accounts, contacten, geblokkeerde nummers, toestellen en ingesproken teksten in één bestand. ‘Terugzetten…’ zet ze terug, op deze Mac of op een andere, zonder iets te verwijderen. Wachtwoorden staan nooit in het bestand: Lina vraagt erom bij het terugzetten.</li>
+<li><b>Opgelost: reservekopie van de accounts.</b> ‘Accounts bewaren…’ mislukte als bij een lijn ‘Een oproep weigeren stopt hem op al mijn telefoons’ aanstond.</li>
 </ul>]]></description>
-            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.8.0</h3>
+            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.9.0</h3>
 <ul>
-<li><b>Twój własny głos w sekretarce.</b> Nagraj prośbę o zostawienie wiadomości i pytanie do nieznanych osób w Ustawieniach, w części Sekretarka. Lina dodaje sygnał po zaproszeniu. Nagranie zostaje na Twoim Macu.</li>
-<li><b>Bardziej naturalne głosy jednym kliknięciem.</b> „Pobierz więcej głosów…” otwiera właściwą stronę Ustawień systemowych. Głosy Apple są bezpłatne, a nowy głos pojawia się w aplikacji Lina zaraz po pobraniu.</li>
-<li><b>Zdania, które można zmienić, są teraz widoczne.</b> Można je było edytować już wcześniej, ale nic na to nie wskazywało. Teraz mają ramkę.</li>
+<li><b>Eksport kontaktów.</b> Nowy przycisk obok importu zapisuje kontakty aplikacji Lina w pliku CSV, który odczyta każda książka adresowa i który Lina może ponownie zaimportować.</li>
+<li><b>Kopia zapasowa wszystkiego.</b> Ustawienia, Ogólne, „Utwórz kopię…”: ustawienia, konta, kontakty, zablokowane numery, numery wewnętrzne i nagrane zapowiedzi w jednym pliku. „Przywróć…” przywraca je na tym lub innym Macu, niczego nie usuwając. Haseł nigdy nie ma w pliku: Lina pyta o nie przy przywracaniu.</li>
+<li><b>Naprawiono: kopia kont.</b> Polecenie „Zachowaj kopię kont…” nie działało, gdy dla linii włączono „Odrzucenie połączenia kończy dzwonienie na wszystkich moich telefonach”.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.8.0</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.9.0</h3>
 <ul>
-<li><b>Sua própria voz na secretária.</b> Grave o convite para deixar uma mensagem, e a pergunta feita a desconhecidos, em Ajustes, Secretária. A Lina acrescenta o sinal depois do convite. A gravação fica no seu Mac.</li>
-<li><b>Vozes mais naturais, com um clique.</b> “Baixar outras vozes…” abre a página certa dos Ajustes do Sistema. As vozes da Apple são gratuitas, e uma voz nova aparece na Lina assim que é baixada.</li>
-<li><b>As frases que você pode mudar agora são visíveis.</b> Já era possível editá-las, mas nada mostrava isso. Agora elas têm uma moldura.</li>
+<li><b>Exporte seus contatos.</b> Um novo botão ao lado da importação salva os contatos da Lina em um arquivo CSV que qualquer agenda consegue ler e que a Lina pode importar de novo.</li>
+<li><b>Um backup de tudo.</b> Ajustes, Geral, “Fazer backup…”: seus ajustes, contas, contatos, números bloqueados, ramais e mensagens gravadas em um único arquivo. “Restaurar…” traz tudo de volta, neste Mac ou em outro, sem apagar nada. As senhas nunca ficam no arquivo: a Lina as pede ao restaurar.</li>
+<li><b>Corrigido: o backup das contas.</b> “Fazer backup das contas…” falhava quando “Recusar uma chamada a encerra em todos os meus telefones” estava ativado em uma linha.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.8.0</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.9.0</h3>
 <ul>
-<li><b>Ваш собственный голос на автоответчике.</b> Запишите приглашение оставить сообщение и вопрос незнакомым абонентам в разделе «Настройки», «Автоответчик». Lina добавит сигнал после приглашения. Запись остаётся на вашем Mac.</li>
-<li><b>Более естественные голоса в один щелчок.</b> Кнопка «Загрузить другие голоса…» открывает нужную страницу Системных настроек. Голоса Apple бесплатны, и новый голос появляется в Lina сразу после загрузки.</li>
-<li><b>Фразы, которые можно изменить, теперь заметны.</b> Их и раньше можно было редактировать, но ничто на это не указывало. Теперь у них есть рамка.</li>
+<li><b>Экспорт контактов.</b> Новая кнопка рядом с импортом сохраняет контакты Lina в файл CSV, который прочитает любая адресная книга и который Lina может импортировать снова.</li>
+<li><b>Резервная копия всего.</b> Настройки, Основные, «Создать копию…»: настройки, учётные записи, контакты, заблокированные номера, добавочные и записанные вами сообщения в одном файле. «Восстановить…» вернёт их на этот или другой Mac, ничего не удаляя. Паролей в файле никогда нет: Lina спросит их при восстановлении.</li>
+<li><b>Исправлено: копия учётных записей.</b> Команда «Создать копию учётных записей…» не срабатывала, если для линии был включён параметр «Отклонённый вызов завершается на всех моих телефонах».</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.8.0 yenilikleri</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.9.0'daki yenilikler</h3>
 <ul>
-<li><b>Telesekreterde kendi sesiniz.</b> Mesaj bırakma davetini ve tanınmayan arayanlara sorulan soruyu Ayarlar, Telesekreter bölümünde kaydedin. Lina davetin ardından sinyal sesini ekler. Kayıt Mac'inizde kalır.</li>
-<li><b>Daha doğal sesler bir tık uzakta.</b> “Başka sesler indir…” Sistem Ayarları'nın doğru sayfasını açar. Apple'ın sesleri ücretsizdir ve yeni bir ses indirilir indirilmez Lina'da görünür.</li>
-<li><b>Değiştirebileceğiniz cümleler artık belli oluyor.</b> Zaten düzenlenebiliyorlardı ama bunu gösteren bir şey yoktu. Artık bir çerçeveleri var.</li>
+<li><b>Kişilerinizi dışa aktarın.</b> İçe aktarma düğmesinin yanındaki yeni düğme, Lina'nın kişilerini her adres defterinin okuyabildiği ve Lina'nın yeniden içe aktarabildiği bir CSV dosyasına kaydeder.</li>
+<li><b>Her şeyin yedeği.</b> Ayarlar, Genel, “Yedekle…”: ayarlarınız, hesaplarınız, kişileriniz, engellenen numaralar, dahililer ve kaydettiğiniz anonslar tek bir dosyada. “Geri yükle…” hiçbir şeyi silmeden hepsini bu Mac'e veya yeni bir Mac'e geri getirir. Parolalar dosyada asla yer almaz: Lina geri yüklerken bunları sorar.</li>
+<li><b>Düzeltildi: hesapların yedeklenmesi.</b> Bir hatta “Bir aramayı reddetmek onu tüm telefonlarımda sonlandırır” açıkken “Hesapları yedekle…” başarısız oluyordu.</li>
 </ul>]]></description>
-            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.8.0</h3>
+            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.9.0</h3>
 <ul>
-<li><b>Ваш власний голос на автовідповідачі.</b> Запишіть запрошення залишити повідомлення та запитання незнайомим абонентам у розділі «Параметри», «Автовідповідач». Lina додасть сигнал після запрошення. Запис залишається на вашому Mac.</li>
-<li><b>Природніші голоси одним клацанням.</b> Кнопка «Завантажити інші голоси…» відкриває потрібну сторінку Системних параметрів. Голоси Apple безкоштовні, і новий голос з’являється в Lina одразу після завантаження.</li>
-<li><b>Фрази, які можна змінити, тепер помітні.</b> Їх і раніше можна було редагувати, але ніщо на це не вказувало. Тепер вони мають рамку.</li>
+<li><b>Експорт контактів.</b> Нова кнопка поруч з імпортом зберігає контакти Lina у файл CSV, який прочитає будь-яка адресна книга і який Lina може імпортувати знову.</li>
+<li><b>Резервна копія всього.</b> Параметри, Загальні, «Створити копію…»: параметри, облікові записи, контакти, заблоковані номери, внутрішні номери й записані вами фрази в одному файлі. «Відновити…» поверне їх на цей або інший Mac, нічого не видаляючи. Паролів у файлі ніколи немає: Lina запитає їх під час відновлення.</li>
+<li><b>Виправлено: копія облікових записів.</b> Команда «Зберегти копію облікових записів…» не спрацьовувала, якщо для лінії було ввімкнено «Відхилений виклик завершується на всіх моїх телефонах».</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.8.0/Lina-2.8.0.dmg" length="13553021" type="application/octet-stream" sparkle:edSignature="KIY25Yh/NmiecBKrEysIg6GXxQo8rN37uYCDZCxNm2w4541Bs7QA9XGw+/BcjwzHWNCEn5IFmEQqko2XmG1JAw=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.9.0/Lina-2.9.0.dmg" length="13756566" type="application/octet-stream" sparkle:edSignature="7bSTX7B1HqlaFBT/f4Z4XpT+/xrOXCV/qggZXfuzW8UEATemud8XULzp3ka/TAj7n/nnzWS7tkxuXX+TY2/uAg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.8.0/Lina72-71.delta" sparkle:deltaFrom="71" length="1157750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cLrgEzztdntN1Jgzdo3hSvXkl77YUOVnKgY33+dNhozUR21iHd6/BFmoSZmbex3bBCTdDIilNhtThF275VssAw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.9.0/Lina73-72.delta" sparkle:deltaFrom="72" length="1351986" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="8XZ0PGXphy4ECZz+g/W9Ay5JL3/tVH3ESOMt5TDqLHVKradeyg9EGTcQxA8yFHxd2rbqwMl9eAhFrra9GlMlBw=="/>
             </sparkle:deltas>
         </item>
     </channel>
