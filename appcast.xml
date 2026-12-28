@@ -3,114 +3,81 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.7.0</title>
-            <pubDate>Mon, 28 Dec 2026 09:33:48 +0100</pubDate>
+            <title>2.7.1</title>
+            <pubDate>Mon, 28 Dec 2026 10:49:50 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>69</sparkle:version>
-            <sparkle:shortVersionString>2.7.0</sparkle:shortVersionString>
+            <sparkle:version>71</sparkle:version>
+            <sparkle:shortVersionString>2.7.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.7.0</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.7.1</h3>
 <ul>
-<li><b>A line refused by mistake comes back by itself.</b> After a change of network or a wake from sleep, some providers could refuse a password that was right, and the line stayed offline. Lina now avoids that refusal. If it still happens, she tries again after 2 minutes, 15 minutes, then an hour, and a notification tells you that the line no longer receives calls.</li>
-<li><b>Your calls logged in your CRM (Lina Pro).</b> When a call ends, Lina writes it on the contact's record in HubSpot or Pipedrive, with its length, your note and the summary. She can also send a message to Zapier, Make or n8n. Everything goes straight from your Mac, never the recording or the transcript. Turn it on in Settings, General.</li>
-<li><b>Lina in the Shortcuts app and in Focus.</b> Call, answer, hang up, turn on Do Not Disturb, record (Lina Pro) or get the last call from a shortcut. A Focus can also refuse calls, in System Settings, Focus.</li>
-<li><b>The trial starts with your first line.</b> The 14 days of Lina Pro no longer run from the first launch, so you can wait for your provider's details. Lina tells you before they end.</li>
-<li><b>Monitored extensions on more phone systems.</b> Lina understands the state of extensions as FreeSWITCH, Kamailio and OpenSIPS announce it (Lina Pro).</li>
-<li><b>Display fixed on macOS 15.</b> The sidebar is back to its full width, and the explanations in the settings are back in place.</li>
+<li><b>Pipedrive gets all your calls again.</b> A call without a note was refused by Pipedrive. Those of the last seven days still waiting are sent by themselves after the update. A contact deleted from Pipedrive is no longer taken for the right one.</li>
+<li><b>HubSpot and the legal basis.</b> An account with its GDPR settings on refused the contacts Lina created. Choose the legal basis in Settings, General.</li>
+<li><b>Short numbers are recognised.</b> A call from Belgium, Denmark or Norway shows your contact's name, finds its record in the CRM and follows the block list, with or without the country code.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.7.0</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.7.1</h3>
 <ul>
-<li><b>Eine irrtümlich abgewiesene Leitung kommt von selbst zurück.</b> Nach einem Netzwerkwechsel oder dem Ruhezustand konnten manche Anbieter ein richtiges Passwort ablehnen, und die Leitung blieb offline. Lina vermeidet diese Ablehnung nun. Kommt sie trotzdem vor, versucht Lina es nach 2 Minuten, 15 Minuten und einer Stunde erneut, und eine Mitteilung sagt Ihnen, dass die Leitung keine Anrufe mehr empfängt.</li>
-<li><b>Ihre Anrufe im CRM (Lina Pro).</b> Am Ende eines Anrufs trägt Lina ihn beim Kontakt in HubSpot oder Pipedrive ein, mit Dauer, Ihrer Notiz und der Zusammenfassung. Sie kann auch eine Nachricht an Zapier, Make oder n8n senden. Alles geht direkt von Ihrem Mac aus, niemals die Aufnahme oder das Transkript. Einzuschalten unter Einstellungen, Allgemein.</li>
-<li><b>Lina in der Kurzbefehle-App und im Fokus.</b> Anrufen, annehmen, auflegen, Nicht stören einschalten, aufnehmen (Lina Pro) oder den letzten Anruf abrufen, alles per Kurzbefehl. Ein Fokus kann auch Anrufe ablehnen, in den Systemeinstellungen unter Fokus.</li>
-<li><b>Die Testphase beginnt mit Ihrer ersten Leitung.</b> Die 14 Tage Lina Pro laufen nicht mehr ab dem ersten Start, Sie können also auf die Zugangsdaten Ihres Anbieters warten. Lina sagt Ihnen vor dem Ende Bescheid.</li>
-<li><b>Überwachte Nebenstellen an mehr Telefonanlagen.</b> Lina versteht den Status der Nebenstellen so, wie FreeSWITCH, Kamailio und OpenSIPS ihn melden (Lina Pro).</li>
-<li><b>Darstellung unter macOS 15 korrigiert.</b> Die Seitenleiste hat wieder ihre volle Breite, und die Erklärungen in den Einstellungen stehen wieder am richtigen Platz.</li>
+<li><b>Pipedrive erhält wieder alle Ihre Anrufe.</b> Ein Anruf ohne Notiz wurde von Pipedrive abgelehnt. Wartende Anrufe der letzten sieben Tage werden nach dem Update von selbst gesendet. Ein in Pipedrive gelöschter Kontakt wird nicht mehr für den richtigen gehalten.</li>
+<li><b>HubSpot und die Rechtsgrundlage.</b> Ein Konto mit aktiven DSGVO-Einstellungen lehnte die von Lina angelegten Kontakte ab. Wählen Sie die Rechtsgrundlage unter Einstellungen, Allgemein.</li>
+<li><b>Kurze Nummern werden erkannt.</b> Ein Anruf aus Belgien, Dänemark oder Norwegen zeigt den Namen Ihres Kontakts, findet seinen Eintrag im CRM und beachtet die Sperrliste, mit oder ohne Ländervorwahl.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.7.0</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.7.1</h3>
 <ul>
-<li><b>Una línea rechazada por error vuelve sola.</b> Tras un cambio de red o al salir del reposo, algunos operadores podían rechazar una contraseña correcta, y la línea se quedaba sin conexión. Lina evita ese rechazo. Si ocurre de todos modos, vuelve a intentarlo a los 2 minutos, a los 15 minutos y a la hora, y una notificación te avisa de que la línea ya no recibe llamadas.</li>
-<li><b>Tus llamadas registradas en tu CRM (Lina Pro).</b> Al terminar una llamada, Lina la escribe en la ficha del contacto en HubSpot o Pipedrive, con su duración, tu nota y el resumen. También puede enviar un mensaje a Zapier, Make o n8n. Todo sale directamente de tu Mac, nunca la grabación ni la transcripción. Se activa en Ajustes, General.</li>
-<li><b>Lina en la app Atajos y en Concentración.</b> Llamar, responder, colgar, activar No molestar, grabar (Lina Pro) o recuperar la última llamada desde un atajo. Un modo de concentración también puede rechazar las llamadas, en Ajustes del Sistema, Concentración.</li>
-<li><b>La prueba empieza con tu primera línea.</b> Los 14 días de Lina Pro ya no cuentan desde la primera apertura, así que puedes esperar los datos de tu operador. Lina te avisa antes de que terminen.</li>
-<li><b>Extensiones supervisadas con más centralitas.</b> Lina entiende el estado de las extensiones tal como lo anuncian FreeSWITCH, Kamailio y OpenSIPS (Lina Pro).</li>
-<li><b>Visualización corregida en macOS 15.</b> La barra lateral recupera su ancho, y las explicaciones de los ajustes su lugar.</li>
+<li><b>Pipedrive vuelve a recibir todas tus llamadas.</b> Pipedrive rechazaba una llamada sin nota. Las de los últimos siete días que quedaron en espera se envían solas tras la actualización. Un contacto eliminado de Pipedrive ya no se toma por el correcto.</li>
+<li><b>HubSpot y la base legal.</b> Una cuenta con los ajustes de RGPD activos rechazaba los contactos creados por Lina. Elige la base legal en Ajustes, General.</li>
+<li><b>Los números cortos se reconocen.</b> Una llamada de Bélgica, Dinamarca o Noruega muestra el nombre de tu contacto, encuentra su ficha en el CRM y respeta la lista de bloqueo, con o sin el prefijo del país.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.7.0</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.7.1</h3>
 <ul>
-<li><b>Une ligne refusée par erreur revient toute seule.</b> Après un changement de réseau ou une sortie de veille, certains opérateurs pouvaient refuser un mot de passe pourtant juste, et la ligne restait hors ligne. Lina évite ce refus. S'il arrive quand même, elle réessaie après 2 minutes, 15 minutes puis une heure, et une notification vous dit que la ligne ne reçoit plus d'appels.</li>
-<li><b>Vos appels notés dans votre CRM (Lina Pro).</b> À la fin d'un appel, Lina l'écrit sur la fiche du contact dans HubSpot ou Pipedrive, avec sa durée, votre note et le résumé. Elle peut aussi envoyer un message à Zapier, Make ou n8n. Tout part directement de votre Mac, jamais l'enregistrement ni la transcription. À activer dans Préférences, Général.</li>
-<li><b>Lina dans l'app Raccourcis et dans Concentration.</b> Appeler, répondre, raccrocher, passer en Ne pas déranger, enregistrer (Lina Pro) ou retrouver le dernier appel depuis un raccourci. Un mode Concentration peut aussi refuser les appels, dans Réglages Système, Concentration.</li>
-<li><b>L'essai commence avec votre première ligne.</b> Les 14 jours de Lina Pro ne partent plus de la première ouverture, vous pouvez donc attendre les identifiants de votre opérateur. Lina vous prévient avant la fin.</li>
-<li><b>Postes supervisés avec plus de standards.</b> Lina comprend l'état des postes tel que l'annoncent FreeSWITCH, Kamailio et OpenSIPS (Lina Pro).</li>
-<li><b>Affichage corrigé sous macOS 15.</b> La barre latérale retrouve sa largeur, et les explications des réglages leur place.</li>
+<li><b>Pipedrive reçoit de nouveau tous vos appels.</b> Un appel sans note était refusé par Pipedrive. Ceux des sept derniers jours restés en attente partent tout seuls après la mise à jour. Un contact supprimé de Pipedrive n'est plus pris pour le bon.</li>
+<li><b>HubSpot et la base légale.</b> Un compte aux réglages RGPD actifs refusait les contacts créés par Lina. Choisissez la base légale dans Préférences, Général.</li>
+<li><b>Les numéros courts sont reconnus.</b> Un appel de Belgique, du Danemark ou de Norvège affiche le nom de votre contact, retrouve sa fiche dans le CRM et respecte la liste noire, avec ou sans l'indicatif du pays.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.7.0</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.7.1</h3>
 <ul>
-<li><b>Una linea rifiutata per errore torna da sola.</b> Dopo un cambio di rete o al risveglio dallo stop, alcuni operatori potevano rifiutare una password corretta, e la linea restava offline. Lina ora evita questo rifiuto. Se succede comunque, riprova dopo 2 minuti, 15 minuti e un'ora, e una notifica ti dice che la linea non riceve più chiamate.</li>
-<li><b>Le tue chiamate annotate nel CRM (Lina Pro).</b> Alla fine di una chiamata, Lina la scrive nella scheda del contatto in HubSpot o Pipedrive, con la durata, la tua nota e il riassunto. Può anche inviare un messaggio a Zapier, Make o n8n. Tutto parte direttamente dal tuo Mac, mai la registrazione né la trascrizione. Si attiva in Impostazioni, Generali.</li>
-<li><b>Lina nell'app Comandi Rapidi e in Full immersion.</b> Chiamare, rispondere, riagganciare, attivare Non disturbare, registrare (Lina Pro) o ritrovare l'ultima chiamata da un comando rapido. Una Full immersion può anche rifiutare le chiamate, in Impostazioni di Sistema, Full immersion.</li>
-<li><b>La prova comincia con la tua prima linea.</b> I 14 giorni di Lina Pro non partono più dalla prima apertura, quindi puoi aspettare i dati del tuo operatore. Lina ti avvisa prima della fine.</li>
-<li><b>Interni monitorati con più centralini.</b> Lina capisce lo stato degli interni così come lo annunciano FreeSWITCH, Kamailio e OpenSIPS (Lina Pro).</li>
-<li><b>Visualizzazione corretta su macOS 15.</b> La barra laterale ritrova la sua larghezza, e le spiegazioni delle impostazioni il loro posto.</li>
+<li><b>Pipedrive riceve di nuovo tutte le tue chiamate.</b> Pipedrive rifiutava una chiamata senza nota. Quelle degli ultimi sette giorni rimaste in attesa partono da sole dopo l'aggiornamento. Un contatto eliminato da Pipedrive non viene più scambiato per quello giusto.</li>
+<li><b>HubSpot e la base giuridica.</b> Un account con le impostazioni GDPR attive rifiutava i contatti creati da Lina. Scegli la base giuridica in Impostazioni, Generali.</li>
+<li><b>I numeri corti sono riconosciuti.</b> Una chiamata dal Belgio, dalla Danimarca o dalla Norvegia mostra il nome del tuo contatto, ritrova la sua scheda nel CRM e rispetta la lista dei numeri bloccati, con o senza il prefisso del paese.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.7.0</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.7.1</h3>
 <ul>
-<li><b>Een ten onrechte geweigerde lijn komt vanzelf terug.</b> Na een netwerkwissel of na de sluimerstand konden sommige providers een juist wachtwoord weigeren, en dan bleef de lijn offline. Lina voorkomt die weigering nu. Gebeurt het toch, dan probeert ze het opnieuw na 2 minuten, 15 minuten en een uur, en een melding vertelt je dat de lijn geen gesprekken meer ontvangt.</li>
-<li><b>Je gesprekken in je CRM (Lina Pro).</b> Na afloop van een gesprek schrijft Lina het bij het contact in HubSpot of Pipedrive, met de duur, je notitie en de samenvatting. Ze kan ook een bericht sturen naar Zapier, Make of n8n. Alles gaat rechtstreeks vanaf je Mac, nooit de opname of de transcriptie. Zet het aan bij Instellingen, Algemeen.</li>
-<li><b>Lina in de Opdrachten-app en in Focus.</b> Bellen, opnemen, ophangen, Niet storen aanzetten, een opname maken (Lina Pro) of het laatste gesprek ophalen met een opdracht. Een focus kan ook gesprekken weigeren, bij Systeeminstellingen, Focus.</li>
-<li><b>De proefperiode begint met je eerste lijn.</b> De 14 dagen Lina Pro lopen niet meer vanaf de eerste start, dus je kunt rustig wachten op de gegevens van je provider. Lina waarschuwt je voordat ze voorbij zijn.</li>
-<li><b>Bewaakte toestellen op meer telefooncentrales.</b> Lina begrijpt de status van toestellen zoals FreeSWITCH, Kamailio en OpenSIPS die melden (Lina Pro).</li>
-<li><b>Weergave hersteld op macOS 15.</b> De navigatiekolom heeft weer zijn volle breedte, en de uitleg bij de instellingen staat weer op zijn plaats.</li>
+<li><b>Pipedrive ontvangt weer al je gesprekken.</b> Pipedrive weigerde een gesprek zonder notitie. Gesprekken van de laatste zeven dagen die nog wachtten, worden na de update vanzelf verstuurd. Een contact dat uit Pipedrive is verwijderd, wordt niet meer voor het juiste aangezien.</li>
+<li><b>HubSpot en de rechtsgrond.</b> Een account met de AVG-instellingen aan weigerde de contacten die Lina aanmaakte. Kies de rechtsgrond bij Instellingen, Algemeen.</li>
+<li><b>Korte nummers worden herkend.</b> Een gesprek uit België, Denemarken of Noorwegen toont de naam van je contact, vindt de kaart in het CRM en volgt de blokkeerlijst, met of zonder landnummer.</li>
 </ul>]]></description>
-            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.7.0</h3>
+            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.7.1</h3>
 <ul>
-<li><b>Linia odrzucona przez pomyłkę wraca sama.</b> Po zmianie sieci lub wybudzeniu Maca niektórzy operatorzy mogli odrzucić poprawne hasło i linia pozostawała offline. Lina teraz unika takiej odmowy. Jeśli mimo to do niej dojdzie, spróbuje ponownie po 2 minutach, 15 minutach i godzinie, a powiadomienie poinformuje, że linia nie odbiera już połączeń.</li>
-<li><b>Twoje połączenia w CRM (Lina Pro).</b> Po zakończeniu rozmowy Lina zapisuje ją na karcie kontaktu w HubSpot lub Pipedrive, z czasem trwania, Twoją notatką i streszczeniem. Może też wysłać wiadomość do Zapier, Make lub n8n. Wszystko wychodzi prosto z Twojego Maca, nigdy nagranie ani transkrypcja. Włączysz to w Ustawieniach, Ogólne.</li>
-<li><b>Lina w aplikacji Skróty i w trybie Skupienie.</b> Zadzwoń, odbierz, rozłącz się, włącz tryb Nie przeszkadzać, nagraj rozmowę (Lina Pro) lub sprawdź ostatnie połączenie za pomocą skrótu. Tryb skupienia może też odrzucać połączenia, w Ustawieniach systemowych, Skupienie.</li>
-<li><b>Okres próbny zaczyna się od pierwszej linii.</b> 14 dni Lina Pro nie biegnie już od pierwszego uruchomienia, możesz więc spokojnie poczekać na dane od operatora. Lina uprzedzi Cię przed końcem.</li>
-<li><b>Monitorowanie numerów wewnętrznych w większej liczbie central.</b> Lina rozumie stan numerów wewnętrznych tak, jak ogłaszają go FreeSWITCH, Kamailio i OpenSIPS (Lina Pro).</li>
-<li><b>Poprawiony wygląd w macOS 15.</b> Pasek boczny ma znów pełną szerokość, a objaśnienia w ustawieniach wróciły na miejsce.</li>
+<li><b>Pipedrive znów otrzymuje wszystkie Twoje połączenia.</b> Pipedrive odrzucał połączenie bez notatki. Połączenia z ostatnich siedmiu dni, które czekały na wysłanie, zostaną wysłane same po aktualizacji. Kontakt usunięty z Pipedrive nie jest już brany za właściwy.</li>
+<li><b>HubSpot i podstawa prawna.</b> Konto z włączonymi ustawieniami RODO odrzucało kontakty tworzone przez aplikację Lina. Wybierz podstawę prawną w Ustawieniach, Ogólne.</li>
+<li><b>Krótkie numery są rozpoznawane.</b> Połączenie z Belgii, Danii lub Norwegii pokazuje nazwę kontaktu, odnajduje jego kartę w CRM i uwzględnia listę zablokowanych, z numerem kierunkowym kraju lub bez niego.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.7.0</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.7.1</h3>
 <ul>
-<li><b>Uma linha recusada por engano volta sozinha.</b> Depois de uma troca de rede ou ao sair do repouso, algumas operadoras podiam recusar uma senha correta, e a linha ficava offline. A Lina agora evita essa recusa. Se ela acontecer mesmo assim, a Lina tenta de novo após 2 minutos, 15 minutos e uma hora, e uma notificação avisa que a linha não recebe mais ligações.</li>
-<li><b>Suas ligações anotadas no seu CRM (Lina Pro).</b> No fim de uma ligação, a Lina a escreve na ficha do contato no HubSpot ou no Pipedrive, com a duração, a sua nota e o resumo. Ela também pode enviar uma mensagem ao Zapier, Make ou n8n. Tudo sai direto do seu Mac, nunca a gravação nem a transcrição. Ative em Ajustes, Geral.</li>
-<li><b>A Lina no app Atalhos e no Foco.</b> Ligar, atender, desligar, ativar o Não Perturbe, gravar (Lina Pro) ou recuperar a última ligação a partir de um atalho. Um Foco também pode recusar as ligações, em Ajustes do Sistema, Foco.</li>
-<li><b>O teste começa com a sua primeira linha.</b> Os 14 dias do Lina Pro não contam mais a partir da primeira abertura, então você pode esperar os dados da sua operadora. A Lina avisa antes do fim.</li>
-<li><b>Ramais monitorados em mais centrais.</b> A Lina entende o estado dos ramais como o anunciam FreeSWITCH, Kamailio e OpenSIPS (Lina Pro).</li>
-<li><b>Exibição corrigida no macOS 15.</b> A barra lateral recupera a sua largura, e as explicações dos ajustes o seu lugar.</li>
+<li><b>O Pipedrive volta a receber todas as suas ligações.</b> O Pipedrive recusava uma ligação sem nota. As dos últimos sete dias que ficaram em espera são enviadas sozinhas depois da atualização. Um contato excluído do Pipedrive não é mais tomado pelo certo.</li>
+<li><b>HubSpot e a base legal.</b> Uma conta com os ajustes de privacidade ativos recusava os contatos criados pela Lina. Escolha a base legal em Ajustes, Geral.</li>
+<li><b>Números curtos são reconhecidos.</b> Uma ligação da Bélgica, da Dinamarca ou da Noruega mostra o nome do seu contato, encontra a ficha dele no CRM e respeita a lista de bloqueio, com ou sem o código do país.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.7.0</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.7.1</h3>
 <ul>
-<li><b>Линия, отклонённая по ошибке, возвращается сама.</b> После смены сети или выхода из сна некоторые операторы могли отклонить верный пароль, и линия оставалась отключённой. Теперь Lina избегает такого отказа. Если он всё же случится, она попробует снова через 2 минуты, 15 минут и час, а уведомление сообщит, что линия больше не принимает звонки.</li>
-<li><b>Ваши звонки в CRM (Lina Pro).</b> После звонка Lina записывает его в карточку контакта в HubSpot или Pipedrive вместе с длительностью, вашей заметкой и сводкой. Она может также отправить сообщение в Zapier, Make или n8n. Всё уходит прямо с вашего Mac, но никогда не запись разговора и не расшифровка. Включается в Настройках, «Основные».</li>
-<li><b>Lina в приложении «Быстрые команды» и в режиме «Фокусирование».</b> Позвонить, ответить, завершить вызов, включить «Не беспокоить», начать запись (Lina Pro) или узнать последний звонок можно быстрой командой. Режим фокусирования может и отклонять звонки, это настраивается в Системных настройках, «Фокусирование».</li>
-<li><b>Пробный период начинается с первой линии.</b> 14 дней Lina Pro больше не отсчитываются с первого запуска, поэтому можно спокойно дождаться данных от оператора. Lina предупредит вас до окончания срока.</li>
-<li><b>Отслеживаемые номера на большем числе АТС.</b> Lina понимает состояние внутренних номеров так, как его сообщают FreeSWITCH, Kamailio и OpenSIPS (Lina Pro).</li>
-<li><b>Исправлено отображение в macOS 15.</b> Боковое меню снова имеет полную ширину, а пояснения в настройках вернулись на место.</li>
+<li><b>Pipedrive снова получает все ваши звонки.</b> Pipedrive отклонял звонок без заметки. Звонки за последние семь дней, которые ждали отправки, уйдут сами после обновления. Контакт, удалённый из Pipedrive, больше не принимается за нужный.</li>
+<li><b>HubSpot и правовое основание.</b> Аккаунт с включёнными настройками GDPR отклонял контакты, созданные Lina. Выберите правовое основание в Настройках, «Основные».</li>
+<li><b>Короткие номера распознаются.</b> Звонок из Бельгии, Дании или Норвегии показывает имя контакта, находит его карточку в CRM и учитывает список блокировки, с кодом страны и без него.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.7.0 ile gelen yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.7.1 ile gelen yenilikler</h3>
 <ul>
-<li><b>Yanlışlıkla reddedilen hat kendiliğinden geri gelir.</b> Ağ değiştiğinde veya Mac uykudan uyandığında bazı operatörler doğru bir parolayı reddedebiliyor ve hat çevrimdışı kalıyordu. Lina artık bu reddi önlüyor. Yine de olursa 2 dakika, 15 dakika ve bir saat sonra yeniden dener ve bir bildirim, hattın artık arama almadığını size söyler.</li>
-<li><b>Aramalarınız CRM'inizde (Lina Pro).</b> Arama bittiğinde Lina onu süresi, notunuz ve özetiyle birlikte HubSpot veya Pipedrive'daki kişi kaydına yazar. Zapier, Make veya n8n'e de mesaj gönderebilir. Her şey doğrudan Mac'inizden gider; ses kaydı ve döküm asla gönderilmez. Ayarlar, Genel bölümünden açılır.</li>
-<li><b>Lina, Kestirmeler uygulamasında ve Odak'ta.</b> Bir kestirmeyle arayın, yanıtlayın, kapatın, Rahatsız Etme'yi açın, aramayı kaydedin (Lina Pro) veya son aramayı alın. Bir Odak da aramaları reddedebilir: Sistem Ayarları, Odak.</li>
-<li><b>Deneme süresi ilk hattınızla başlar.</b> Lina Pro'nun 14 günü artık ilk açılıştan itibaren sayılmıyor; operatörünüzün bilgilerini rahatça bekleyebilirsiniz. Lina süre bitmeden size haber verir.</li>
-<li><b>Daha çok santralde izlenen dahililer.</b> Lina, dahililerin durumunu FreeSWITCH, Kamailio ve OpenSIPS'in bildirdiği biçimde anlar (Lina Pro).</li>
-<li><b>macOS 15'te görünüm düzeltildi.</b> Kenar çubuğu yeniden tam genişliğinde, ayarlardaki açıklamalar da yerli yerinde.</li>
+<li><b>Pipedrive yine tüm aramalarınızı alıyor.</b> Pipedrive, notu olmayan bir aramayı reddediyordu. Son yedi günün bekleyen aramaları güncellemeden sonra kendiliğinden gönderilir. Pipedrive'dan silinmiş bir kişi artık doğru kişi sanılmaz.</li>
+<li><b>HubSpot ve hukuki dayanak.</b> GDPR ayarları açık bir hesap, Lina'nın oluşturduğu kişileri reddediyordu. Hukuki dayanağı Ayarlar, Genel bölümünden seçin.</li>
+<li><b>Kısa numaralar tanınıyor.</b> Belçika'dan, Danimarka'dan veya Norveç'ten gelen bir arama, ülke kodu olsa da olmasa da kişinizin adını gösterir, CRM'deki kaydını bulur ve engelleme listesine uyar.</li>
 </ul>]]></description>
-            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.7.0</h3>
+            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.7.1</h3>
 <ul>
-<li><b>Лінія, відхилена помилково, повертається сама.</b> Після зміни мережі або виходу зі сну деякі оператори могли відхилити правильний пароль, і лінія залишалася вимкненою. Тепер Lina уникає такої відмови. Якщо вона все ж станеться, Lina спробує знову через 2 хвилини, 15 хвилин і годину, а сповіщення повідомить, що лінія більше не приймає дзвінків.</li>
-<li><b>Ваші дзвінки у CRM (Lina Pro).</b> Після дзвінка Lina записує його в картку контакту в HubSpot або Pipedrive разом із тривалістю, вашою нотаткою та підсумком. Вона також може надіслати повідомлення до Zapier, Make або n8n. Усе йде прямо з вашого Mac, але ніколи не запис розмови й не транскрипція. Вмикається в Параметрах, «Загальні».</li>
-<li><b>Lina в програмі «Швидкі команди» та в режимі «Зосередження».</b> Зателефонувати, відповісти, завершити виклик, увімкнути «Не турбувати», почати запис (Lina Pro) або дізнатися останній дзвінок можна швидкою командою. Режим зосередження може й відхиляти дзвінки, це налаштовується в Системних параметрах, «Зосередження».</li>
-<li><b>Пробний період починається з першої лінії.</b> 14 днів Lina Pro більше не відлічуються від першого запуску, тож можна спокійно дочекатися даних від оператора. Lina попередить вас до завершення.</li>
-<li><b>Моніторинг внутрішніх номерів на більшій кількості АТС.</b> Lina розуміє стан внутрішніх номерів так, як його повідомляють FreeSWITCH, Kamailio та OpenSIPS (Lina Pro).</li>
-<li><b>Виправлено вигляд у macOS 15.</b> Бічна панель знову має повну ширину, а пояснення в параметрах повернулися на місце.</li>
+<li><b>Pipedrive знову отримує всі ваші дзвінки.</b> Pipedrive відхиляв дзвінок без нотатки. Дзвінки за останні сім днів, які чекали на надсилання, підуть самі після оновлення. Контакт, видалений із Pipedrive, більше не вважається потрібним.</li>
+<li><b>HubSpot і правова підстава.</b> Обліковий запис з увімкненими параметрами GDPR відхиляв контакти, створені Lina. Виберіть правову підставу в Параметрах, «Загальні».</li>
+<li><b>Короткі номери розпізнаються.</b> Дзвінок із Бельгії, Данії чи Норвегії показує ім'я контакту, знаходить його картку в CRM і враховує список блокування, з кодом країни та без нього.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.7.0/Lina-2.7.0.dmg" length="13413013" type="application/octet-stream" sparkle:edSignature="ZMNa33uX8MokJkKXZmENUC/XEV9JbSHJ21Xyi+28yjOcKRUxuXuxpTCrEWuCEhsNKfJFlVBueFuzVL1wPXIdCg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.7.1/Lina-2.7.1.dmg" length="13474063" type="application/octet-stream" sparkle:edSignature="Ppb7Mrv9YuHRkYcH6+LTpBTOzFh/8hRkS5qAJsPjqVKBOMVq0kQCP1MQwWr0kBVEa4OLFCrilpVA3iQ34AMgCg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.7.0/Lina69-67.delta" sparkle:deltaFrom="67" length="1587662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WNBksf1d56njAqsItWblUIXO3uLgQIv2G9PcPQwKml2rRCFSwNTq6IiA8ZEmHfTQURrq58Q9EU8Jbk/ZDK3ZDg=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.7.1/Lina71-69.delta" sparkle:deltaFrom="69" length="1169190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mWjI3+6eARXAAn0x4GDehieC52AYBrP3YzE4eC1IU8f1zcR/uAeQahNaqedPuTId+JsZIig6g9hvBVlkvhvfDw=="/>
             </sparkle:deltas>
         </item>
     </channel>
