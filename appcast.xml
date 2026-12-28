@@ -3,81 +3,81 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.7.1</title>
-            <pubDate>Mon, 28 Dec 2026 10:49:50 +0100</pubDate>
+            <title>2.8.0</title>
+            <pubDate>Mon, 28 Dec 2026 14:53:31 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>71</sparkle:version>
-            <sparkle:shortVersionString>2.7.1</sparkle:shortVersionString>
+            <sparkle:version>72</sparkle:version>
+            <sparkle:shortVersionString>2.8.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.7.1</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.8.0</h3>
 <ul>
-<li><b>Pipedrive gets all your calls again.</b> A call without a note was refused by Pipedrive. Those of the last seven days still waiting are sent by themselves after the update. A contact deleted from Pipedrive is no longer taken for the right one.</li>
-<li><b>HubSpot and the legal basis.</b> An account with its GDPR settings on refused the contacts Lina created. Choose the legal basis in Settings, General.</li>
-<li><b>Short numbers are recognised.</b> A call from Belgium, Denmark or Norway shows your contact's name, finds its record in the CRM and follows the block list, with or without the country code.</li>
+<li><b>Your own voice on the answering machine.</b> Record the invitation to leave a message, and the question put to unknown callers, in Settings, Answering. Lina adds the tone after the invitation. The recording stays on your Mac.</li>
+<li><b>More natural voices, one click away.</b> “Download more voices…” opens the right page of System Settings. Apple's voices are free, and a new one appears in Lina as soon as it is downloaded.</li>
+<li><b>The sentences you can change now look like it.</b> They could already be edited, but nothing showed it. They now have a frame.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.7.1</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.8.0</h3>
 <ul>
-<li><b>Pipedrive erhält wieder alle Ihre Anrufe.</b> Ein Anruf ohne Notiz wurde von Pipedrive abgelehnt. Wartende Anrufe der letzten sieben Tage werden nach dem Update von selbst gesendet. Ein in Pipedrive gelöschter Kontakt wird nicht mehr für den richtigen gehalten.</li>
-<li><b>HubSpot und die Rechtsgrundlage.</b> Ein Konto mit aktiven DSGVO-Einstellungen lehnte die von Lina angelegten Kontakte ab. Wählen Sie die Rechtsgrundlage unter Einstellungen, Allgemein.</li>
-<li><b>Kurze Nummern werden erkannt.</b> Ein Anruf aus Belgien, Dänemark oder Norwegen zeigt den Namen Ihres Kontakts, findet seinen Eintrag im CRM und beachtet die Sperrliste, mit oder ohne Ländervorwahl.</li>
+<li><b>Ihre eigene Stimme auf dem Anrufbeantworter.</b> Nehmen Sie die Bitte um eine Nachricht und die Frage an unbekannte Anrufer in den Einstellungen unter „Anrufbeantworter“ auf. Lina fügt danach den Signalton hinzu. Die Aufnahme bleibt auf Ihrem Mac.</li>
+<li><b>Natürlichere Stimmen mit einem Klick.</b> „Weitere Stimmen laden …“ öffnet die richtige Seite der Systemeinstellungen. Die Stimmen von Apple sind kostenlos, und eine neue Stimme erscheint in Lina, sobald sie geladen ist.</li>
+<li><b>Änderbare Sätze sind jetzt als solche zu erkennen.</b> Sie ließen sich schon bearbeiten, aber nichts wies darauf hin. Jetzt haben sie einen Rahmen.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.7.1</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.8.0</h3>
 <ul>
-<li><b>Pipedrive vuelve a recibir todas tus llamadas.</b> Pipedrive rechazaba una llamada sin nota. Las de los últimos siete días que quedaron en espera se envían solas tras la actualización. Un contacto eliminado de Pipedrive ya no se toma por el correcto.</li>
-<li><b>HubSpot y la base legal.</b> Una cuenta con los ajustes de RGPD activos rechazaba los contactos creados por Lina. Elige la base legal en Ajustes, General.</li>
-<li><b>Los números cortos se reconocen.</b> Una llamada de Bélgica, Dinamarca o Noruega muestra el nombre de tu contacto, encuentra su ficha en el CRM y respeta la lista de bloqueo, con o sin el prefijo del país.</li>
+<li><b>Tu propia voz en el contestador.</b> Graba la invitación a dejar un mensaje, y la pregunta a los desconocidos, en Ajustes, Contestador. Lina añade la señal después de la invitación. La grabación se queda en tu Mac.</li>
+<li><b>Voces más naturales, a un clic.</b> «Descargar más voces…» abre la página correcta de Ajustes del Sistema. Las voces de Apple son gratuitas, y una voz nueva aparece en Lina en cuanto se descarga.</li>
+<li><b>Las frases que puedes cambiar ahora se notan.</b> Ya se podían editar, pero nada lo indicaba. Ahora tienen un marco.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.7.1</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.8.0</h3>
 <ul>
-<li><b>Pipedrive reçoit de nouveau tous vos appels.</b> Un appel sans note était refusé par Pipedrive. Ceux des sept derniers jours restés en attente partent tout seuls après la mise à jour. Un contact supprimé de Pipedrive n'est plus pris pour le bon.</li>
-<li><b>HubSpot et la base légale.</b> Un compte aux réglages RGPD actifs refusait les contacts créés par Lina. Choisissez la base légale dans Préférences, Général.</li>
-<li><b>Les numéros courts sont reconnus.</b> Un appel de Belgique, du Danemark ou de Norvège affiche le nom de votre contact, retrouve sa fiche dans le CRM et respecte la liste noire, avec ou sans l'indicatif du pays.</li>
+<li><b>Votre propre voix sur le répondeur.</b> Enregistrez l'invitation à laisser un message, et la question posée aux inconnus, dans Préférences, Répondeur. Lina ajoute le bip après l'invitation. L'enregistrement reste sur votre Mac.</li>
+<li><b>Des voix plus naturelles, en un clic.</b> « Télécharger d'autres voix… » ouvre la bonne page des Réglages Système. Les voix d'Apple sont gratuites, et une nouvelle voix apparaît dans Lina dès qu'elle est téléchargée.</li>
+<li><b>Les phrases modifiables se voient enfin.</b> Elles pouvaient déjà être changées, mais rien ne le montrait. Elles ont maintenant un cadre.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.7.1</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.8.0</h3>
 <ul>
-<li><b>Pipedrive riceve di nuovo tutte le tue chiamate.</b> Pipedrive rifiutava una chiamata senza nota. Quelle degli ultimi sette giorni rimaste in attesa partono da sole dopo l'aggiornamento. Un contatto eliminato da Pipedrive non viene più scambiato per quello giusto.</li>
-<li><b>HubSpot e la base giuridica.</b> Un account con le impostazioni GDPR attive rifiutava i contatti creati da Lina. Scegli la base giuridica in Impostazioni, Generali.</li>
-<li><b>I numeri corti sono riconosciuti.</b> Una chiamata dal Belgio, dalla Danimarca o dalla Norvegia mostra il nome del tuo contatto, ritrova la sua scheda nel CRM e rispetta la lista dei numeri bloccati, con o senza il prefisso del paese.</li>
+<li><b>La tua voce in segreteria.</b> Registra l'invito a lasciare un messaggio, e la domanda agli sconosciuti, in Impostazioni, Segreteria. Lina aggiunge il segnale acustico dopo l'invito. La registrazione resta sul tuo Mac.</li>
+<li><b>Voci più naturali, con un clic.</b> «Scarica altre voci…» apre la pagina giusta di Impostazioni di Sistema. Le voci di Apple sono gratuite, e una nuova voce compare in Lina appena scaricata.</li>
+<li><b>Le frasi modificabili ora si riconoscono.</b> Si potevano già cambiare, ma niente lo indicava. Ora hanno una cornice.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.7.1</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.8.0</h3>
 <ul>
-<li><b>Pipedrive ontvangt weer al je gesprekken.</b> Pipedrive weigerde een gesprek zonder notitie. Gesprekken van de laatste zeven dagen die nog wachtten, worden na de update vanzelf verstuurd. Een contact dat uit Pipedrive is verwijderd, wordt niet meer voor het juiste aangezien.</li>
-<li><b>HubSpot en de rechtsgrond.</b> Een account met de AVG-instellingen aan weigerde de contacten die Lina aanmaakte. Kies de rechtsgrond bij Instellingen, Algemeen.</li>
-<li><b>Korte nummers worden herkend.</b> Een gesprek uit België, Denemarken of Noorwegen toont de naam van je contact, vindt de kaart in het CRM en volgt de blokkeerlijst, met of zonder landnummer.</li>
+<li><b>Je eigen stem op het antwoordapparaat.</b> Spreek de uitnodiging om een bericht achter te laten, en de vraag aan onbekende bellers, in bij Instellingen, Antwoordapparaat. Lina voegt de pieptoon na de uitnodiging toe. De opname blijft op je Mac.</li>
+<li><b>Natuurlijkere stemmen, met één klik.</b> ‘Download meer stemmen…’ opent de juiste pagina van Systeeminstellingen. De stemmen van Apple zijn gratis, en een nieuwe stem verschijnt in Lina zodra die is gedownload.</li>
+<li><b>Zinnen die je kunt aanpassen, zijn nu herkenbaar.</b> Je kon ze al wijzigen, maar niets liet dat zien. Nu hebben ze een kader.</li>
 </ul>]]></description>
-            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.7.1</h3>
+            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.8.0</h3>
 <ul>
-<li><b>Pipedrive znów otrzymuje wszystkie Twoje połączenia.</b> Pipedrive odrzucał połączenie bez notatki. Połączenia z ostatnich siedmiu dni, które czekały na wysłanie, zostaną wysłane same po aktualizacji. Kontakt usunięty z Pipedrive nie jest już brany za właściwy.</li>
-<li><b>HubSpot i podstawa prawna.</b> Konto z włączonymi ustawieniami RODO odrzucało kontakty tworzone przez aplikację Lina. Wybierz podstawę prawną w Ustawieniach, Ogólne.</li>
-<li><b>Krótkie numery są rozpoznawane.</b> Połączenie z Belgii, Danii lub Norwegii pokazuje nazwę kontaktu, odnajduje jego kartę w CRM i uwzględnia listę zablokowanych, z numerem kierunkowym kraju lub bez niego.</li>
+<li><b>Twój własny głos w sekretarce.</b> Nagraj prośbę o zostawienie wiadomości i pytanie do nieznanych osób w Ustawieniach, w części Sekretarka. Lina dodaje sygnał po zaproszeniu. Nagranie zostaje na Twoim Macu.</li>
+<li><b>Bardziej naturalne głosy jednym kliknięciem.</b> „Pobierz więcej głosów…” otwiera właściwą stronę Ustawień systemowych. Głosy Apple są bezpłatne, a nowy głos pojawia się w aplikacji Lina zaraz po pobraniu.</li>
+<li><b>Zdania, które można zmienić, są teraz widoczne.</b> Można je było edytować już wcześniej, ale nic na to nie wskazywało. Teraz mają ramkę.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.7.1</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.8.0</h3>
 <ul>
-<li><b>O Pipedrive volta a receber todas as suas ligações.</b> O Pipedrive recusava uma ligação sem nota. As dos últimos sete dias que ficaram em espera são enviadas sozinhas depois da atualização. Um contato excluído do Pipedrive não é mais tomado pelo certo.</li>
-<li><b>HubSpot e a base legal.</b> Uma conta com os ajustes de privacidade ativos recusava os contatos criados pela Lina. Escolha a base legal em Ajustes, Geral.</li>
-<li><b>Números curtos são reconhecidos.</b> Uma ligação da Bélgica, da Dinamarca ou da Noruega mostra o nome do seu contato, encontra a ficha dele no CRM e respeita a lista de bloqueio, com ou sem o código do país.</li>
+<li><b>Sua própria voz na secretária.</b> Grave o convite para deixar uma mensagem, e a pergunta feita a desconhecidos, em Ajustes, Secretária. A Lina acrescenta o sinal depois do convite. A gravação fica no seu Mac.</li>
+<li><b>Vozes mais naturais, com um clique.</b> “Baixar outras vozes…” abre a página certa dos Ajustes do Sistema. As vozes da Apple são gratuitas, e uma voz nova aparece na Lina assim que é baixada.</li>
+<li><b>As frases que você pode mudar agora são visíveis.</b> Já era possível editá-las, mas nada mostrava isso. Agora elas têm uma moldura.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.7.1</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.8.0</h3>
 <ul>
-<li><b>Pipedrive снова получает все ваши звонки.</b> Pipedrive отклонял звонок без заметки. Звонки за последние семь дней, которые ждали отправки, уйдут сами после обновления. Контакт, удалённый из Pipedrive, больше не принимается за нужный.</li>
-<li><b>HubSpot и правовое основание.</b> Аккаунт с включёнными настройками GDPR отклонял контакты, созданные Lina. Выберите правовое основание в Настройках, «Основные».</li>
-<li><b>Короткие номера распознаются.</b> Звонок из Бельгии, Дании или Норвегии показывает имя контакта, находит его карточку в CRM и учитывает список блокировки, с кодом страны и без него.</li>
+<li><b>Ваш собственный голос на автоответчике.</b> Запишите приглашение оставить сообщение и вопрос незнакомым абонентам в разделе «Настройки», «Автоответчик». Lina добавит сигнал после приглашения. Запись остаётся на вашем Mac.</li>
+<li><b>Более естественные голоса в один щелчок.</b> Кнопка «Загрузить другие голоса…» открывает нужную страницу Системных настроек. Голоса Apple бесплатны, и новый голос появляется в Lina сразу после загрузки.</li>
+<li><b>Фразы, которые можно изменить, теперь заметны.</b> Их и раньше можно было редактировать, но ничто на это не указывало. Теперь у них есть рамка.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.7.1 ile gelen yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.8.0 yenilikleri</h3>
 <ul>
-<li><b>Pipedrive yine tüm aramalarınızı alıyor.</b> Pipedrive, notu olmayan bir aramayı reddediyordu. Son yedi günün bekleyen aramaları güncellemeden sonra kendiliğinden gönderilir. Pipedrive'dan silinmiş bir kişi artık doğru kişi sanılmaz.</li>
-<li><b>HubSpot ve hukuki dayanak.</b> GDPR ayarları açık bir hesap, Lina'nın oluşturduğu kişileri reddediyordu. Hukuki dayanağı Ayarlar, Genel bölümünden seçin.</li>
-<li><b>Kısa numaralar tanınıyor.</b> Belçika'dan, Danimarka'dan veya Norveç'ten gelen bir arama, ülke kodu olsa da olmasa da kişinizin adını gösterir, CRM'deki kaydını bulur ve engelleme listesine uyar.</li>
+<li><b>Telesekreterde kendi sesiniz.</b> Mesaj bırakma davetini ve tanınmayan arayanlara sorulan soruyu Ayarlar, Telesekreter bölümünde kaydedin. Lina davetin ardından sinyal sesini ekler. Kayıt Mac'inizde kalır.</li>
+<li><b>Daha doğal sesler bir tık uzakta.</b> “Başka sesler indir…” Sistem Ayarları'nın doğru sayfasını açar. Apple'ın sesleri ücretsizdir ve yeni bir ses indirilir indirilmez Lina'da görünür.</li>
+<li><b>Değiştirebileceğiniz cümleler artık belli oluyor.</b> Zaten düzenlenebiliyorlardı ama bunu gösteren bir şey yoktu. Artık bir çerçeveleri var.</li>
 </ul>]]></description>
-            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.7.1</h3>
+            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.8.0</h3>
 <ul>
-<li><b>Pipedrive знову отримує всі ваші дзвінки.</b> Pipedrive відхиляв дзвінок без нотатки. Дзвінки за останні сім днів, які чекали на надсилання, підуть самі після оновлення. Контакт, видалений із Pipedrive, більше не вважається потрібним.</li>
-<li><b>HubSpot і правова підстава.</b> Обліковий запис з увімкненими параметрами GDPR відхиляв контакти, створені Lina. Виберіть правову підставу в Параметрах, «Загальні».</li>
-<li><b>Короткі номери розпізнаються.</b> Дзвінок із Бельгії, Данії чи Норвегії показує ім'я контакту, знаходить його картку в CRM і враховує список блокування, з кодом країни та без нього.</li>
+<li><b>Ваш власний голос на автовідповідачі.</b> Запишіть запрошення залишити повідомлення та запитання незнайомим абонентам у розділі «Параметри», «Автовідповідач». Lina додасть сигнал після запрошення. Запис залишається на вашому Mac.</li>
+<li><b>Природніші голоси одним клацанням.</b> Кнопка «Завантажити інші голоси…» відкриває потрібну сторінку Системних параметрів. Голоси Apple безкоштовні, і новий голос з’являється в Lina одразу після завантаження.</li>
+<li><b>Фрази, які можна змінити, тепер помітні.</b> Їх і раніше можна було редагувати, але ніщо на це не вказувало. Тепер вони мають рамку.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.7.1/Lina-2.7.1.dmg" length="13474063" type="application/octet-stream" sparkle:edSignature="Ppb7Mrv9YuHRkYcH6+LTpBTOzFh/8hRkS5qAJsPjqVKBOMVq0kQCP1MQwWr0kBVEa4OLFCrilpVA3iQ34AMgCg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.8.0/Lina-2.8.0.dmg" length="13553021" type="application/octet-stream" sparkle:edSignature="KIY25Yh/NmiecBKrEysIg6GXxQo8rN37uYCDZCxNm2w4541Bs7QA9XGw+/BcjwzHWNCEn5IFmEQqko2XmG1JAw=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.7.1/Lina71-69.delta" sparkle:deltaFrom="69" length="1169190" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="mWjI3+6eARXAAn0x4GDehieC52AYBrP3YzE4eC1IU8f1zcR/uAeQahNaqedPuTId+JsZIig6g9hvBVlkvhvfDw=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.8.0/Lina72-71.delta" sparkle:deltaFrom="71" length="1157750" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="cLrgEzztdntN1Jgzdo3hSvXkl77YUOVnKgY33+dNhozUR21iHd6/BFmoSZmbex3bBCTdDIilNhtThF275VssAw=="/>
             </sparkle:deltas>
         </item>
     </channel>
