@@ -34,7 +34,7 @@ Make and receive calls on your Mac with any SIP provider or PBX (Asterisk, FreeP
 The free version has no time limit and runs one SIP account. Every new install includes **14 days of Lina Pro**.
 
 **Lina Pro, €29 per user, one-time purchase** (updates for the purchased major version included):
-call recording, names, photos and lists from your Mac Contacts, multiple SIP accounts, attended transfer, three-way conference, transcripts of recorded calls written on your Mac, monitored extensions (BLF) with call pickup, up to 30 calls at once, the CRM record at each call, a destination list enforced by your organisation (MDM), history of the last 1,000 calls with CSV export, call statistics, availability hours, call notes and callbacks, automatic call recording, a summary of each recorded call written on your Mac (macOS 26 or later), a team directory shared from a file, and your company directory (LDAP, Active Directory).
+call recording, names, photos and lists from your Mac Contacts, multiple SIP accounts, attended transfer, three-way conference, transcripts of recorded calls written on your Mac, monitored extensions (BLF) with call pickup, up to 30 calls at once, the CRM record at each call, calls logged in HubSpot or Pipedrive, a destination list enforced by your organisation (MDM), history of the last 1,000 calls with CSV export, call statistics, availability hours, call notes and callbacks, automatic call recording, a summary of each recorded call written on your Mac (macOS 26 or later), a team directory shared from a file, and your company directory (LDAP, Active Directory).
 
 [Buy Lina Pro](https://lina-softphone.com/en#acheter)
 

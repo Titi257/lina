@@ -3,70 +3,114 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.6.0</title>
-            <pubDate>Fri, 25 Dec 2026 10:45:30 +0100</pubDate>
+            <title>2.7.0</title>
+            <pubDate>Mon, 28 Dec 2026 09:33:48 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>67</sparkle:version>
-            <sparkle:shortVersionString>2.6.0</sparkle:shortVersionString>
+            <sparkle:version>69</sparkle:version>
+            <sparkle:shortVersionString>2.7.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.6.0</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.7.0</h3>
 <ul>
-<li><b>Lina speaks Polish and Ukrainian.</b> Menus, settings, notifications and the sentences read to callers: Lina now comes in eleven languages. She follows your Mac's language, or the one you pick in Settings, General.</li>
-<li><b>Questions read like questions.</b> In Polish and Ukrainian, a sentence that starts with “czy” or “чи” ends with a question mark in the live text. When a caller asks you to call back at a given time, Lina offers the reminder in these two languages as well (macOS 26, Apple silicon, Lina Pro).</li>
+<li><b>A line refused by mistake comes back by itself.</b> After a change of network or a wake from sleep, some providers could refuse a password that was right, and the line stayed offline. Lina now avoids that refusal. If it still happens, she tries again after 2 minutes, 15 minutes, then an hour, and a notification tells you that the line no longer receives calls.</li>
+<li><b>Your calls logged in your CRM (Lina Pro).</b> When a call ends, Lina writes it on the contact's record in HubSpot or Pipedrive, with its length, your note and the summary. She can also send a message to Zapier, Make or n8n. Everything goes straight from your Mac, never the recording or the transcript. Turn it on in Settings, General.</li>
+<li><b>Lina in the Shortcuts app and in Focus.</b> Call, answer, hang up, turn on Do Not Disturb, record (Lina Pro) or get the last call from a shortcut. A Focus can also refuse calls, in System Settings, Focus.</li>
+<li><b>The trial starts with your first line.</b> The 14 days of Lina Pro no longer run from the first launch, so you can wait for your provider's details. Lina tells you before they end.</li>
+<li><b>Monitored extensions on more phone systems.</b> Lina understands the state of extensions as FreeSWITCH, Kamailio and OpenSIPS announce it (Lina Pro).</li>
+<li><b>Display fixed on macOS 15.</b> The sidebar is back to its full width, and the explanations in the settings are back in place.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.6.0</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.7.0</h3>
 <ul>
-<li><b>Lina spricht Polnisch und Ukrainisch.</b> Menüs, Einstellungen, Mitteilungen und die Sätze, die Anrufer hören: Lina gibt es jetzt in elf Sprachen. Sie folgt der Sprache Ihres Mac oder der Sprache, die Sie unter Einstellungen, Allgemein wählen.</li>
-<li><b>Eine Frage liest sich wie eine Frage.</b> Auf Polnisch und Ukrainisch endet ein Satz, der mit „czy“ oder „чи“ beginnt, im Live-Text mit einem Fragezeichen. Bittet jemand um Rückruf zu einer bestimmten Uhrzeit, schlägt Lina die Erinnerung auch in diesen beiden Sprachen vor (macOS 26, Apple Chip, Lina Pro).</li>
+<li><b>Eine irrtümlich abgewiesene Leitung kommt von selbst zurück.</b> Nach einem Netzwerkwechsel oder dem Ruhezustand konnten manche Anbieter ein richtiges Passwort ablehnen, und die Leitung blieb offline. Lina vermeidet diese Ablehnung nun. Kommt sie trotzdem vor, versucht Lina es nach 2 Minuten, 15 Minuten und einer Stunde erneut, und eine Mitteilung sagt Ihnen, dass die Leitung keine Anrufe mehr empfängt.</li>
+<li><b>Ihre Anrufe im CRM (Lina Pro).</b> Am Ende eines Anrufs trägt Lina ihn beim Kontakt in HubSpot oder Pipedrive ein, mit Dauer, Ihrer Notiz und der Zusammenfassung. Sie kann auch eine Nachricht an Zapier, Make oder n8n senden. Alles geht direkt von Ihrem Mac aus, niemals die Aufnahme oder das Transkript. Einzuschalten unter Einstellungen, Allgemein.</li>
+<li><b>Lina in der Kurzbefehle-App und im Fokus.</b> Anrufen, annehmen, auflegen, Nicht stören einschalten, aufnehmen (Lina Pro) oder den letzten Anruf abrufen, alles per Kurzbefehl. Ein Fokus kann auch Anrufe ablehnen, in den Systemeinstellungen unter Fokus.</li>
+<li><b>Die Testphase beginnt mit Ihrer ersten Leitung.</b> Die 14 Tage Lina Pro laufen nicht mehr ab dem ersten Start, Sie können also auf die Zugangsdaten Ihres Anbieters warten. Lina sagt Ihnen vor dem Ende Bescheid.</li>
+<li><b>Überwachte Nebenstellen an mehr Telefonanlagen.</b> Lina versteht den Status der Nebenstellen so, wie FreeSWITCH, Kamailio und OpenSIPS ihn melden (Lina Pro).</li>
+<li><b>Darstellung unter macOS 15 korrigiert.</b> Die Seitenleiste hat wieder ihre volle Breite, und die Erklärungen in den Einstellungen stehen wieder am richtigen Platz.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.6.0</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.7.0</h3>
 <ul>
-<li><b>Lina habla polaco y ucraniano.</b> Menús, ajustes, notificaciones y frases que oyen quienes llaman: Lina ya está en once idiomas. Sigue el idioma de tu Mac, o el que elijas en Ajustes, General.</li>
-<li><b>Una pregunta se lee como una pregunta.</b> En polaco y ucraniano, una frase que empieza por «czy» o «чи» termina con un signo de interrogación en el texto en directo. Cuando alguien pide que le llames a una hora concreta, Lina también propone el recordatorio en estos dos idiomas (macOS 26, chip de Apple, Lina Pro).</li>
+<li><b>Una línea rechazada por error vuelve sola.</b> Tras un cambio de red o al salir del reposo, algunos operadores podían rechazar una contraseña correcta, y la línea se quedaba sin conexión. Lina evita ese rechazo. Si ocurre de todos modos, vuelve a intentarlo a los 2 minutos, a los 15 minutos y a la hora, y una notificación te avisa de que la línea ya no recibe llamadas.</li>
+<li><b>Tus llamadas registradas en tu CRM (Lina Pro).</b> Al terminar una llamada, Lina la escribe en la ficha del contacto en HubSpot o Pipedrive, con su duración, tu nota y el resumen. También puede enviar un mensaje a Zapier, Make o n8n. Todo sale directamente de tu Mac, nunca la grabación ni la transcripción. Se activa en Ajustes, General.</li>
+<li><b>Lina en la app Atajos y en Concentración.</b> Llamar, responder, colgar, activar No molestar, grabar (Lina Pro) o recuperar la última llamada desde un atajo. Un modo de concentración también puede rechazar las llamadas, en Ajustes del Sistema, Concentración.</li>
+<li><b>La prueba empieza con tu primera línea.</b> Los 14 días de Lina Pro ya no cuentan desde la primera apertura, así que puedes esperar los datos de tu operador. Lina te avisa antes de que terminen.</li>
+<li><b>Extensiones supervisadas con más centralitas.</b> Lina entiende el estado de las extensiones tal como lo anuncian FreeSWITCH, Kamailio y OpenSIPS (Lina Pro).</li>
+<li><b>Visualización corregida en macOS 15.</b> La barra lateral recupera su ancho, y las explicaciones de los ajustes su lugar.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.6.0</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.7.0</h3>
 <ul>
-<li><b>Lina parle polonais et ukrainien.</b> Menus, réglages, notifications et phrases dites aux appelants : Lina existe maintenant en onze langues. Elle suit la langue de votre Mac, ou celle que vous choisissez dans Préférences, Général.</li>
-<li><b>Une question se lit comme une question.</b> En polonais et en ukrainien, une phrase qui commence par « czy » ou « чи » se termine par un point d’interrogation dans le texte en direct. Quand un correspondant demande à être rappelé à une heure précise, Lina propose le rappel dans ces deux langues aussi (macOS 26, puce Apple, Lina Pro).</li>
+<li><b>Une ligne refusée par erreur revient toute seule.</b> Après un changement de réseau ou une sortie de veille, certains opérateurs pouvaient refuser un mot de passe pourtant juste, et la ligne restait hors ligne. Lina évite ce refus. S'il arrive quand même, elle réessaie après 2 minutes, 15 minutes puis une heure, et une notification vous dit que la ligne ne reçoit plus d'appels.</li>
+<li><b>Vos appels notés dans votre CRM (Lina Pro).</b> À la fin d'un appel, Lina l'écrit sur la fiche du contact dans HubSpot ou Pipedrive, avec sa durée, votre note et le résumé. Elle peut aussi envoyer un message à Zapier, Make ou n8n. Tout part directement de votre Mac, jamais l'enregistrement ni la transcription. À activer dans Préférences, Général.</li>
+<li><b>Lina dans l'app Raccourcis et dans Concentration.</b> Appeler, répondre, raccrocher, passer en Ne pas déranger, enregistrer (Lina Pro) ou retrouver le dernier appel depuis un raccourci. Un mode Concentration peut aussi refuser les appels, dans Réglages Système, Concentration.</li>
+<li><b>L'essai commence avec votre première ligne.</b> Les 14 jours de Lina Pro ne partent plus de la première ouverture, vous pouvez donc attendre les identifiants de votre opérateur. Lina vous prévient avant la fin.</li>
+<li><b>Postes supervisés avec plus de standards.</b> Lina comprend l'état des postes tel que l'annoncent FreeSWITCH, Kamailio et OpenSIPS (Lina Pro).</li>
+<li><b>Affichage corrigé sous macOS 15.</b> La barre latérale retrouve sa largeur, et les explications des réglages leur place.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.6.0</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.7.0</h3>
 <ul>
-<li><b>Lina parla polacco e ucraino.</b> Menu, impostazioni, notifiche e frasi dette a chi chiama: Lina esiste ora in undici lingue. Segue la lingua del tuo Mac, oppure quella che scegli in Impostazioni, Generali.</li>
-<li><b>Una domanda si legge come una domanda.</b> In polacco e in ucraino, una frase che inizia con “czy” o “чи” termina con un punto interrogativo nel testo in diretta. Quando qualcuno chiede di essere richiamato a un’ora precisa, Lina propone il promemoria anche in queste due lingue (macOS 26, chip Apple, Lina Pro).</li>
+<li><b>Una linea rifiutata per errore torna da sola.</b> Dopo un cambio di rete o al risveglio dallo stop, alcuni operatori potevano rifiutare una password corretta, e la linea restava offline. Lina ora evita questo rifiuto. Se succede comunque, riprova dopo 2 minuti, 15 minuti e un'ora, e una notifica ti dice che la linea non riceve più chiamate.</li>
+<li><b>Le tue chiamate annotate nel CRM (Lina Pro).</b> Alla fine di una chiamata, Lina la scrive nella scheda del contatto in HubSpot o Pipedrive, con la durata, la tua nota e il riassunto. Può anche inviare un messaggio a Zapier, Make o n8n. Tutto parte direttamente dal tuo Mac, mai la registrazione né la trascrizione. Si attiva in Impostazioni, Generali.</li>
+<li><b>Lina nell'app Comandi Rapidi e in Full immersion.</b> Chiamare, rispondere, riagganciare, attivare Non disturbare, registrare (Lina Pro) o ritrovare l'ultima chiamata da un comando rapido. Una Full immersion può anche rifiutare le chiamate, in Impostazioni di Sistema, Full immersion.</li>
+<li><b>La prova comincia con la tua prima linea.</b> I 14 giorni di Lina Pro non partono più dalla prima apertura, quindi puoi aspettare i dati del tuo operatore. Lina ti avvisa prima della fine.</li>
+<li><b>Interni monitorati con più centralini.</b> Lina capisce lo stato degli interni così come lo annunciano FreeSWITCH, Kamailio e OpenSIPS (Lina Pro).</li>
+<li><b>Visualizzazione corretta su macOS 15.</b> La barra laterale ritrova la sua larghezza, e le spiegazioni delle impostazioni il loro posto.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.6.0</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.7.0</h3>
 <ul>
-<li><b>Lina spreekt Pools en Oekraïens.</b> Menu’s, instellingen, meldingen en de zinnen die bellers horen: Lina is er nu in elf talen. Ze volgt de taal van je Mac, of de taal die je kiest bij Instellingen, Algemeen.</li>
-<li><b>Een vraag leest als een vraag.</b> In het Pools en Oekraïens eindigt een zin die met “czy” of “чи” begint met een vraagteken in de live tekst. Vraagt iemand om op een bepaald uur teruggebeld te worden, dan stelt Lina de herinnering ook in deze twee talen voor (macOS 26, Apple-chip, Lina Pro).</li>
+<li><b>Een ten onrechte geweigerde lijn komt vanzelf terug.</b> Na een netwerkwissel of na de sluimerstand konden sommige providers een juist wachtwoord weigeren, en dan bleef de lijn offline. Lina voorkomt die weigering nu. Gebeurt het toch, dan probeert ze het opnieuw na 2 minuten, 15 minuten en een uur, en een melding vertelt je dat de lijn geen gesprekken meer ontvangt.</li>
+<li><b>Je gesprekken in je CRM (Lina Pro).</b> Na afloop van een gesprek schrijft Lina het bij het contact in HubSpot of Pipedrive, met de duur, je notitie en de samenvatting. Ze kan ook een bericht sturen naar Zapier, Make of n8n. Alles gaat rechtstreeks vanaf je Mac, nooit de opname of de transcriptie. Zet het aan bij Instellingen, Algemeen.</li>
+<li><b>Lina in de Opdrachten-app en in Focus.</b> Bellen, opnemen, ophangen, Niet storen aanzetten, een opname maken (Lina Pro) of het laatste gesprek ophalen met een opdracht. Een focus kan ook gesprekken weigeren, bij Systeeminstellingen, Focus.</li>
+<li><b>De proefperiode begint met je eerste lijn.</b> De 14 dagen Lina Pro lopen niet meer vanaf de eerste start, dus je kunt rustig wachten op de gegevens van je provider. Lina waarschuwt je voordat ze voorbij zijn.</li>
+<li><b>Bewaakte toestellen op meer telefooncentrales.</b> Lina begrijpt de status van toestellen zoals FreeSWITCH, Kamailio en OpenSIPS die melden (Lina Pro).</li>
+<li><b>Weergave hersteld op macOS 15.</b> De navigatiekolom heeft weer zijn volle breedte, en de uitleg bij de instellingen staat weer op zijn plaats.</li>
 </ul>]]></description>
-            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.6.0</h3>
+            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.7.0</h3>
 <ul>
-<li><b>Lina mówi po polsku i po ukraińsku.</b> Menu, ustawienia, powiadomienia i zdania, które słyszą dzwoniący: Lina jest teraz dostępna w jedenastu językach. Używa języka Twojego Maca albo tego, który wybierzesz w Ustawieniach, Ogólne.</li>
-<li><b>Pytanie wygląda jak pytanie.</b> W tekście na żywo zdanie, które zaczyna się od „czy” lub „чи”, kończy się znakiem zapytania. Gdy rozmówca prosi o oddzwonienie o konkretnej godzinie, Lina proponuje przypomnienie także po polsku i po ukraińsku (macOS 26, układ Apple, Lina Pro).</li>
+<li><b>Linia odrzucona przez pomyłkę wraca sama.</b> Po zmianie sieci lub wybudzeniu Maca niektórzy operatorzy mogli odrzucić poprawne hasło i linia pozostawała offline. Lina teraz unika takiej odmowy. Jeśli mimo to do niej dojdzie, spróbuje ponownie po 2 minutach, 15 minutach i godzinie, a powiadomienie poinformuje, że linia nie odbiera już połączeń.</li>
+<li><b>Twoje połączenia w CRM (Lina Pro).</b> Po zakończeniu rozmowy Lina zapisuje ją na karcie kontaktu w HubSpot lub Pipedrive, z czasem trwania, Twoją notatką i streszczeniem. Może też wysłać wiadomość do Zapier, Make lub n8n. Wszystko wychodzi prosto z Twojego Maca, nigdy nagranie ani transkrypcja. Włączysz to w Ustawieniach, Ogólne.</li>
+<li><b>Lina w aplikacji Skróty i w trybie Skupienie.</b> Zadzwoń, odbierz, rozłącz się, włącz tryb Nie przeszkadzać, nagraj rozmowę (Lina Pro) lub sprawdź ostatnie połączenie za pomocą skrótu. Tryb skupienia może też odrzucać połączenia, w Ustawieniach systemowych, Skupienie.</li>
+<li><b>Okres próbny zaczyna się od pierwszej linii.</b> 14 dni Lina Pro nie biegnie już od pierwszego uruchomienia, możesz więc spokojnie poczekać na dane od operatora. Lina uprzedzi Cię przed końcem.</li>
+<li><b>Monitorowanie numerów wewnętrznych w większej liczbie central.</b> Lina rozumie stan numerów wewnętrznych tak, jak ogłaszają go FreeSWITCH, Kamailio i OpenSIPS (Lina Pro).</li>
+<li><b>Poprawiony wygląd w macOS 15.</b> Pasek boczny ma znów pełną szerokość, a objaśnienia w ustawieniach wróciły na miejsce.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.6.0</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.7.0</h3>
 <ul>
-<li><b>A Lina fala polonês e ucraniano.</b> Menus, ajustes, notificações e frases ditas a quem liga: a Lina agora existe em onze idiomas. Ela segue o idioma do seu Mac, ou o que você escolher em Ajustes, Geral.</li>
-<li><b>Uma pergunta se lê como uma pergunta.</b> Em polonês e ucraniano, uma frase que começa com “czy” ou “чи” termina com um ponto de interrogação no texto ao vivo. Quando alguém pede para você ligar de volta em um horário, a Lina propõe o lembrete também nesses dois idiomas (macOS 26, chip da Apple, Lina Pro).</li>
+<li><b>Uma linha recusada por engano volta sozinha.</b> Depois de uma troca de rede ou ao sair do repouso, algumas operadoras podiam recusar uma senha correta, e a linha ficava offline. A Lina agora evita essa recusa. Se ela acontecer mesmo assim, a Lina tenta de novo após 2 minutos, 15 minutos e uma hora, e uma notificação avisa que a linha não recebe mais ligações.</li>
+<li><b>Suas ligações anotadas no seu CRM (Lina Pro).</b> No fim de uma ligação, a Lina a escreve na ficha do contato no HubSpot ou no Pipedrive, com a duração, a sua nota e o resumo. Ela também pode enviar uma mensagem ao Zapier, Make ou n8n. Tudo sai direto do seu Mac, nunca a gravação nem a transcrição. Ative em Ajustes, Geral.</li>
+<li><b>A Lina no app Atalhos e no Foco.</b> Ligar, atender, desligar, ativar o Não Perturbe, gravar (Lina Pro) ou recuperar a última ligação a partir de um atalho. Um Foco também pode recusar as ligações, em Ajustes do Sistema, Foco.</li>
+<li><b>O teste começa com a sua primeira linha.</b> Os 14 dias do Lina Pro não contam mais a partir da primeira abertura, então você pode esperar os dados da sua operadora. A Lina avisa antes do fim.</li>
+<li><b>Ramais monitorados em mais centrais.</b> A Lina entende o estado dos ramais como o anunciam FreeSWITCH, Kamailio e OpenSIPS (Lina Pro).</li>
+<li><b>Exibição corrigida no macOS 15.</b> A barra lateral recupera a sua largura, e as explicações dos ajustes o seu lugar.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.6.0</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.7.0</h3>
 <ul>
-<li><b>Lina говорит по-польски и по-украински.</b> Меню, настройки, уведомления и фразы для звонящих: теперь Lina доступна на одиннадцати языках. Она следует языку вашего Mac или языку, который вы выберете в Настройках, «Основные».</li>
-<li><b>Вопрос выглядит как вопрос.</b> В польском и украинском предложение, которое начинается с «czy» или «чи», в живом тексте заканчивается вопросительным знаком. Если собеседник просит перезвонить в определённое время, Lina предложит напоминание и на этих двух языках (macOS 26, чип Apple, Lina Pro).</li>
+<li><b>Линия, отклонённая по ошибке, возвращается сама.</b> После смены сети или выхода из сна некоторые операторы могли отклонить верный пароль, и линия оставалась отключённой. Теперь Lina избегает такого отказа. Если он всё же случится, она попробует снова через 2 минуты, 15 минут и час, а уведомление сообщит, что линия больше не принимает звонки.</li>
+<li><b>Ваши звонки в CRM (Lina Pro).</b> После звонка Lina записывает его в карточку контакта в HubSpot или Pipedrive вместе с длительностью, вашей заметкой и сводкой. Она может также отправить сообщение в Zapier, Make или n8n. Всё уходит прямо с вашего Mac, но никогда не запись разговора и не расшифровка. Включается в Настройках, «Основные».</li>
+<li><b>Lina в приложении «Быстрые команды» и в режиме «Фокусирование».</b> Позвонить, ответить, завершить вызов, включить «Не беспокоить», начать запись (Lina Pro) или узнать последний звонок можно быстрой командой. Режим фокусирования может и отклонять звонки, это настраивается в Системных настройках, «Фокусирование».</li>
+<li><b>Пробный период начинается с первой линии.</b> 14 дней Lina Pro больше не отсчитываются с первого запуска, поэтому можно спокойно дождаться данных от оператора. Lina предупредит вас до окончания срока.</li>
+<li><b>Отслеживаемые номера на большем числе АТС.</b> Lina понимает состояние внутренних номеров так, как его сообщают FreeSWITCH, Kamailio и OpenSIPS (Lina Pro).</li>
+<li><b>Исправлено отображение в macOS 15.</b> Боковое меню снова имеет полную ширину, а пояснения в настройках вернулись на место.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.6.0 ile gelen yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.7.0 ile gelen yenilikler</h3>
 <ul>
-<li><b>Lina artık Lehçe ve Ukraynaca konuşuyor.</b> Menüler, ayarlar, bildirimler ve arayanlara söylenen cümleler: Lina artık on bir dilde. Mac’inizin dilini ya da Ayarlar, Genel bölümünde seçtiğiniz dili izler.</li>
-<li><b>Soru, soru gibi okunuyor.</b> Lehçe ve Ukraynacada “czy” ya da “чи” ile başlayan bir cümle canlı metinde soru işaretiyle biter. Arayan kişi belirli bir saatte geri aranmak istediğinde Lina bu iki dilde de hatırlatma önerir (macOS 26, Apple çip, Lina Pro).</li>
+<li><b>Yanlışlıkla reddedilen hat kendiliğinden geri gelir.</b> Ağ değiştiğinde veya Mac uykudan uyandığında bazı operatörler doğru bir parolayı reddedebiliyor ve hat çevrimdışı kalıyordu. Lina artık bu reddi önlüyor. Yine de olursa 2 dakika, 15 dakika ve bir saat sonra yeniden dener ve bir bildirim, hattın artık arama almadığını size söyler.</li>
+<li><b>Aramalarınız CRM'inizde (Lina Pro).</b> Arama bittiğinde Lina onu süresi, notunuz ve özetiyle birlikte HubSpot veya Pipedrive'daki kişi kaydına yazar. Zapier, Make veya n8n'e de mesaj gönderebilir. Her şey doğrudan Mac'inizden gider; ses kaydı ve döküm asla gönderilmez. Ayarlar, Genel bölümünden açılır.</li>
+<li><b>Lina, Kestirmeler uygulamasında ve Odak'ta.</b> Bir kestirmeyle arayın, yanıtlayın, kapatın, Rahatsız Etme'yi açın, aramayı kaydedin (Lina Pro) veya son aramayı alın. Bir Odak da aramaları reddedebilir: Sistem Ayarları, Odak.</li>
+<li><b>Deneme süresi ilk hattınızla başlar.</b> Lina Pro'nun 14 günü artık ilk açılıştan itibaren sayılmıyor; operatörünüzün bilgilerini rahatça bekleyebilirsiniz. Lina süre bitmeden size haber verir.</li>
+<li><b>Daha çok santralde izlenen dahililer.</b> Lina, dahililerin durumunu FreeSWITCH, Kamailio ve OpenSIPS'in bildirdiği biçimde anlar (Lina Pro).</li>
+<li><b>macOS 15'te görünüm düzeltildi.</b> Kenar çubuğu yeniden tam genişliğinde, ayarlardaki açıklamalar da yerli yerinde.</li>
 </ul>]]></description>
-            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.6.0</h3>
+            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.7.0</h3>
 <ul>
-<li><b>Lina розмовляє українською та польською.</b> Меню, параметри, сповіщення та фрази для тих, хто телефонує: тепер Lina доступна одинадцятьма мовами. Вона використовує мову вашого Mac або ту, яку ви виберете в Параметрах, «Загальні».</li>
-<li><b>Запитання має вигляд запитання.</b> У тексті наживо речення, що починається з «чи» або «czy», закінчується знаком питання. Коли співрозмовник просить передзвонити о певній годині, Lina пропонує нагадування також українською та польською (macOS 26, чип Apple, Lina Pro).</li>
+<li><b>Лінія, відхилена помилково, повертається сама.</b> Після зміни мережі або виходу зі сну деякі оператори могли відхилити правильний пароль, і лінія залишалася вимкненою. Тепер Lina уникає такої відмови. Якщо вона все ж станеться, Lina спробує знову через 2 хвилини, 15 хвилин і годину, а сповіщення повідомить, що лінія більше не приймає дзвінків.</li>
+<li><b>Ваші дзвінки у CRM (Lina Pro).</b> Після дзвінка Lina записує його в картку контакту в HubSpot або Pipedrive разом із тривалістю, вашою нотаткою та підсумком. Вона також може надіслати повідомлення до Zapier, Make або n8n. Усе йде прямо з вашого Mac, але ніколи не запис розмови й не транскрипція. Вмикається в Параметрах, «Загальні».</li>
+<li><b>Lina в програмі «Швидкі команди» та в режимі «Зосередження».</b> Зателефонувати, відповісти, завершити виклик, увімкнути «Не турбувати», почати запис (Lina Pro) або дізнатися останній дзвінок можна швидкою командою. Режим зосередження може й відхиляти дзвінки, це налаштовується в Системних параметрах, «Зосередження».</li>
+<li><b>Пробний період починається з першої лінії.</b> 14 днів Lina Pro більше не відлічуються від першого запуску, тож можна спокійно дочекатися даних від оператора. Lina попередить вас до завершення.</li>
+<li><b>Моніторинг внутрішніх номерів на більшій кількості АТС.</b> Lina розуміє стан внутрішніх номерів так, як його повідомляють FreeSWITCH, Kamailio та OpenSIPS (Lina Pro).</li>
+<li><b>Виправлено вигляд у macOS 15.</b> Бічна панель знову має повну ширину, а пояснення в параметрах повернулися на місце.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.6.0/Lina-2.6.0.dmg" length="13113662" type="application/octet-stream" sparkle:edSignature="vTLI0Z2GcWxNYu7kzB5wUpXGaWEMeO9q7jKbVaDsMCbubfit7i2kywr3YqVLOmEYOFd176f5Xfr1bWJDpG/vAg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.7.0/Lina-2.7.0.dmg" length="13413013" type="application/octet-stream" sparkle:edSignature="ZMNa33uX8MokJkKXZmENUC/XEV9JbSHJ21Xyi+28yjOcKRUxuXuxpTCrEWuCEhsNKfJFlVBueFuzVL1wPXIdCg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.6.0/Lina67-66.delta" sparkle:deltaFrom="66" length="950038" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="OLLV8lKp7JwANcjweGyxBP0mHVvAsdvAPNsUmHp+p65X3WMEV/OG9sjXOf5PUbwkz9UiD1+FCoIbpN8WHKKKAQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.7.0/Lina69-67.delta" sparkle:deltaFrom="67" length="1587662" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="WNBksf1d56njAqsItWblUIXO3uLgQIv2G9PcPQwKml2rRCFSwNTq6IiA8ZEmHfTQURrq58Q9EU8Jbk/ZDK3ZDg=="/>
             </sparkle:deltas>
         </item>
     </channel>
