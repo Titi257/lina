@@ -3,59 +3,70 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.9.2</title>
-            <pubDate>Tue, 29 Dec 2026 11:38:32 +0100</pubDate>
+            <title>2.9.3</title>
+            <pubDate>Tue, 29 Dec 2026 14:38:09 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>75</sparkle:version>
-            <sparkle:shortVersionString>2.9.2</sparkle:shortVersionString>
+            <sparkle:version>76</sparkle:version>
+            <sparkle:shortVersionString>2.9.3</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.9.2</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.9.3</h3>
 <ul>
-<li><b>The speed of the voice.</b> Settings, Answering: a “Voice speed” slider makes the Mac voice that speaks to your callers slower or faster. Press the play button to hear the result. Your own recordings do not change.</li>
+<li><b>Missed calls on the Dock icon.</b> The Lina icon shows how many calls you missed, and so does History in the sidebar. Open the history and the number goes away.</li>
+<li><b>Calls answered on another phone.</b> When a desk phone on the same line takes the call, the history says “Answered on another device” and it no longer counts as missed, if your provider reports it.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.9.2</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.9.3</h3>
 <ul>
-<li><b>Die Sprechgeschwindigkeit.</b> Einstellungen, Anrufbeantworter: Mit dem Regler „Sprechgeschwindigkeit“ spricht die Mac-Stimme langsamer oder schneller mit Ihren Anrufern. Über die Wiedergabetaste hören Sie das Ergebnis. Ihre eigenen Aufnahmen ändern sich nicht.</li>
+<li><b>Verpasste Anrufe auf dem Dock-Symbol.</b> Das Symbol von Lina zeigt die Anzahl der verpassten Anrufe, ebenso „Verlauf“ in der Seitenleiste. Öffnen Sie den Verlauf, und die Zahl verschwindet.</li>
+<li><b>Anrufe, die an einem anderen Telefon angenommen wurden.</b> Nimmt ein Tischtelefon derselben Leitung den Anruf an, steht im Verlauf „Auf einem anderen Gerät angenommen“, und der Anruf zählt nicht mehr als verpasst, sofern Ihr Anbieter dies meldet.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.9.2</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.9.3</h3>
 <ul>
-<li><b>La velocidad de la voz.</b> Ajustes, Contestador: el control «Velocidad de la voz» hace más lenta o más rápida la voz del Mac que habla a quienes te llaman. Pulsa el botón de reproducción para oír el resultado. Tus propias grabaciones no cambian.</li>
+<li><b>Las llamadas perdidas en el icono del Dock.</b> El icono de Lina muestra cuántas llamadas has perdido, igual que Historial en la barra lateral. Abre el historial y el número desaparece.</li>
+<li><b>Las llamadas respondidas en otro teléfono.</b> Cuando un teléfono fijo de la misma línea responde la llamada, el historial indica «Respondida en otro dispositivo» y ya no cuenta como perdida, si tu operador lo comunica.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.9.2</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.9.3</h3>
 <ul>
-<li><b>La vitesse de la voix.</b> Préférences, Répondeur : le curseur « Vitesse de la voix » ralentit ou accélère la voix du Mac qui parle à vos appelants. Le bouton de lecture vous fait entendre le résultat. Vos propres enregistrements ne changent pas.</li>
+<li><b>Les appels manqués sur l’icône du Dock.</b> L’icône de Lina affiche le nombre d’appels manqués, tout comme Historique dans la barre latérale. Ouvrez l’historique et le nombre disparaît.</li>
+<li><b>Les appels décrochés sur un autre téléphone.</b> Quand un téléphone fixe de la même ligne prend l’appel, l’historique indique « Décroché sur un autre appareil » et l’appel ne compte plus comme manqué, si votre opérateur le signale.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.9.2</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.9.3</h3>
 <ul>
-<li><b>La velocità della voce.</b> Impostazioni, Segreteria: il cursore «Velocità della voce» rende più lenta o più veloce la voce del Mac che parla a chi ti chiama. Premi il pulsante di riproduzione per ascoltare il risultato. Le tue registrazioni non cambiano.</li>
+<li><b>Le chiamate perse sull’icona del Dock.</b> L’icona di Lina mostra quante chiamate hai perso, come Cronologia nella barra laterale. Apri la cronologia e il numero scompare.</li>
+<li><b>Le chiamate a cui si è risposto da un altro telefono.</b> Quando un telefono fisso della stessa linea prende la chiamata, la cronologia indica «Risposto su un altro dispositivo» e la chiamata non conta più come persa, se il tuo operatore lo segnala.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.9.2</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.9.3</h3>
 <ul>
-<li><b>De snelheid van de stem.</b> Instellingen, Antwoordapparaat: met de schuifregelaar ‘Spreeksnelheid’ praat de Mac-stem langzamer of sneller tegen je bellers. Klik op de afspeelknop om het resultaat te horen. Je eigen opnamen veranderen niet.</li>
+<li><b>Gemiste oproepen op het Dock-symbool.</b> Het symbool van Lina toont hoeveel oproepen je hebt gemist, net als Geschiedenis in de navigatiekolom. Open de geschiedenis en het getal verdwijnt.</li>
+<li><b>Oproepen die op een andere telefoon zijn beantwoord.</b> Als een vaste telefoon op dezelfde lijn de oproep aanneemt, staat in de geschiedenis ‘Op een ander apparaat beantwoord’ en telt de oproep niet meer als gemist, als je provider dit doorgeeft.</li>
 </ul>]]></description>
-            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.9.2</h3>
+            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.9.3</h3>
 <ul>
-<li><b>Szybkość głosu.</b> Ustawienia, Sekretarka: suwak „Szybkość mowy” spowalnia lub przyspiesza głos Maca, który mówi do osób dzwoniących. Kliknij przycisk odtwarzania, aby usłyszeć efekt. Twoje własne nagrania się nie zmieniają.</li>
+<li><b>Nieodebrane połączenia na ikonie w Docku.</b> Ikona Lina pokazuje liczbę nieodebranych połączeń, podobnie jak Historia na pasku bocznym. Otwórz historię, a liczba zniknie.</li>
+<li><b>Połączenia odebrane na innym telefonie.</b> Gdy połączenie odbierze telefon biurkowy na tej samej linii, historia pokazuje „Odebrane na innym urządzeniu” i połączenie nie liczy się już jako nieodebrane, jeśli Twój operator to zgłasza.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.9.2</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.9.3</h3>
 <ul>
-<li><b>A velocidade da voz.</b> Ajustes, Secretária: o controle “Velocidade da voz” deixa mais lenta ou mais rápida a voz do Mac que fala com quem liga para você. Clique no botão de reprodução para ouvir o resultado. Suas próprias gravações não mudam.</li>
+<li><b>As chamadas perdidas no ícone do Dock.</b> O ícone da Lina mostra quantas chamadas você perdeu, assim como Histórico na barra lateral. Abra o histórico e o número desaparece.</li>
+<li><b>As chamadas atendidas em outro telefone.</b> Quando um telefone de mesa da mesma linha atende a chamada, o histórico indica “Atendida em outro dispositivo” e ela não conta mais como perdida, se a sua operadora informar isso.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.9.2</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.9.3</h3>
 <ul>
-<li><b>Скорость голоса.</b> Настройки, Автоответчик: ползунок «Скорость речи» замедляет или ускоряет голос Mac, который говорит со звонящими. Нажмите кнопку воспроизведения, чтобы услышать результат. Ваши собственные записи не меняются.</li>
+<li><b>Пропущенные вызовы на значке в Dock.</b> Значок Lina показывает число пропущенных вызовов, как и раздел «История» в боковом меню. Откройте историю, и число исчезнет.</li>
+<li><b>Вызовы, принятые на другом телефоне.</b> Если вызов принят на настольном телефоне той же линии, в истории указано «Принят на другом устройстве», и он больше не считается пропущенным, если ваш оператор сообщает об этом.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.9.2'deki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.9.3'teki yenilikler</h3>
 <ul>
-<li><b>Sesin hızı.</b> Ayarlar, Telesekreter: “Konuşma hızı” kaydırıcısı, arayanlarla konuşan Mac sesini yavaşlatır veya hızlandırır. Sonucu duymak için oynatma düğmesine tıklayın. Kendi kayıtlarınız değişmez.</li>
+<li><b>Dock simgesinde cevapsız aramalar.</b> Lina simgesi, kenar çubuğundaki Geçmiş gibi, kaç aramayı kaçırdığınızı gösterir. Geçmişi açtığınızda sayı kaybolur.</li>
+<li><b>Başka bir telefonda yanıtlanan aramalar.</b> Aynı hattaki bir masa telefonu aramayı yanıtladığında geçmişte “Başka bir cihazda yanıtlandı” yazar ve operatörünüz bunu bildiriyorsa arama artık cevapsız sayılmaz.</li>
 </ul>]]></description>
-            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.9.2</h3>
+            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.9.3</h3>
 <ul>
-<li><b>Швидкість голосу.</b> Параметри, Автовідповідач: повзунок «Швидкість мовлення» сповільнює або пришвидшує голос Mac, який говорить з абонентами. Натисніть кнопку відтворення, щоб почути результат. Ваші власні записи не змінюються.</li>
+<li><b>Пропущені виклики на значку в Dock.</b> Значок Lina показує кількість пропущених викликів, як і розділ «Історія» на бічній панелі. Відкрийте історію, і число зникне.</li>
+<li><b>Виклики, прийняті на іншому телефоні.</b> Якщо виклик прийнято на настільному телефоні тієї самої лінії, в історії вказано «Прийнято на іншому пристрої», і він більше не вважається пропущеним, якщо ваш оператор повідомляє про це.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.9.2/Lina-2.9.2.dmg" length="13778387" type="application/octet-stream" sparkle:edSignature="0QjXpGrpyHAuxjzxPu/1y7VcbNU9dMpxxIJdv/1W7GZi/W2dhUIR/S3KWQQImklSAmCfldv98rqJVCIs1Z81DA=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.9.3/Lina-2.9.3.dmg" length="13800824" type="application/octet-stream" sparkle:edSignature="JkwxzA5kXSn82GQO5CAQarn/Qjlc4Hlb2XVbmI1rqDCK83b/Hdse9uuM3dWQRRWLGlMowHr8nBmf1qsUpLqACA=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.9.2/Lina75-74.delta" sparkle:deltaFrom="74" length="938790" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="iHGc8Mh1PRJdaWhRAviN4lc0vMbsEt16oQ0VtRZ2dYJhOW2VQBbI1Y3Lsfkt0Chb8qA+RKz0PNdRcBmAH8lVAg=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.9.3/Lina76-75.delta" sparkle:deltaFrom="75" length="1102370" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="EOYmNQIuf3lfF0doXwKDrGVfdLs2YW382AfVH/UQePCqAkXqQdiwBqcLcBe8A1IjxHb3/sV+uBPqDYdeXxtGAg=="/>
             </sparkle:deltas>
         </item>
     </channel>
