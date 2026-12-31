@@ -10,7 +10,7 @@ En installant ou en utilisant le Logiciel, vous (« l'Utilisateur ») acceptez l
 
 - **Version gratuite :** le Logiciel se télécharge et s'utilise gratuitement, sans limite de durée, avec un seul compte SIP actif.
 - **Essai de Lina Pro :** pendant 14 jours à compter de la première ligne connectée ou de la première fonction Lina Pro essayée, toutes les fonctions de Lina Pro sont disponibles.
-- **Lina Pro :** une clé de licence achetée débloque l'enregistrement des appels, les noms, photos et listes des Contacts du Mac, les comptes SIP multiples, le transfert supervisé, la conférence à trois, la transcription des appels enregistrés, la supervision des postes avec interception d'appel, jusqu'à 30 appels simultanés, la fiche du CRM à chaque appel, l'historique des 1 000 derniers appels avec son export, les statistiques d'appels, les horaires de disponibilité, les notes d'appel, les rappels, la question posée aux inconnus et la prise de message, la transcription en direct, l'annuaire d'équipe et l'annuaire de l'entreprise.
+- **Lina Pro :** une clé de licence achetée débloque l'enregistrement des appels, les noms, photos et listes des Contacts du Mac, les comptes SIP multiples, le transfert supervisé, la conférence à trois, la transcription des appels enregistrés, la supervision des postes avec interception d'appel, jusqu'à 30 appels simultanés, la fiche du CRM à chaque appel, l'historique des 50 000 derniers appels avec son export, les statistiques d'appels, les horaires de disponibilité, les notes d'appel, les rappels, la question posée aux inconnus et la prise de message, la transcription en direct, l'annuaire d'équipe et l'annuaire de l'entreprise.
 
 Le Logiciel est **concédé sous licence, non vendu**.
 
