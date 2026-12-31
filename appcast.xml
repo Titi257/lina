@@ -3,103 +3,81 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.11.0</title>
-            <pubDate>Thu, 31 Dec 2026 14:09:09 +0100</pubDate>
+            <title>2.11.1</title>
+            <pubDate>Thu, 31 Dec 2026 20:17:48 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>80</sparkle:version>
-            <sparkle:shortVersionString>2.11.0</sparkle:shortVersionString>
+            <sparkle:version>81</sparkle:version>
+            <sparkle:shortVersionString>2.11.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.11.0</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.11.1</h3>
 <ul>
-<li><b>End-to-end encryption.</b> Your calls can be encrypted from one phone to the other, with a key your provider does not know. The option is free and sits in your line’s settings, under Advanced.</li>
-<li><b>When it applies.</b> The other person needs Lina, Linphone or another app that speaks ZRTP, and your PBX or provider must pass the voice on without opening it. Some do open it, and the call then works as before.</li>
-<li><b>A code to be sure.</b> Four characters show during the call. If they are the same on both sides, nobody has slipped in between you. Compare them once, and Lina recognizes that phone from then on.</li>
-<li><b>Between two Linas, a post-quantum key.</b> It is designed to withstand future quantum computers too.</li>
-<li><b>Never in the clear without you.</b> If the protection is interrupted during a call, your voice stops going out until you choose to continue without encryption.</li>
+<li><b>Readable buttons on macOS 27.</b> With two calls at once, “Transfer” was written in black on blue and the red and green symbols turned black. They have their colors back.</li>
+<li><b>Dimmed buttons you can read again.</b> The call button before you dial a number, or the hold button during a conference, had almost faded away.</li>
+<li><b>Everything lined up.</b> In the statistics, the missed calls card no longer sits lower than the others. In the compact window, the buttons of a call now stand right under each other.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.11.0</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.11.1</h3>
 <ul>
-<li><b>Ende-zu-Ende-Verschlüsselung.</b> Ihre Anrufe können von einem Telefon zum anderen verschlüsselt werden, mit einem Schlüssel, den Ihr Anbieter nicht kennt. Die Option ist kostenlos und steht in den Einstellungen Ihrer Leitung unter „Erweitert“.</li>
-<li><b>Wann sie greift.</b> Die Gegenseite braucht Lina, Linphone oder ein anderes Programm mit ZRTP, und Ihre Telefonanlage oder Ihr Anbieter muss die Sprache weiterleiten, ohne sie zu öffnen. Manche öffnen sie, dann läuft der Anruf wie bisher.</li>
-<li><b>Ein Code zur Sicherheit.</b> Während des Anrufs erscheinen vier Zeichen. Sind sie auf beiden Seiten gleich, hat sich niemand dazwischengeschaltet. Einmal verglichen, erkennt Lina dieses Telefon danach wieder.</li>
-<li><b>Zwischen zwei Lina ein Post-Quanten-Schlüssel.</b> Er ist dafür ausgelegt, auch künftigen Quantencomputern standzuhalten.</li>
-<li><b>Nie unverschlüsselt ohne Sie.</b> Wird der Schutz während des Anrufs unterbrochen, wird Ihre Stimme nicht mehr übertragen, bis Sie sich entscheiden, ohne Verschlüsselung fortzufahren.</li>
+<li><b>Lesbare Tasten unter macOS 27.</b> Bei zwei Anrufen gleichzeitig stand „Weiterleiten“ schwarz auf Blau, und die roten und grünen Symbole wurden schwarz. Sie haben ihre Farben wieder.</li>
+<li><b>Abgeblendete Tasten sind wieder lesbar.</b> Die Anruftaste vor dem Wählen einer Nummer und die Taste zum Halten während einer Konferenz waren kaum noch zu erkennen.</li>
+<li><b>Alles auf einer Linie.</b> In den Statistiken sitzt die Karte der verpassten Anrufe nicht mehr tiefer als die anderen. Im kompakten Fenster stehen die Tasten eines Anrufs jetzt genau untereinander.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.11.0</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.11.1</h3>
 <ul>
-<li><b>Cifrado de extremo a extremo.</b> Tus llamadas pueden cifrarse de un teléfono al otro, con una clave que tu operador no conoce. La opción es gratuita y está en los ajustes de tu línea, en Avanzado.</li>
-<li><b>Cuándo se aplica.</b> La otra persona necesita Lina, Linphone u otra aplicación que hable ZRTP, y tu centralita o tu operador debe transmitir la voz sin abrirla. Algunos la abren, y entonces la llamada funciona como antes.</li>
-<li><b>Un código para estar seguros.</b> Durante la llamada aparecen cuatro caracteres. Si son los mismos en los dos lados, nadie se ha colado entre vosotros. Comparadlos una vez y Lina reconocerá después ese teléfono.</li>
-<li><b>Entre dos Lina, una clave poscuántica.</b> Está pensada para resistir también a los futuros ordenadores cuánticos.</li>
-<li><b>Nunca sin cifrar sin tu permiso.</b> Si la protección se interrumpe durante la llamada, tu voz deja de salir hasta que elijas continuar sin cifrado.</li>
+<li><b>Botones legibles en macOS 27.</b> Con dos llamadas a la vez, «Transferir» se veía en negro sobre azul y los símbolos rojos y verdes se volvían negros. Han recuperado sus colores.</li>
+<li><b>Los botones atenuados se leen de nuevo.</b> El botón de llamada antes de marcar un número, o el de espera durante una conferencia, casi habían desaparecido.</li>
+<li><b>Todo mejor alineado.</b> En las estadísticas, la tarjeta de las llamadas perdidas ya no queda más baja que las demás. En la ventana compacta, los botones de una llamada quedan ahora justo unos debajo de otros.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.11.0</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.11.1</h3>
 <ul>
-<li><b>Chiffrement de bout en bout.</b> Vos appels peuvent être chiffrés d’un téléphone à l’autre, avec une clé que votre opérateur ne connaît pas. L’option est gratuite et se trouve dans les réglages de votre ligne, partie Avancé.</li>
-<li><b>Quand il s’applique.</b> Votre correspondant doit avoir Lina, Linphone ou un autre logiciel qui parle ZRTP, et votre standard ou votre opérateur doit transmettre la voix sans l’ouvrir. Certains l’ouvrent, et l’appel passe alors comme avant.</li>
-<li><b>Un code pour en être sûr.</b> Quatre caractères s’affichent pendant l’appel. S’ils sont les mêmes des deux côtés, personne ne s’est glissé entre vous. Comparez-les une fois, Lina reconnaît ensuite ce téléphone.</li>
-<li><b>Entre deux Lina, une clé post-quantique.</b> Elle est conçue pour résister aussi aux futurs ordinateurs quantiques.</li>
-<li><b>Jamais en clair sans vous.</b> Si la protection s’interrompt pendant l’appel, votre voix ne part plus tant que vous n’avez pas choisi de continuer sans chiffrement.</li>
+<li><b>Des boutons lisibles sur macOS 27.</b> Avec deux appels en même temps, « Transférer » s’écrivait en noir sur bleu et les symboles rouges et verts devenaient noirs. Ils ont retrouvé leurs couleurs.</li>
+<li><b>Les boutons grisés se lisent à nouveau.</b> Le bouton d’appel avant de composer un numéro, ou la mise en attente pendant une conférence, étaient presque effacés.</li>
+<li><b>Des alignements plus nets.</b> Dans les statistiques, la carte des appels manqués est de nouveau à la hauteur des autres. En fenêtre compacte, les boutons d’un appel tombent pile les uns sous les autres.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.11.0</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.11.1</h3>
 <ul>
-<li><b>Crittografia end-to-end.</b> Le tue chiamate possono essere crittografate da un telefono all’altro, con una chiave che il tuo operatore non conosce. L’opzione è gratuita e si trova nelle impostazioni della linea, in Avanzate.</li>
-<li><b>Quando si applica.</b> L’altra persona deve avere Lina, Linphone o un’altra app che parli ZRTP, e il tuo centralino o il tuo operatore deve trasmettere la voce senza aprirla. Alcuni la aprono, e allora la chiamata funziona come prima.</li>
-<li><b>Un codice per esserne certi.</b> Durante la chiamata compaiono quattro caratteri. Se sono gli stessi da entrambe le parti, nessuno si è messo in mezzo. Confrontali una volta e Lina riconoscerà poi quel telefono.</li>
-<li><b>Tra due Lina, una chiave post-quantistica.</b> È progettata per resistere anche ai futuri computer quantistici.</li>
-<li><b>Mai in chiaro senza di te.</b> Se la protezione si interrompe durante la chiamata, la tua voce non parte più finché non scegli di continuare senza crittografia.</li>
+<li><b>Pulsanti leggibili su macOS 27.</b> Con due chiamate insieme, «Trasferisci» era scritto in nero su blu e i simboli rossi e verdi diventavano neri. Hanno ritrovato i loro colori.</li>
+<li><b>I pulsanti attenuati si leggono di nuovo.</b> Il pulsante di chiamata prima di comporre un numero, o quello di attesa durante una conferenza, erano quasi scomparsi.</li>
+<li><b>Tutto allineato.</b> Nelle statistiche, la scheda delle chiamate perse non è più in basso rispetto alle altre. Nella finestra compatta, i pulsanti di una chiamata ora stanno esattamente uno sotto l’altro.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.11.0</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.11.1</h3>
 <ul>
-<li><b>End-to-end-versleuteling.</b> Je gesprekken kunnen van de ene telefoon tot de andere worden versleuteld, met een sleutel die je provider niet kent. De optie is gratis en staat in de instellingen van je lijn, onder Geavanceerd.</li>
-<li><b>Wanneer het werkt.</b> De ander heeft Lina, Linphone of een andere app met ZRTP nodig, en je telefooncentrale of provider moet de spraak doorgeven zonder die te openen. Sommige openen de spraak wel, en dan verloopt het gesprek zoals voorheen.</li>
-<li><b>Een code om zeker te zijn.</b> Tijdens het gesprek verschijnen vier tekens. Zijn ze aan beide kanten hetzelfde, dan zit er niemand tussen. Vergelijk ze één keer en Lina herkent die telefoon voortaan.</li>
-<li><b>Tussen twee Lina’s een post-kwantumsleutel.</b> Die is ontworpen om ook toekomstige kwantumcomputers te weerstaan.</li>
-<li><b>Nooit onversleuteld zonder jou.</b> Als de beveiliging tijdens een gesprek wordt onderbroken, gaat je stem niet meer weg tot je kiest om zonder versleuteling door te gaan.</li>
+<li><b>Leesbare knoppen op macOS 27.</b> Bij twee oproepen tegelijk stond ‘Verbind door’ in zwart op blauw en werden de rode en groene symbolen zwart. Ze hebben hun kleuren terug.</li>
+<li><b>Gedimde knoppen zijn weer leesbaar.</b> De belknop voordat je een nummer kiest en de wachtknop tijdens een conferentie waren bijna niet meer te zien.</li>
+<li><b>Alles netjes op één lijn.</b> In de statistieken staat de kaart met gemiste oproepen niet meer lager dan de andere. In het compacte venster staan de knoppen van een oproep nu precies onder elkaar.</li>
 </ul>]]></description>
-            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.11.0</h3>
+            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.11.1</h3>
 <ul>
-<li><b>Szyfrowanie od końca do końca.</b> Twoje rozmowy mogą być szyfrowane od jednego telefonu do drugiego kluczem, którego operator nie zna. Opcja jest bezpłatna i znajduje się w ustawieniach linii, w sekcji Zaawansowane.</li>
-<li><b>Kiedy działa.</b> Rozmówca musi mieć Linę, Linphone lub inny program z ZRTP, a Twoja centrala lub operator musi przekazywać głos bez otwierania go. Niektórzy go otwierają i wtedy połączenie działa jak dotąd.</li>
-<li><b>Kod, który daje pewność.</b> Podczas rozmowy widać cztery znaki. Jeśli po obu stronach są takie same, nikt się między Wami nie znalazł. Wystarczy porównać je raz, potem Lina rozpoznaje ten telefon.</li>
-<li><b>Między dwiema Linami klucz postkwantowy.</b> Zaprojektowano go tak, aby oparł się także przyszłym komputerom kwantowym.</li>
-<li><b>Nigdy bez szyfrowania bez Twojej zgody.</b> Jeśli ochrona zostanie przerwana podczas rozmowy, Twój głos nie jest wysyłany, dopóki nie wybierzesz kontynuowania bez szyfrowania.</li>
+<li><b>Czytelne przyciski w macOS 27.</b> Przy dwóch połączeniach naraz napis „Przekaż” był czarny na niebieskim tle, a czerwone i zielone symbole stawały się czarne. Odzyskały swoje kolory.</li>
+<li><b>Przygaszone przyciski znów są czytelne.</b> Przycisk połączenia przed wybraniem numeru i przycisk zawieszenia podczas konferencji były prawie niewidoczne.</li>
+<li><b>Wszystko wyrównane.</b> W statystykach karta nieodebranych połączeń nie jest już niżej niż pozostałe. W małym oknie przyciski podczas połączenia są teraz dokładnie jeden pod drugim.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.11.0</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.11.1</h3>
 <ul>
-<li><b>Criptografia de ponta a ponta.</b> Suas ligações podem ser criptografadas de um telefone ao outro, com uma chave que a sua operadora não conhece. A opção é gratuita e fica nos ajustes da linha, em Avançado.</li>
-<li><b>Quando ela se aplica.</b> A outra pessoa precisa ter a Lina, o Linphone ou outro aplicativo que fale ZRTP, e o seu PABX ou a sua operadora deve transmitir a voz sem abri-la. Alguns a abrem, e a ligação então funciona como antes.</li>
-<li><b>Um código para ter certeza.</b> Quatro caracteres aparecem durante a ligação. Se forem os mesmos dos dois lados, ninguém se colocou entre vocês. Compare-os uma vez e a Lina passa a reconhecer aquele telefone.</li>
-<li><b>Entre duas Linas, uma chave pós-quântica.</b> Ela foi projetada para resistir também aos futuros computadores quânticos.</li>
-<li><b>Nunca sem criptografia sem você.</b> Se a proteção for interrompida durante a ligação, a sua voz para de sair até você escolher continuar sem criptografia.</li>
+<li><b>Botões legíveis no macOS 27.</b> Com duas chamadas ao mesmo tempo, “Transferir” aparecia em preto sobre azul e os símbolos vermelhos e verdes ficavam pretos. Eles recuperaram as cores.</li>
+<li><b>Os botões esmaecidos voltaram a ser legíveis.</b> O botão de ligar antes de digitar um número, ou o de espera durante uma conferência, estavam quase apagados.</li>
+<li><b>Tudo alinhado.</b> Nas estatísticas, o cartão das chamadas perdidas não fica mais abaixo dos outros. Na janela compacta, os botões de uma chamada agora ficam exatamente uns embaixo dos outros.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.11.0</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.11.1</h3>
 <ul>
-<li><b>Сквозное шифрование.</b> Ваши звонки могут шифроваться от одного телефона до другого ключом, которого оператор не знает. Функция бесплатна и находится в настройках линии, в разделе «Дополнительно».</li>
-<li><b>Когда оно действует.</b> У собеседника должна быть Lina, Linphone или другая программа с ZRTP, а ваша АТС или оператор должны передавать голос, не вскрывая его. Некоторые его вскрывают, и тогда звонок проходит как раньше.</li>
-<li><b>Код для уверенности.</b> Во время звонка видны четыре символа. Если они одинаковы с обеих сторон, между вами никого нет. Сравните их один раз, и дальше Lina будет узнавать этот телефон.</li>
-<li><b>Между двумя Lina действует постквантовый ключ.</b> Он рассчитан на то, чтобы устоять и перед будущими квантовыми компьютерами.</li>
-<li><b>Никогда без шифрования без вашего согласия.</b> Если защита прервётся во время звонка, ваш голос не передаётся, пока вы не выберете продолжить без шифрования.</li>
+<li><b>Читаемые кнопки в macOS 27.</b> При двух вызовах одновременно надпись «Перевести» была чёрной на синем, а красные и зелёные значки становились чёрными. Теперь цвета вернулись.</li>
+<li><b>Неактивные кнопки снова видны.</b> Кнопка вызова до набора номера и кнопка удержания во время конференции были почти незаметны.</li>
+<li><b>Всё выровнено.</b> В статистике карточка пропущенных вызовов больше не стоит ниже остальных. В компактном окне кнопки во время вызова теперь стоят ровно друг под другом.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.11.0 ile gelen yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.11.1'deki yenilikler</h3>
 <ul>
-<li><b>Uçtan uca şifreleme.</b> Aramalarınız, operatörünüzün bilmediği bir anahtarla bir telefondan diğerine şifrelenebilir. Seçenek ücretsizdir ve hattınızın ayarlarında, İleri Düzey bölümündedir.</li>
-<li><b>Ne zaman geçerli olur?</b> Karşı tarafta Lina, Linphone veya ZRTP konuşan başka bir uygulama olmalı ve santraliniz ya da operatörünüz sesi açmadan iletmelidir. Bazıları sesi açar; o zaman arama eskisi gibi çalışır.</li>
-<li><b>Emin olmak için bir kod.</b> Arama sırasında dört karakter görünür. İki tarafta da aynıysa araya kimse girmemiştir. Bir kez karşılaştırın, Lina o telefonu sonra kendisi tanır.</li>
-<li><b>İki Lina arasında kuantum sonrası bir anahtar.</b> Gelecekteki kuantum bilgisayarlara da dayanacak şekilde tasarlanmıştır.</li>
-<li><b>Size sormadan asla şifresiz değil.</b> Koruma arama sırasında kesilirse, şifreleme olmadan devam etmeyi seçene kadar sesiniz gönderilmez.</li>
+<li><b>macOS 27'de okunaklı düğmeler.</b> Aynı anda iki arama varken “Aktar” mavi üzerine siyah yazılıyor, kırmızı ve yeşil simgeler siyaha dönüyordu. Renkleri geri geldi.</li>
+<li><b>Soluk düğmeler yeniden okunuyor.</b> Numara girilmeden önceki arama düğmesi ve konferans sırasındaki bekletme düğmesi neredeyse görünmüyordu.</li>
+<li><b>Her şey hizalı.</b> İstatistiklerde cevapsız aramalar kartı artık diğerlerinden aşağıda durmuyor. Kompakt pencerede arama sırasındaki düğmeler artık tam alt alta geliyor.</li>
 </ul>]]></description>
-            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.11.0</h3>
+            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.11.1</h3>
 <ul>
-<li><b>Наскрізне шифрування.</b> Ваші дзвінки можуть шифруватися від одного телефона до іншого ключем, якого оператор не знає. Функція безкоштовна й розташована в параметрах лінії, у розділі «Додатково».</li>
-<li><b>Коли воно діє.</b> Співрозмовник повинен мати Lina, Linphone або іншу програму з ZRTP, а ваша АТС чи оператор має передавати голос, не розкриваючи його. Деякі його розкривають, і тоді дзвінок відбувається як раніше.</li>
-<li><b>Код для певності.</b> Під час дзвінка видно чотири символи. Якщо вони однакові з обох боків, між вами нікого немає. Порівняйте їх один раз, і далі Lina впізнаватиме цей телефон.</li>
-<li><b>Між двома Lina діє постквантовий ключ.</b> Його розроблено так, щоб він устояв і перед майбутніми квантовими комп’ютерами.</li>
-<li><b>Ніколи без шифрування без вашої згоди.</b> Якщо захист перерветься під час дзвінка, ваш голос не передається, доки ви не виберете продовжити без шифрування.</li>
+<li><b>Читабельні кнопки в macOS 27.</b> Під час двох викликів одночасно напис «Перевести» був чорним на синьому, а червоні й зелені значки ставали чорними. Тепер кольори повернулися.</li>
+<li><b>Неактивні кнопки знову видно.</b> Кнопка виклику до набору номера та кнопка утримання під час конференції були майже непомітні.</li>
+<li><b>Усе вирівняно.</b> У статистиці картка пропущених викликів більше не стоїть нижче за інші. У компактному вікні кнопки під час виклику тепер стоять рівно одна під одною.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.11.0/Lina-2.11.0.dmg" length="11515207" type="application/octet-stream" sparkle:edSignature="7rtOo8R7Q0bqm5WrjsmgdlGAU5iERxl/7y9c0J2nHEwdgXn6WzYDN2MWV+DUwGIeTUHi31nIUkwnfUdTvq8BBg=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.11.1/Lina-2.11.1.dmg" length="11528849" type="application/octet-stream" sparkle:edSignature="Nqr99iV9GU0rqsnC7Fybkqf5C5nXVUyZhEQVgPKLlC3uuwGb+860cBEhUhLVS/EA1l3Yz4Y23MXmsNtWLx2bDg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.11.0/Lina80-77.delta" sparkle:deltaFrom="77" length="1224538" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,uk,es,it,tr,pl,pt-BR" sparkle:edSignature="ItpVN4Jx8GtIkSyMDK8ECwWdztzHrFB1kwWq+Ct9g6jsG0OsNg0dy5cm+RVqbqnSbjiMGAZG3XDTR4miYaPxBQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.11.1/Lina81-80.delta" sparkle:deltaFrom="80" length="1067954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,uk,es,it,tr,pl,pt-BR" sparkle:edSignature="/1ylaluskdVBY71dN2S1AQb0BOwStxOlIr5/7Zy4V69sXg18yHfuz3n9ZKd7Qzg5GyLCKANsnjT0JQx0lKWTBw=="/>
             </sparkle:deltas>
         </item>
     </channel>
