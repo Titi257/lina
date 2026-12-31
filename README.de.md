@@ -25,7 +25,7 @@ Telefonieren Sie auf Ihrem Mac mit jedem SIP-Anbieter oder jeder Telefonanlage (
 - **Unerwünschte Anrufe gestoppt:** Sperrliste für Nummern und Vorwahlen, Anrufe ohne Rufnummer auf Wunsch abgelehnt, Werbe- und Sonderrufnummern anhand der öffentlichen Nummernpläne gekennzeichnet, Kurzbefehl zum Ablehnen, ohne die Arbeit zu verlassen.
 - **Eine Leitung, die sagt, warum sie scheitert:** Der Verbindungsassistent prüft die Serveradresse, die Antwort des Servers und Ihre Anmeldung und sagt Ihnen, was zu ändern ist. Einrichtungsanleitungen für viele Anbieter und Telefonanlagen finden Sie auf der [Website](https://lina-softphone.com/de).
 - **Textnachrichten** zwischen SIP-Benutzern desselben Anbieters oder derselben Anlage (SIP MESSAGE) und HD-Sprache mit G.722 und Opus.
-- **Überprüfbare Sicherheit:** Signalisierung über TLS und Sprache über SRTP, mit einer ehrlichen Anzeige, die „verschlüsselt“ nur dann zeigt, wenn der Ton es wirklich ist.
+- **Überprüfbare Sicherheit:** Signalisierung über TLS und Sprache über SRTP, mit einer ehrlichen Anzeige, die „verschlüsselt“ nur dann zeigt, wenn der Ton es wirklich ist. Optional gibt es Ende-zu-Ende-Verschlüsselung (ZRTP) mit einem Schlüssel, den Ihr Anbieter nicht hat, wenn die Gegenseite Lina, Linphone oder ein anderes Programm mit ZRTP nutzt und Ihre Telefonanlage oder Ihr Anbieter die Sprache weiterleitet, ohne sie zu öffnen.
 - **Für den Mac gemacht:** Steuerung über die Menüleiste, Mitteilungen mit Annehmen / Ablehnen, „Nicht stören“, ein globaler Kurzbefehl (⌃⌥Leertaste) zum Annehmen oder Auflegen, automatische Updates.
 - **Privat:** kein Benutzerkonto, keine Telemetrie. Passwörter bleiben im macOS-Schlüsselbund, alles andere bleibt auf Ihrem Mac.
 

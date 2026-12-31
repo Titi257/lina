@@ -3,147 +3,103 @@
     <channel>
         <title>Lina</title>
         <item>
-            <title>2.10.0</title>
-            <pubDate>Thu, 31 Dec 2026 08:42:52 +0100</pubDate>
+            <title>2.11.0</title>
+            <pubDate>Thu, 31 Dec 2026 14:09:09 +0100</pubDate>
             <sparkle:fullReleaseNotesLink>https://github.com/Titi257/lina/releases</sparkle:fullReleaseNotesLink>
-            <sparkle:version>77</sparkle:version>
-            <sparkle:shortVersionString>2.10.0</sparkle:shortVersionString>
+            <sparkle:version>80</sparkle:version>
+            <sparkle:shortVersionString>2.11.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description><![CDATA[<h3>What's new in Lina 2.10.0</h3>
+            <description><![CDATA[<h3>What's new in Lina 2.11.0</h3>
 <ul>
-<li><b>The voice without delay.</b> What you hear and what you say go through Lina almost at once: 0.2 seconds less on the way in and 0.1 on the way out, measured against the previous version. You stop talking over each other.</li>
-<li><b>Clearer on a poor network.</b> Lina adapts to the network throughout the call. A missing piece of sound is filled with the voice itself, and jitter no longer chops words.</li>
-<li><b>Ready sooner.</b> Your line connects in half the time at launch, and Lina takes up 5 MB less.</li>
-<li><b>Half the memory.</b> Lina now uses half as much memory on your Mac, at rest and during a call. What you see has not changed.</li>
-<li><b>Music stays closed.</b> A Bluetooth headset that wakes up no longer opens the Music app, once you turn this on in Settings, General. Spotify and your videos still obey the headset.</li>
-<li><b>A moon in the Dock.</b> While Do Not Disturb is on, Lina’s icon wears a moon, even with its window closed. The same goes for a Focus, or outside your hours, when Lina turns calls away.</li>
-<li><b>Your whole history.</b> Lina Pro now keeps your last 50,000 calls, with their notes. Until now the oldest ones went once you passed 1,000.</li>
-<li><b>A second line from a file.</b> Adding a second line with a configuration file or a backup now starts the free trial of Lina Pro, as adding it by hand does.</li>
-<li><b>The end of the trial.</b> Its message no longer pushes the dial pad out of a small window.</li>
+<li><b>End-to-end encryption.</b> Your calls can be encrypted from one phone to the other, with a key your provider does not know. The option is free and sits in your line’s settings, under Advanced.</li>
+<li><b>When it applies.</b> The other person needs Lina, Linphone or another app that speaks ZRTP, and your PBX or provider must pass the voice on without opening it. Some do open it, and the call then works as before.</li>
+<li><b>A code to be sure.</b> Four characters show during the call. If they are the same on both sides, nobody has slipped in between you. Compare them once, and Lina recognizes that phone from then on.</li>
+<li><b>Between two Linas, a post-quantum key.</b> It is designed to withstand future quantum computers too.</li>
+<li><b>Never in the clear without you.</b> If the protection is interrupted during a call, your voice stops going out until you choose to continue without encryption.</li>
 </ul>]]></description>
-            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.10.0</h3>
+            <description xml:lang="de"><![CDATA[<h3>Neu in Lina 2.11.0</h3>
 <ul>
-<li><b>Die Stimme ohne Verzögerung.</b> Was Sie hören und was Sie sagen, geht fast sofort durch Lina: 0,2 Sekunden weniger beim Hören und 0,1 beim Sprechen, gemessen gegenüber der vorigen Version. Man fällt sich nicht mehr ins Wort.</li>
-<li><b>Klarer bei schlechtem Netz.</b> Lina passt sich während des ganzen Anrufs an das Netz an. Fehlt ein Stück Ton, wird es mit der Stimme selbst gefüllt, und ein unruhiges Netz zerhackt keine Wörter mehr.</li>
-<li><b>Früher bereit.</b> Beim Start verbindet sich Ihre Leitung doppelt so schnell, und Lina belegt 5 MB weniger.</li>
-<li><b>Halb so viel Speicher.</b> Lina braucht auf Ihrem Mac nur noch halb so viel Arbeitsspeicher, im Leerlauf wie im Gespräch. Am Aussehen ändert sich nichts.</li>
-<li><b>Musik bleibt geschlossen.</b> Ein Bluetooth-Headset, das aufwacht, öffnet die App „Musik“ nicht mehr, wenn Sie dies unter Einstellungen, Allgemein einschalten. Spotify und Ihre Videos reagieren weiterhin auf das Headset.</li>
-<li><b>Ein Mond im Dock.</b> Solange „Nicht stören“ eingeschaltet ist, trägt das Lina-Symbol einen Mond, auch bei geschlossenem Fenster. Ebenso während eines Fokus oder außerhalb Ihrer Zeiten, wenn Lina dann Anrufe abweist.</li>
-<li><b>Ihr ganzer Verlauf.</b> Lina Pro behält jetzt Ihre letzten 50.000 Anrufe samt Notizen. Bisher verschwanden die ältesten, sobald es mehr als 1.000 waren.</li>
-<li><b>Eine zweite Leitung aus einer Datei.</b> Eine zweite Leitung aus einer Konfigurationsdatei oder einer Sicherung startet jetzt die kostenlose Testphase von Lina Pro, wie beim Hinzufügen von Hand.</li>
-<li><b>Das Ende der Testphase.</b> Der Hinweis darauf schiebt das Wählfeld nicht mehr aus einem kleinen Fenster.</li>
+<li><b>Ende-zu-Ende-Verschlüsselung.</b> Ihre Anrufe können von einem Telefon zum anderen verschlüsselt werden, mit einem Schlüssel, den Ihr Anbieter nicht kennt. Die Option ist kostenlos und steht in den Einstellungen Ihrer Leitung unter „Erweitert“.</li>
+<li><b>Wann sie greift.</b> Die Gegenseite braucht Lina, Linphone oder ein anderes Programm mit ZRTP, und Ihre Telefonanlage oder Ihr Anbieter muss die Sprache weiterleiten, ohne sie zu öffnen. Manche öffnen sie, dann läuft der Anruf wie bisher.</li>
+<li><b>Ein Code zur Sicherheit.</b> Während des Anrufs erscheinen vier Zeichen. Sind sie auf beiden Seiten gleich, hat sich niemand dazwischengeschaltet. Einmal verglichen, erkennt Lina dieses Telefon danach wieder.</li>
+<li><b>Zwischen zwei Lina ein Post-Quanten-Schlüssel.</b> Er ist dafür ausgelegt, auch künftigen Quantencomputern standzuhalten.</li>
+<li><b>Nie unverschlüsselt ohne Sie.</b> Wird der Schutz während des Anrufs unterbrochen, wird Ihre Stimme nicht mehr übertragen, bis Sie sich entscheiden, ohne Verschlüsselung fortzufahren.</li>
 </ul>]]></description>
-            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.10.0</h3>
+            <description xml:lang="es"><![CDATA[<h3>Novedades de Lina 2.11.0</h3>
 <ul>
-<li><b>La voz sin retraso.</b> Lo que oyes y lo que dices atraviesan Lina casi al instante: 0,2 segundos menos al escuchar y 0,1 al hablar, medidos frente a la versión anterior. Se acabó hablar los dos a la vez.</li>
-<li><b>Más clara con mala red.</b> Lina se adapta a la red durante toda la llamada. Un trozo de sonido que falta se completa con la propia voz, y una red irregular ya no corta las palabras.</li>
-<li><b>Lista antes.</b> Al abrir Lina, tu línea se conecta en la mitad de tiempo, y la app ocupa 5 MB menos.</li>
-<li><b>La mitad de memoria.</b> Lina usa ahora la mitad de memoria en tu Mac, en reposo y durante una llamada. En pantalla no cambia nada.</li>
-<li><b>Música permanece cerrada.</b> Unos auriculares Bluetooth que se reactivan ya no abren la app Música, si activas esta opción en Ajustes, General. Spotify y tus vídeos siguen obedeciendo a los auriculares.</li>
-<li><b>Una luna en el Dock.</b> Mientras No molestar está activado, el icono de Lina lleva una luna, incluso con la ventana cerrada. Lo mismo ocurre con un modo de concentración o fuera de tu horario, si Lina rechaza entonces las llamadas.</li>
-<li><b>Todo tu historial.</b> Lina Pro guarda ahora tus últimas 50 000 llamadas, con sus notas. Hasta ahora, las más antiguas desaparecían al pasar de 1000.</li>
-<li><b>Una segunda línea desde un archivo.</b> Añadir una segunda línea con un archivo de configuración o una copia de seguridad inicia ahora la prueba gratuita de Lina Pro, igual que al hacerlo a mano.</li>
-<li><b>El final de la prueba.</b> Su mensaje ya no empuja el teclado fuera de una ventana pequeña.</li>
+<li><b>Cifrado de extremo a extremo.</b> Tus llamadas pueden cifrarse de un teléfono al otro, con una clave que tu operador no conoce. La opción es gratuita y está en los ajustes de tu línea, en Avanzado.</li>
+<li><b>Cuándo se aplica.</b> La otra persona necesita Lina, Linphone u otra aplicación que hable ZRTP, y tu centralita o tu operador debe transmitir la voz sin abrirla. Algunos la abren, y entonces la llamada funciona como antes.</li>
+<li><b>Un código para estar seguros.</b> Durante la llamada aparecen cuatro caracteres. Si son los mismos en los dos lados, nadie se ha colado entre vosotros. Comparadlos una vez y Lina reconocerá después ese teléfono.</li>
+<li><b>Entre dos Lina, una clave poscuántica.</b> Está pensada para resistir también a los futuros ordenadores cuánticos.</li>
+<li><b>Nunca sin cifrar sin tu permiso.</b> Si la protección se interrumpe durante la llamada, tu voz deja de salir hasta que elijas continuar sin cifrado.</li>
 </ul>]]></description>
-            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.10.0</h3>
+            <description xml:lang="fr"><![CDATA[<h3>Nouveautés de Lina 2.11.0</h3>
 <ul>
-<li><b>La voix sans décalage.</b> Ce que vous entendez et ce que vous dites traversent Lina presque aussitôt : 0,2 seconde de moins à l’écoute et 0,1 quand vous parlez, mesurées face à la version précédente. On ne se coupe plus la parole.</li>
-<li><b>Plus claire sur un mauvais réseau.</b> Lina s’adapte au réseau tout au long de l’appel. Un morceau de son manquant est comblé par la voix elle-même, et un réseau irrégulier ne hache plus les mots.</li>
-<li><b>Prête plus tôt.</b> Au lancement, votre ligne se connecte deux fois plus vite, et Lina prend 5 Mo de moins.</li>
-<li><b>Deux fois moins de mémoire.</b> Lina occupe moitié moins de mémoire sur votre Mac, au repos comme pendant un appel. À l’écran, rien ne change.</li>
-<li><b>Musique reste fermée.</b> Un casque Bluetooth qui se réveille ne lance plus l’app Musique, si vous activez ce réglage (Réglages, Général). Spotify et vos vidéos obéissent toujours au casque.</li>
-<li><b>Une lune dans le Dock.</b> Quand Ne pas déranger est activé, l’icône de Lina porte une lune, même fenêtre fermée. Idem pendant une Concentration ou hors de vos horaires, si Lina y refuse les appels.</li>
-<li><b>Tout votre historique.</b> Lina Pro garde maintenant vos 50 000 derniers appels, avec leurs notes. Jusqu’ici, les plus anciens disparaissaient au-delà de 1 000.</li>
-<li><b>Une deuxième ligne par un fichier.</b> Ajouter une deuxième ligne avec un fichier de configuration ou une sauvegarde lance maintenant l’essai gratuit de Lina Pro, comme à la main.</li>
-<li><b>La fin de l’essai.</b> Son message ne pousse plus le clavier hors d’une petite fenêtre.</li>
+<li><b>Chiffrement de bout en bout.</b> Vos appels peuvent être chiffrés d’un téléphone à l’autre, avec une clé que votre opérateur ne connaît pas. L’option est gratuite et se trouve dans les réglages de votre ligne, partie Avancé.</li>
+<li><b>Quand il s’applique.</b> Votre correspondant doit avoir Lina, Linphone ou un autre logiciel qui parle ZRTP, et votre standard ou votre opérateur doit transmettre la voix sans l’ouvrir. Certains l’ouvrent, et l’appel passe alors comme avant.</li>
+<li><b>Un code pour en être sûr.</b> Quatre caractères s’affichent pendant l’appel. S’ils sont les mêmes des deux côtés, personne ne s’est glissé entre vous. Comparez-les une fois, Lina reconnaît ensuite ce téléphone.</li>
+<li><b>Entre deux Lina, une clé post-quantique.</b> Elle est conçue pour résister aussi aux futurs ordinateurs quantiques.</li>
+<li><b>Jamais en clair sans vous.</b> Si la protection s’interrompt pendant l’appel, votre voix ne part plus tant que vous n’avez pas choisi de continuer sans chiffrement.</li>
 </ul>]]></description>
-            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.10.0</h3>
+            <description xml:lang="it"><![CDATA[<h3>Novità di Lina 2.11.0</h3>
 <ul>
-<li><b>La voce senza ritardo.</b> Quello che senti e quello che dici attraversano Lina quasi all’istante: 0,2 secondi in meno in ascolto e 0,1 quando parli, misurati rispetto alla versione precedente. Non ci si parla più addosso.</li>
-<li><b>Più chiara su una rete scarsa.</b> Lina si adatta alla rete per tutta la chiamata. Un pezzo di suono mancante viene colmato con la voce stessa, e una rete irregolare non spezza più le parole.</li>
-<li><b>Pronta prima.</b> All’avvio la tua linea si collega nella metà del tempo, e Lina occupa 5 MB in meno.</li>
-<li><b>Metà della memoria.</b> Lina ora usa la metà della memoria sul tuo Mac, a riposo e durante una chiamata. Sullo schermo non cambia nulla.</li>
-<li><b>Musica resta chiusa.</b> Una cuffia Bluetooth che si riattiva non apre più l’app Musica, se attivi questa opzione in Impostazioni, Generali. Spotify e i tuoi video rispondono sempre alla cuffia.</li>
-<li><b>Una luna nel Dock.</b> Quando Non disturbare è attivo, l’icona di Lina porta una luna, anche a finestra chiusa. Lo stesso vale durante una Full Immersion o fuori orario, se Lina rifiuta le chiamate.</li>
-<li><b>Tutta la cronologia.</b> Lina Pro ora conserva le tue ultime 50.000 chiamate, note comprese. Finora le più vecchie sparivano oltre le 1.000.</li>
-<li><b>Una seconda linea da un file.</b> Aggiungere una seconda linea con un file di configurazione o un backup ora avvia la prova gratuita di Lina Pro, come quando la aggiungi a mano.</li>
-<li><b>La fine della prova.</b> Il suo messaggio non spinge più la tastiera fuori da una finestra piccola.</li>
+<li><b>Crittografia end-to-end.</b> Le tue chiamate possono essere crittografate da un telefono all’altro, con una chiave che il tuo operatore non conosce. L’opzione è gratuita e si trova nelle impostazioni della linea, in Avanzate.</li>
+<li><b>Quando si applica.</b> L’altra persona deve avere Lina, Linphone o un’altra app che parli ZRTP, e il tuo centralino o il tuo operatore deve trasmettere la voce senza aprirla. Alcuni la aprono, e allora la chiamata funziona come prima.</li>
+<li><b>Un codice per esserne certi.</b> Durante la chiamata compaiono quattro caratteri. Se sono gli stessi da entrambe le parti, nessuno si è messo in mezzo. Confrontali una volta e Lina riconoscerà poi quel telefono.</li>
+<li><b>Tra due Lina, una chiave post-quantistica.</b> È progettata per resistere anche ai futuri computer quantistici.</li>
+<li><b>Mai in chiaro senza di te.</b> Se la protezione si interrompe durante la chiamata, la tua voce non parte più finché non scegli di continuare senza crittografia.</li>
 </ul>]]></description>
-            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.10.0</h3>
+            <description xml:lang="nl"><![CDATA[<h3>Nieuw in Lina 2.11.0</h3>
 <ul>
-<li><b>De stem zonder vertraging.</b> Wat je hoort en wat je zegt gaan bijna meteen door Lina: 0,2 seconde minder bij het luisteren en 0,1 bij het spreken, gemeten tegenover de vorige versie. Jullie praten niet meer door elkaar heen.</li>
-<li><b>Helderder op een slecht netwerk.</b> Lina past zich het hele gesprek aan het netwerk aan. Een ontbrekend stukje geluid wordt aangevuld met de stem zelf, en een onrustig netwerk hakt woorden niet meer in stukken.</li>
-<li><b>Eerder klaar.</b> Bij het openen maakt je lijn twee keer zo snel verbinding, en Lina is 5 MB kleiner.</li>
-<li><b>Half zoveel geheugen.</b> Lina gebruikt nu half zoveel geheugen op je Mac, in rust en tijdens een gesprek. Op het scherm verandert er niets.</li>
-<li><b>Muziek blijft gesloten.</b> Een Bluetooth-headset die ontwaakt, opent de app Muziek niet meer als je dit aanzet in Instellingen, Algemeen. Spotify en je video’s luisteren nog steeds naar de headset.</li>
-<li><b>Een maan in het Dock.</b> Zolang Niet storen aanstaat, draagt het Lina-symbool een maan, ook als het venster dicht is. Dat geldt ook tijdens een focus of buiten je werktijden, als Lina dan gesprekken weigert.</li>
-<li><b>Je hele geschiedenis.</b> Lina Pro bewaart nu je laatste 50.000 gesprekken, met hun notities. Tot nu toe verdwenen de oudste zodra je boven de 1.000 kwam.</li>
-<li><b>Een tweede lijn uit een bestand.</b> Een tweede lijn toevoegen met een configuratiebestand of een reservekopie start nu de gratis proefperiode van Lina Pro, net als met de hand.</li>
-<li><b>Het einde van de proefperiode.</b> De melding duwt het toetsenblok niet meer uit een klein venster.</li>
+<li><b>End-to-end-versleuteling.</b> Je gesprekken kunnen van de ene telefoon tot de andere worden versleuteld, met een sleutel die je provider niet kent. De optie is gratis en staat in de instellingen van je lijn, onder Geavanceerd.</li>
+<li><b>Wanneer het werkt.</b> De ander heeft Lina, Linphone of een andere app met ZRTP nodig, en je telefooncentrale of provider moet de spraak doorgeven zonder die te openen. Sommige openen de spraak wel, en dan verloopt het gesprek zoals voorheen.</li>
+<li><b>Een code om zeker te zijn.</b> Tijdens het gesprek verschijnen vier tekens. Zijn ze aan beide kanten hetzelfde, dan zit er niemand tussen. Vergelijk ze één keer en Lina herkent die telefoon voortaan.</li>
+<li><b>Tussen twee Lina’s een post-kwantumsleutel.</b> Die is ontworpen om ook toekomstige kwantumcomputers te weerstaan.</li>
+<li><b>Nooit onversleuteld zonder jou.</b> Als de beveiliging tijdens een gesprek wordt onderbroken, gaat je stem niet meer weg tot je kiest om zonder versleuteling door te gaan.</li>
 </ul>]]></description>
-            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.10.0</h3>
+            <description xml:lang="pl"><![CDATA[<h3>Co nowego w Lina 2.11.0</h3>
 <ul>
-<li><b>Głos bez opóźnienia.</b> To, co słyszysz i mówisz, przechodzi przez aplikację Lina niemal od razu: o 0,2 sekundy szybciej przy słuchaniu i o 0,1 przy mówieniu, w pomiarach względem poprzedniej wersji. Koniec z wchodzeniem sobie w słowo.</li>
-<li><b>Czyściej w słabej sieci.</b> Lina dostosowuje się do sieci przez całą rozmowę. Brakujący kawałek dźwięku wypełnia sam głos, a nierówna sieć nie tnie już słów.</li>
-<li><b>Gotowa wcześniej.</b> Po uruchomieniu Twoja linia łączy się dwa razy szybciej, a Lina zajmuje o 5 MB mniej.</li>
-<li><b>O połowę mniej pamięci.</b> Lina zajmuje teraz na Twoim Macu o połowę mniej pamięci, w spoczynku i podczas rozmowy. Na ekranie nic się nie zmienia.</li>
-<li><b>Muzyka pozostaje zamknięta.</b> Zestaw Bluetooth, który się wybudza, nie otwiera już aplikacji Muzyka, jeśli włączysz to w Ustawieniach, Ogólne. Spotify i filmy nadal reagują na słuchawki.</li>
-<li><b>Księżyc w Docku.</b> Gdy włączone jest Nie przeszkadzać, ikona Liny nosi księżyc, nawet przy zamkniętym oknie. Tak samo podczas trybu skupienia lub poza godzinami, jeśli Lina odrzuca wtedy połączenia.</li>
-<li><b>Cała historia.</b> Lina Pro przechowuje teraz ostatnie 50 000 połączeń wraz z notatkami. Dotąd najstarsze znikały po przekroczeniu 1000.</li>
-<li><b>Druga linia z pliku.</b> Dodanie drugiej linii z pliku konfiguracji lub kopii zapasowej rozpoczyna teraz bezpłatny okres próbny Lina Pro, tak jak przy dodawaniu ręcznym.</li>
-<li><b>Koniec okresu próbnego.</b> Jego komunikat nie wypycha już klawiatury poza małe okno.</li>
+<li><b>Szyfrowanie od końca do końca.</b> Twoje rozmowy mogą być szyfrowane od jednego telefonu do drugiego kluczem, którego operator nie zna. Opcja jest bezpłatna i znajduje się w ustawieniach linii, w sekcji Zaawansowane.</li>
+<li><b>Kiedy działa.</b> Rozmówca musi mieć Linę, Linphone lub inny program z ZRTP, a Twoja centrala lub operator musi przekazywać głos bez otwierania go. Niektórzy go otwierają i wtedy połączenie działa jak dotąd.</li>
+<li><b>Kod, który daje pewność.</b> Podczas rozmowy widać cztery znaki. Jeśli po obu stronach są takie same, nikt się między Wami nie znalazł. Wystarczy porównać je raz, potem Lina rozpoznaje ten telefon.</li>
+<li><b>Między dwiema Linami klucz postkwantowy.</b> Zaprojektowano go tak, aby oparł się także przyszłym komputerom kwantowym.</li>
+<li><b>Nigdy bez szyfrowania bez Twojej zgody.</b> Jeśli ochrona zostanie przerwana podczas rozmowy, Twój głos nie jest wysyłany, dopóki nie wybierzesz kontynuowania bez szyfrowania.</li>
 </ul>]]></description>
-            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.10.0</h3>
+            <description xml:lang="pt"><![CDATA[<h3>Novidades da Lina 2.11.0</h3>
 <ul>
-<li><b>A voz sem atraso.</b> O que você ouve e o que você diz passam pela Lina quase na hora: 0,2 segundo a menos ao ouvir e 0,1 ao falar, medidos em relação à versão anterior. Ninguém mais fala por cima do outro.</li>
-<li><b>Mais clara em rede ruim.</b> A Lina se adapta à rede durante toda a chamada. Um pedaço de som que falta é preenchido com a própria voz, e uma rede instável não pica mais as palavras.</li>
-<li><b>Pronta mais cedo.</b> Ao abrir, sua linha conecta na metade do tempo, e a Lina ocupa 5 MB a menos.</li>
-<li><b>Metade da memória.</b> A Lina agora usa metade da memória no seu Mac, em repouso e durante uma chamada. Na tela, nada muda.</li>
-<li><b>O Música continua fechado.</b> Um headset Bluetooth que sai do repouso não abre mais o app Música, se você ativar esta opção em Ajustes, Geral. O Spotify e seus vídeos ainda obedecem ao headset.</li>
-<li><b>Uma lua no Dock.</b> Enquanto o Não Perturbe está ativado, o ícone da Lina mostra uma lua, mesmo com a janela fechada. O mesmo vale para um Foco ou fora do seu horário, quando a Lina recusa as ligações.</li>
-<li><b>Todo o seu histórico.</b> A Lina Pro agora guarda suas últimas 50.000 chamadas, com as notas. Até aqui, as mais antigas sumiam depois de 1.000.</li>
-<li><b>Uma segunda linha a partir de um arquivo.</b> Adicionar uma segunda linha com um arquivo de configuração ou um backup agora inicia o teste gratuito da Lina Pro, como ao adicionar à mão.</li>
-<li><b>O fim do teste.</b> A mensagem não empurra mais o teclado para fora de uma janela pequena.</li>
+<li><b>Criptografia de ponta a ponta.</b> Suas ligações podem ser criptografadas de um telefone ao outro, com uma chave que a sua operadora não conhece. A opção é gratuita e fica nos ajustes da linha, em Avançado.</li>
+<li><b>Quando ela se aplica.</b> A outra pessoa precisa ter a Lina, o Linphone ou outro aplicativo que fale ZRTP, e o seu PABX ou a sua operadora deve transmitir a voz sem abri-la. Alguns a abrem, e a ligação então funciona como antes.</li>
+<li><b>Um código para ter certeza.</b> Quatro caracteres aparecem durante a ligação. Se forem os mesmos dos dois lados, ninguém se colocou entre vocês. Compare-os uma vez e a Lina passa a reconhecer aquele telefone.</li>
+<li><b>Entre duas Linas, uma chave pós-quântica.</b> Ela foi projetada para resistir também aos futuros computadores quânticos.</li>
+<li><b>Nunca sem criptografia sem você.</b> Se a proteção for interrompida durante a ligação, a sua voz para de sair até você escolher continuar sem criptografia.</li>
 </ul>]]></description>
-            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.10.0</h3>
+            <description xml:lang="ru"><![CDATA[<h3>Что нового в Lina 2.11.0</h3>
 <ul>
-<li><b>Голос без задержки.</b> То, что вы слышите и говорите, проходит через Lina почти сразу: на 0,2 секунды быстрее на приёме и на 0,1 при передаче, по измерениям в сравнении с прежней версией. Вы больше не перебиваете друг друга.</li>
-<li><b>Чище в плохой сети.</b> Lina подстраивается под сеть весь разговор. Пропавший кусочек звука восполняется самим голосом, а неровная сеть больше не рвёт слова.</li>
-<li><b>Готова раньше.</b> При запуске линия подключается вдвое быстрее, а сама Lina занимает на 5 МБ меньше.</li>
-<li><b>Вдвое меньше памяти.</b> Lina теперь занимает на вашем Mac вдвое меньше оперативной памяти, и в покое, и во время звонка. Внешне ничего не изменилось.</li>
-<li><b>«Музыка» остаётся закрытой.</b> Bluetooth-гарнитура, выходя из сна, больше не открывает приложение «Музыка», если включить это в разделе Настройки, Основные. Spotify и видео по-прежнему слушаются гарнитуры.</li>
-<li><b>Луна в Dock.</b> Пока включён режим «Не беспокоить», на значке Lina видна луна, даже если окно закрыто. То же самое при фокусировании или в нерабочее время, если Lina тогда отклоняет вызовы.</li>
-<li><b>Вся история.</b> Lina Pro теперь хранит последние 50 000 звонков вместе с заметками. Раньше после 1000 звонков самые старые пропадали.</li>
-<li><b>Вторая линия из файла.</b> Если добавить вторую линию из файла настроек или резервной копии, теперь начинается бесплатный пробный период Lina Pro, как и при добавлении вручную.</li>
-<li><b>Конец пробного периода.</b> Сообщение о нём больше не выталкивает клавиатуру за край маленького окна.</li>
+<li><b>Сквозное шифрование.</b> Ваши звонки могут шифроваться от одного телефона до другого ключом, которого оператор не знает. Функция бесплатна и находится в настройках линии, в разделе «Дополнительно».</li>
+<li><b>Когда оно действует.</b> У собеседника должна быть Lina, Linphone или другая программа с ZRTP, а ваша АТС или оператор должны передавать голос, не вскрывая его. Некоторые его вскрывают, и тогда звонок проходит как раньше.</li>
+<li><b>Код для уверенности.</b> Во время звонка видны четыре символа. Если они одинаковы с обеих сторон, между вами никого нет. Сравните их один раз, и дальше Lina будет узнавать этот телефон.</li>
+<li><b>Между двумя Lina действует постквантовый ключ.</b> Он рассчитан на то, чтобы устоять и перед будущими квантовыми компьютерами.</li>
+<li><b>Никогда без шифрования без вашего согласия.</b> Если защита прервётся во время звонка, ваш голос не передаётся, пока вы не выберете продолжить без шифрования.</li>
 </ul>]]></description>
-            <description xml:lang="tr"><![CDATA[<h3>Lina 2.10.0'daki yenilikler</h3>
+            <description xml:lang="tr"><![CDATA[<h3>Lina 2.11.0 ile gelen yenilikler</h3>
 <ul>
-<li><b>Gecikmesiz ses.</b> Duyduklarınız ve söyledikleriniz Lina’dan neredeyse anında geçer: önceki sürüme göre ölçülen fark, dinlerken 0,2 saniye, konuşurken 0,1 saniye daha az. Artık birbirinizin sözünü kesmezsiniz.</li>
-<li><b>Kötü ağda daha net.</b> Lina görüşme boyunca ağa uyum sağlar. Eksik kalan ses parçası sesin kendisiyle doldurulur, düzensiz bir ağ artık kelimeleri bölmez.</li>
-<li><b>Daha erken hazır.</b> Açılışta hattınız iki kat hızlı bağlanır, Lina 5 MB daha az yer kaplar.</li>
-<li><b>Yarı yarıya daha az bellek.</b> Lina artık Mac’inizde hem boştayken hem de görüşme sırasında yarı yarıya daha az bellek kullanır. Ekranda hiçbir şey değişmez.</li>
-<li><b>Müzik kapalı kalır.</b> Ayarlar, Genel bölümünde bunu açarsanız uyanan bir Bluetooth kulaklık artık Müzik uygulamasını açmaz. Spotify ve videolarınız kulaklığa yanıt vermeye devam eder.</li>
-<li><b>Dock’ta bir ay.</b> Rahatsız Etme açıkken, pencere kapalı olsa bile Lina simgesinde bir ay görünür. Lina’nın aramaları reddettiği bir Odak sırasında veya çalışma saatleri dışında da aynısı olur.</li>
-<li><b>Tüm geçmişiniz.</b> Lina Pro artık son 50.000 aramanızı notlarıyla birlikte saklıyor. Şimdiye kadar 1.000 aramadan sonra en eskileri siliniyordu.</li>
-<li><b>Dosyadan ikinci hat.</b> Bir yapılandırma dosyası ya da yedekle ikinci hat eklemek artık, elle eklemek gibi, Lina Pro’nun ücretsiz denemesini başlatır.</li>
-<li><b>Denemenin sonu.</b> Mesajı artık tuş takımını küçük pencerenin dışına itmez.</li>
+<li><b>Uçtan uca şifreleme.</b> Aramalarınız, operatörünüzün bilmediği bir anahtarla bir telefondan diğerine şifrelenebilir. Seçenek ücretsizdir ve hattınızın ayarlarında, İleri Düzey bölümündedir.</li>
+<li><b>Ne zaman geçerli olur?</b> Karşı tarafta Lina, Linphone veya ZRTP konuşan başka bir uygulama olmalı ve santraliniz ya da operatörünüz sesi açmadan iletmelidir. Bazıları sesi açar; o zaman arama eskisi gibi çalışır.</li>
+<li><b>Emin olmak için bir kod.</b> Arama sırasında dört karakter görünür. İki tarafta da aynıysa araya kimse girmemiştir. Bir kez karşılaştırın, Lina o telefonu sonra kendisi tanır.</li>
+<li><b>İki Lina arasında kuantum sonrası bir anahtar.</b> Gelecekteki kuantum bilgisayarlara da dayanacak şekilde tasarlanmıştır.</li>
+<li><b>Size sormadan asla şifresiz değil.</b> Koruma arama sırasında kesilirse, şifreleme olmadan devam etmeyi seçene kadar sesiniz gönderilmez.</li>
 </ul>]]></description>
-            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.10.0</h3>
+            <description xml:lang="uk"><![CDATA[<h3>Що нового в Lina 2.11.0</h3>
 <ul>
-<li><b>Голос без затримки.</b> Те, що ви чуєте й кажете, проходить через Lina майже одразу: на 0,2 секунди швидше під час слухання і на 0,1 під час мовлення, за вимірами порівняно з попередньою версією. Ви більше не перебиваєте одне одного.</li>
-<li><b>Чистіше в поганій мережі.</b> Lina пристосовується до мережі впродовж усієї розмови. Втрачений шматочок звуку заповнюється самим голосом, а нерівна мережа більше не рве слова.</li>
-<li><b>Готова раніше.</b> Під час запуску лінія підключається вдвічі швидше, а сама Lina займає на 5 МБ менше.</li>
-<li><b>Удвічі менше пам’яті.</b> Lina тепер займає на вашому Mac удвічі менше оперативної пам’яті, і в спокої, і під час дзвінка. На екрані нічого не змінилося.</li>
-<li><b>«Музика» залишається закритою.</b> Bluetooth-гарнітура, прокидаючись, більше не відкриває застосунок «Музика», якщо ввімкнути це в розділі Налаштування, Загальні. Spotify і відео й далі слухаються гарнітури.</li>
-<li><b>Місяць у Dock.</b> Поки ввімкнено «Не турбувати», на значку Lina видно місяць, навіть коли вікно закрите. Так само під час зосередження чи в неробочий час, якщо Lina тоді відхиляє виклики.</li>
-<li><b>Уся історія.</b> Lina Pro тепер зберігає останні 50 000 дзвінків разом із нотатками. Досі після 1000 дзвінків найстаріші зникали.</li>
-<li><b>Друга лінія з файлу.</b> Додавання другої лінії з файлу налаштувань або резервної копії тепер розпочинає безкоштовний пробний період Lina Pro, як і додавання вручну.</li>
-<li><b>Кінець пробного періоду.</b> Його повідомлення більше не виштовхує клавіатуру за межі малого вікна.</li>
+<li><b>Наскрізне шифрування.</b> Ваші дзвінки можуть шифруватися від одного телефона до іншого ключем, якого оператор не знає. Функція безкоштовна й розташована в параметрах лінії, у розділі «Додатково».</li>
+<li><b>Коли воно діє.</b> Співрозмовник повинен мати Lina, Linphone або іншу програму з ZRTP, а ваша АТС чи оператор має передавати голос, не розкриваючи його. Деякі його розкривають, і тоді дзвінок відбувається як раніше.</li>
+<li><b>Код для певності.</b> Під час дзвінка видно чотири символи. Якщо вони однакові з обох боків, між вами нікого немає. Порівняйте їх один раз, і далі Lina впізнаватиме цей телефон.</li>
+<li><b>Між двома Lina діє постквантовий ключ.</b> Його розроблено так, щоб він устояв і перед майбутніми квантовими комп’ютерами.</li>
+<li><b>Ніколи без шифрування без вашої згоди.</b> Якщо захист перерветься під час дзвінка, ваш голос не передається, доки ви не виберете продовжити без шифрування.</li>
 </ul>]]></description>
-            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.10.0/Lina-2.10.0.dmg" length="11430113" type="application/octet-stream" sparkle:edSignature="vlykMEOITYfuT1o7kDrTH53Rn2q9khvxC5vL9ukP96Iqh3NmpOPr4yQ+qGseKiPSzfWwUgMl+NGtU719/kAnAA=="/>
+            <enclosure url="https://github.com/Titi257/lina/releases/download/v2.11.0/Lina-2.11.0.dmg" length="11515207" type="application/octet-stream" sparkle:edSignature="7rtOo8R7Q0bqm5WrjsmgdlGAU5iERxl/7y9c0J2nHEwdgXn6WzYDN2MWV+DUwGIeTUHi31nIUkwnfUdTvq8BBg=="/>
             <sparkle:deltas>
-                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.10.0/Lina77-76.delta" sparkle:deltaFrom="76" length="4699870" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="zkLvibdc6fCTk7k3OPDlkc1pz2JW9tpxKcqXSFcLq/SyULzOW0+WKYXoN7VweiMa5xaYnDjTxJMEtP7KGJYWBQ=="/>
+                <enclosure url="https://github.com/Titi257/lina/releases/download/v2.11.0/Lina80-77.delta" sparkle:deltaFrom="77" length="1224538" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976432" sparkle:deltaFromSparkleLocales="de,uk,es,it,tr,pl,pt-BR" sparkle:edSignature="ItpVN4Jx8GtIkSyMDK8ECwWdztzHrFB1kwWq+Ct9g6jsG0OsNg0dy5cm+RVqbqnSbjiMGAZG3XDTR4miYaPxBQ=="/>
             </sparkle:deltas>
         </item>
     </channel>

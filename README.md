@@ -25,7 +25,7 @@ Make and receive calls on your Mac with any SIP provider or PBX (Asterisk, FreeP
 - **Unwanted calls stopped:** a block list for numbers and prefixes, calls with no caller ID declined on request, sales and premium-rate numbers labelled from the public numbering plans, a shortcut to decline without leaving your work.
 - **A line that says why it fails:** the connection assistant checks the server address, its answer and your sign-in, and tells you what to change. Setup guides for many providers and PBXs are on the [website](https://lina-softphone.com/en).
 - **Text messages** between SIP users of the same provider or PBX (SIP MESSAGE), and HD voice with G.722 and Opus.
-- **Security you can check:** TLS signaling and SRTP audio, with an honest badge that says « encrypted » only when the audio really is.
+- **Security you can check:** TLS signaling and SRTP audio, with an honest badge that says « encrypted » only when the audio really is. Optional end-to-end encryption (ZRTP) with a key your provider does not have, when the other person uses Lina, Linphone or another ZRTP app and your PBX or provider passes the voice on without opening it.
 - **Built for the Mac:** menu bar control, notifications with Answer / Decline, Do Not Disturb, a global shortcut (⌃⌥Space) to answer or hang up, automatic updates.
 - **Private:** no account, no telemetry. Passwords stay in the macOS Keychain, everything else stays on your Mac.
 

@@ -25,7 +25,7 @@ Haz y recibe llamadas en tu Mac con cualquier operador SIP o centralita (Asteris
 - **Llamadas no deseadas detenidas:** lista de bloqueo de números y prefijos, rechazo de llamadas ocultas si lo pides, números comerciales y de tarificación adicional señalados a partir de los planes de numeración públicos, atajo para rechazar sin dejar tu trabajo.
 - **Una línea que dice por qué falla:** el asistente de conexión comprueba la dirección del servidor, su respuesta y tu identificación, y te dice qué cambiar. Hay guías de configuración para muchos operadores y centralitas en el [sitio web](https://lina-softphone.com/es).
 - **Mensajes de texto** entre usuarios SIP del mismo operador o centralita (SIP MESSAGE), y voz HD con G.722 y Opus.
-- **Seguridad comprobable:** señalización TLS y voz SRTP, con un indicador honesto que solo dice «cifrado» cuando la voz realmente lo está.
+- **Seguridad comprobable:** señalización TLS y voz SRTP, con un indicador honesto que solo dice «cifrado» cuando la voz realmente lo está. Como opción, cifrado de extremo a extremo (ZRTP) con una clave que tu operador no tiene, si la otra persona usa Lina, Linphone u otra aplicación con ZRTP y si tu centralita o tu operador transmite la voz sin abrirla.
 - **Hecha para Mac:** barra de menús, notificaciones con Responder y Rechazar, modo No molestar, atajo global (⌃⌥Espacio) para responder o colgar, actualizaciones automáticas.
 - **Privada:** sin cuenta ni telemetría. Las contraseñas se quedan en el llavero de macOS y todo lo demás en tu Mac.
 

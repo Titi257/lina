@@ -25,7 +25,7 @@ Passez et recevez vos appels sur votre Mac avec n'importe quel opérateur SIP ou
 - **Appels indésirables arrêtés :** liste noire de numéros et de préfixes, refus des appels masqués sur demande, numéros de démarchage et surtaxés signalés à partir des plans de numérotation publics, raccourci pour refuser sans quitter votre travail.
 - **Une ligne qui dit pourquoi elle échoue :** l'assistant de connexion vérifie l'adresse du serveur, sa réponse et votre identification, et vous dit quoi changer. Des guides de réglage pour de nombreux opérateurs et standards sont sur le [site](https://lina-softphone.com/fr).
 - **Messages texte** entre utilisateurs SIP du même opérateur ou standard (SIP MESSAGE), et voix HD avec G.722 et Opus.
-- **Une sécurité vérifiable :** signalisation TLS et voix SRTP, avec un badge honnête qui n'affiche « chiffré » que si la voix l'est vraiment.
+- **Une sécurité vérifiable :** signalisation TLS et voix SRTP, avec un badge honnête qui n'affiche « chiffré » que si la voix l'est vraiment. En option, un chiffrement de bout en bout (ZRTP) dont votre opérateur n'a pas la clé, si votre correspondant a Lina, Linphone ou un autre logiciel qui parle ZRTP et si votre standard ou votre opérateur transmet la voix sans l'ouvrir.
 - **Pensé pour le Mac :** barre des menus, notifications avec Répondre et Refuser, mode Ne pas déranger, raccourci global (⌃⌥Espace) pour répondre ou raccrocher, mises à jour automatiques.
 - **Confidentiel :** ni compte ni télémétrie. Les mots de passe restent dans le trousseau macOS, tout le reste sur votre Mac.
 
